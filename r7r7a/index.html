@@ -40,7 +40,12 @@ a{color:inherit}
 #hintC{position:fixed;left:50%;bottom:calc(max(16px,env(safe-area-inset-bottom)) + 150px);transform:translateX(-50%);z-index:4;text-align:center;font-size:12px;letter-spacing:.2em;color:#777;pointer-events:none;transition:opacity .8s;white-space:nowrap}
 #intro{position:fixed;inset:0;z-index:40;background:#fff;display:grid;place-items:center;text-align:center;transition:opacity .9s,visibility .9s}
 #intro.gone{opacity:0;visibility:hidden}
-#intro img{width:min(42vw,190px);display:block;margin:0 auto 26px;animation:float 5s ease-in-out infinite;filter:drop-shadow(0 18px 18px rgba(0,0,0,.12))}
+.lgw{width:min(46vw,210px);aspect-ratio:402/320;margin:0 auto 30px;perspective:700px}
+.lg3{position:relative;width:100%;height:100%;transform-style:preserve-3d;animation:spin 7s linear infinite}
+.lg3 img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;backface-visibility:visible}
+.lgsh{width:60%;height:14px;margin:-18px auto 26px;border-radius:50%;background:radial-gradient(rgba(0,0,0,.18),transparent 70%);animation:shd 3.5s ease-in-out infinite}
+@keyframes spin{from{transform:rotateY(0) rotateX(8deg)}to{transform:rotateY(360deg) rotateX(8deg)}}
+@keyframes shd{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.55)}}
 @keyframes float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-10px) rotate(3deg)}}
 #intro .shop{font-size:19px;letter-spacing:.32em;padding:12px 18px;min-height:48px}
 #intro .about{display:block;margin:6px auto 0;font-size:12px;letter-spacing:.24em;color:#aaa;min-height:44px;padding:0 12px}
@@ -122,7 +127,7 @@ form input,form select{width:100%;min-height:46px;padding:10px 12px;border:1px s
 #fallback button{flex:0 0 70%;scroll-snap-align:center;text-align:left}
 #fallback img{width:100%;height:46vh;object-fit:contain}
 @media(min-width:900px){.piece{flex-direction:row;align-items:center}.piece .stage{flex:1.3;display:flex;flex-direction:column;height:100%}.piece .info{flex:1}}
-@media(prefers-reduced-motion:reduce){#intro img{animation:none}}
+@media(prefers-reduced-motion:reduce){.lg3,.lgsh{animation:none}}
 </style>
 </head>
 <body>
@@ -142,7 +147,7 @@ form input,form select{width:100%;min-height:46px;padding:10px 12px;border:1px s
 
 <section id="intro">
   <div>
-    <img src="img/logo3d.webp" alt="69 R7R7A">
+    <div class="lgw" role="img" aria-label="69 R7R7A"><div class="lg3"><img src="img/logo3d.webp" alt="" style="transform:translateZ(-6px);filter:brightness(0.8)"><img src="img/logo3d.webp" alt="" style="transform:translateZ(-4.5px);filter:brightness(0.87)"><img src="img/logo3d.webp" alt="" style="transform:translateZ(-3px);filter:brightness(0.95)"><img src="img/logo3d.webp" alt="" style="transform:translateZ(-1.5px);filter:brightness(1)"><img src="img/logo3d.webp" alt="" style="transform:translateZ(0px);filter:brightness(1)"><img src="img/logo3d.webp" alt="" style="transform:translateZ(1.5px);filter:brightness(1)"><img src="img/logo3d.webp" alt="" style="transform:translateZ(3px)"></div></div><div class="lgsh"></div>
     <button class="shop" id="shopNow">shop now</button>
     <button class="about" id="aboutUs">about us</button>
   </div>
@@ -311,12 +316,12 @@ const openHouse=()=>{$('house').classList.add('on');$('house').scrollTop=0;setTi
 $('houseBtn').onclick=openHouse;$('hX').onclick=()=>$('house').classList.remove('on');
 
 /* ---------- corridor ---------- */
-const SP=3.1,Z0=-1.2,CAM0=5,WID=3.4,HT=3.8;
+const SP=4.4,Z0=-1.2,CAM0=5,WID=3.4,HT=3.8;
 let three=true,camera,renderer,scene,hits=[],zT=CAM0,zC=CAM0,vel=0,zoom=1,zoomC=1,baseFov=60,portrait=false,red=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const pz=i=>Z0-i*SP, side=i=>i%2?1:-1, ZEND=pz(N-1)-SP*1.2, stopZ=i=>pz(i)+(portrait?3.5:3.4);
-function nearest(){let b=-1,d=1e9;for(let i=0;i<N;i++){const dd=Math.abs(stopZ(i)-zT);if(dd<d){d=dd;b=i}}return b;}
-function walk(dir){let i;if(dir>0){i=P.findIndex((p,k)=>stopZ(k)<zT-.3);zT=i<0?ZEND+3.4:stopZ(i);}
- else{i=-1;for(let k=N-1;k>=0;k--)if(stopZ(k)>zT+.3){i=k;break;}zT=i<0?CAM0:stopZ(i);}vel=0;fade();}
+const R=Math.ceil(N/2),row=i=>Math.floor(i/2),pz=i=>Z0-row(i)*SP, side=i=>i%2?1:-1, ZEND=Z0-(R-1)*SP-SP*1.2, stopZ=r=>Z0-r*SP+(portrait?3.4:3.0);let groups=[];
+function nearest(){let b=-1,d=1e9;for(let i=0;i<R;i++){const dd=Math.abs(stopZ(i)-zT);if(dd<d){d=dd;b=i}}return b;}
+function walk(dir){let i=-1;if(dir>0){for(let k=0;k<R;k++)if(stopZ(k)<zT-.3){i=k;break;}zT=i<0?ZEND+3.4:stopZ(i);}
+ else{i=-1;for(let k=R-1;k>=0;k--)if(stopZ(k)>zT+.3){i=k;break;}zT=i<0?CAM0:stopZ(i);}vel=0;fade();}
 $('walk').onclick=()=>walk(1);$('back').onclick=()=>walk(-1);
 const fade=()=>{$('hintC').style.opacity=0};
 
@@ -333,20 +338,20 @@ function build(imgs){
  const fl=new THREE.Mesh(new THREE.PlaneGeometry(WID*2,CAM0-ZEND+12),new THREE.MeshBasicMaterial({color:0xf7f6f4}));fl.rotation.x=-Math.PI/2;fl.position.set(0,-.002,(CAM0+ZEND)/2);scene.add(fl);
  P.forEach((p,i)=>{const im=imgs[i];if(!im)return;const tx=new THREE.Texture(im);tx.needsUpdate=true;tx.encoding=THREE.sRGBEncoding;tx.anisotropy=4;
   const ar=im.width/im.height,h=ar>1.3?1.25:1.7,w=Math.min(2.4,h*ar),hh=w/ar,s=side(i);
-  const g=new THREE.Group();g.position.set(s*1.75,0,pz(i));g.rotation.y=-s*.62;
+  const g=new THREE.Group();g.userData.s=s;g.userData.z=pz(i);groups.push(g);
   const m=new THREE.Mesh(new THREE.PlaneGeometry(w,hh),new THREE.MeshBasicMaterial({map:tx,transparent:true,alphaTest:.02}));m.position.y=1.55;m.userData.i=i;hits.push(m);g.add(m);
   const sh=new THREE.Mesh(new THREE.CircleGeometry(w*.42,32),new THREE.MeshBasicMaterial({color:0x000000,transparent:true,opacity:.06}));sh.rotation.x=-Math.PI/2;sh.scale.y=.35;sh.position.y=.003;g.add(sh);
   const lb=new THREE.Mesh(new THREE.PlaneGeometry(1.6,.3),new THREE.MeshBasicMaterial({map:label(p),transparent:true}));lb.position.set(-w/2+.8,1.55-hh/2-.28,0);lb.userData.i=i;hits.push(lb);g.add(lb);
   scene.add(g);});
  const di=imgs[N];if(di){const tx=new THREE.Texture(di);tx.needsUpdate=true;tx.encoding=THREE.sRGBEncoding;
   const d=new THREE.Mesh(new THREE.PlaneGeometry(1.5,1.5*di.height/di.width),new THREE.MeshBasicMaterial({map:tx}));d.position.set(0,1.25,ZEND-1.5);d.userData.door=1;hits.push(d);scene.add(d);}
- const size=()=>{const w=innerWidth,h=innerHeight;portrait=w<h;renderer.setSize(w,h,false);camera.aspect=w/h;baseFov=portrait?74:56;camera.fov=baseFov*zoomC;camera.updateProjectionMatrix();};
+ const place=()=>groups.forEach(g=>{const s=g.userData.s;g.position.set(s*(portrait?1.05:1.85),0,g.userData.z);g.rotation.y=-s*(portrait?.78:.95);});
+ const size=()=>{const w=innerWidth,h=innerHeight;portrait=w<h;place();renderer.setSize(w,h,false);camera.aspect=w/h;baseFov=portrait?74:56;camera.fov=baseFov*zoomC;camera.updateProjectionMatrix();};
  addEventListener('resize',size);size();
  const look=new THREE.Vector3();
  const loop=()=>{if(Math.abs(vel)>.0005){zT+=vel;vel*=.92;}zT=Math.min(CAM0,Math.max(ZEND+1.8,zT));
   zC+=(zT-zC)*(red?1:.08);zoomC+=(zoom-zoomC)*.15;const f=baseFov*zoomC;if(Math.abs(camera.fov-f)>.01){camera.fov=f;camera.updateProjectionMatrix();}
-  const ni=nearest(),near=ni>=0?Math.max(0,1-Math.abs(stopZ(ni)-zC)/1.6):0,s=ni>=0?side(ni):0;
-  camera.position.set(-s*near*(portrait?.35:.25),1.5,zC);look.set(s*near*(portrait?1.5:1.1),1.45,zC-4);camera.lookAt(look);
+  camera.position.set(0,1.5,zC);look.set(0,1.42,zC-5);camera.lookAt(look);
   renderer.render(scene,camera);requestAnimationFrame(loop);};loop();
  const cv=$('scene'),ray=new THREE.Raycaster(),v=new THREE.Vector2(),pts=new Map();let sx=0,sy=0,lx=0,lt=0,z0=0,pinch0=0,zm0=1,multi=false,moved=false;
  const two=()=>{const[a,b]=[...pts.values()];return Math.hypot(a[0]-b[0],a[1]-b[1]);};
