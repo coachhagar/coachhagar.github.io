@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>69 R7R7A · the gallery shop</title>
+<meta name="description" content="69 R7R7A — Egyptian upcycling studio, Cairo. Walk the corridor and shop one-of-one pieces.">
+<meta property="og:title" content="69 R7R7A · the gallery shop">
+<meta property="og:description" content="Walk the corridor. One-of-one upcycled pieces, handmade in Cairo.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://coachhagar.github.io/r7r7a/og.jpg">
+<meta property="og:url" content="https://coachhagar.github.io/r7r7a/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Noto+Naskh+Arabic:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet white archive, a Cairo workshop shown like a museum
+   IDEA: a white corridor you walk through; each one-of-one piece stands in the air with its museum label
+   PICTURE: full-screen 3D corridor of cutout pieces, a door at the end leading to "the house"
+   COLOUR and TYPE: white, ink, warm grey; dark charcoal sheet for a piece; Instrument Sans + Noto Naskh Arabic
+   LAYOUT: logo intro, corridor with thin top/bottom bars, dark piece sheet, white bag sheet, grid-paper about page */
+:root{color-scheme:light;--ink:#1a1a1a;--mute:#8a8580;--line:#e8e4df;--dark:#2e2e2e;--wa:#25d366}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
+.ar{font-family:"Noto Naskh Arabic",serif;direction:rtl}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+a{color:inherit}
+:focus-visible{outline:2px solid #999;outline-offset:3px}
+#scene{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+.top{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:max(14px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) 0 max(18px,env(safe-area-inset-left));font-size:15px;font-weight:500}
+.top button{min-height:44px;padding:0 4px}
+.top .bag{font-size:14px;color:var(--mute)}
+.top .bag b{color:var(--ink);font-weight:600}
+.bot{position:fixed;left:0;right:0;bottom:0;z-index:5;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:end;gap:10px;padding:0 max(18px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left))}
+.bot button{min-height:52px;min-width:56px;font-size:17px;font-weight:500;line-height:1.15;text-align:center}
+.bot button small{display:block;font-size:13px;color:var(--mute)}
+.bot p{margin:0 0 16px;text-align:center;font-size:12px;color:var(--mute)}
+#hintC{position:fixed;left:50%;bottom:calc(max(16px,env(safe-area-inset-bottom)) + 150px);transform:translateX(-50%);z-index:4;text-align:center;font-size:12px;letter-spacing:.2em;color:#777;pointer-events:none;transition:opacity .8s;white-space:nowrap}
+#intro{position:fixed;inset:0;z-index:40;background:#fff;display:grid;place-items:center;text-align:center;transition:opacity .9s,visibility .9s}
+#intro.gone{opacity:0;visibility:hidden}
+#intro img{width:min(42vw,190px);display:block;margin:0 auto 26px;animation:float 5s ease-in-out infinite;filter:drop-shadow(0 18px 18px rgba(0,0,0,.12))}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-10px) rotate(3deg)}}
+#intro .shop{font-size:19px;letter-spacing:.32em;padding:12px 18px;min-height:48px}
+#intro .about{display:block;margin:6px auto 0;font-size:12px;letter-spacing:.24em;color:#aaa;min-height:44px;padding:0 12px}
+.wa{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:calc(max(16px,env(safe-area-inset-bottom)) + 78px);z-index:45;width:58px;height:58px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 6px 24px rgba(0,0,0,.16)}
+/* piece sheet */
+.piece{position:fixed;inset:0;z-index:30;background:radial-gradient(120% 80% at 50% 30%,#4a4a4a,#262626 75%);color:#f2f0ed;display:flex;flex-direction:column;opacity:0;visibility:hidden;transform:translateY(16px);transition:.4s}
+.piece.on{opacity:1;visibility:visible;transform:none}
+.piece .x{position:absolute;top:max(10px,env(safe-area-inset-top));right:max(10px,env(safe-area-inset-right));width:48px;height:48px;font-size:26px;z-index:2;color:#fff}
+.car{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:max(56px,env(safe-area-inset-top))}
+.car::-webkit-scrollbar{display:none}
+.car div{flex:0 0 100%;scroll-snap-align:center;display:grid;place-items:center;padding:8px 28px}
+.car img{max-width:100%;max-height:min(46vh,520px);object-fit:contain;filter:drop-shadow(0 24px 30px rgba(0,0,0,.35))}
+.car img.photo{filter:none}
+.dots{display:flex;justify-content:center;align-items:center;gap:18px;font-size:13px;color:#bbb;min-height:44px}
+.dots button{width:44px;height:44px;font-size:20px;color:#ddd}
+.dots button:disabled{opacity:.25}
+.info{padding:6px max(24px,env(safe-area-inset-left)) max(18px,env(safe-area-inset-bottom));max-width:640px;width:100%;margin:0 auto}
+.info .no{font-size:12px;letter-spacing:.16em;color:#aaa}
+.info h2{margin:4px 0 0;font-size:clamp(24px,6vw,32px);font-weight:500;letter-spacing:.04em;line-height:1.1;text-transform:uppercase}
+.info .arn{font-size:16px;color:#bbb;text-align:left;direction:rtl;display:block;width:max-content}
+.info .meta{margin:12px 0 4px;font-size:15px}
+.info .d{margin:0 0 14px;font-size:15px;color:#d8d5d0}
+.sizes{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.sizes button{min-width:48px;min-height:44px;border:1px solid #777;color:#eee}
+.sizes button.on{background:#f2f0ed;color:#222;border-color:#f2f0ed}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.acts button,.acts a{min-height:48px;padding:0 20px;display:inline-flex;align-items:center;justify-content:center;font-weight:500;font-size:15px;text-decoration:none}
+.acts .add{background:#fff;color:#1a1a1a}
+.acts .add:disabled{background:#555;color:#aaa}
+.acts .ow{border:1px solid #bbb;color:#f2f0ed}
+.edn{margin-top:14px;font-size:13px;color:#aaa;border-bottom:1px solid #666;display:inline-block;padding-bottom:3px}
+.err{color:#ff8a80;font-size:13px;min-height:18px;margin:-6px 0 8px}
+/* white sheet */
+.veil{position:fixed;inset:0;z-index:31;background:rgba(0,0,0,.25);opacity:0;visibility:hidden;transition:.3s}
+.veil.on{opacity:1;visibility:visible}
+.sheet{position:fixed;top:0;right:0;bottom:0;z-index:32;width:min(440px,100%);background:#fff;transform:translateX(102%);transition:transform .38s cubic-bezier(.2,.7,.2,1);display:flex;flex-direction:column}
+.sheet.on{transform:none}
+.sh{display:flex;justify-content:space-between;align-items:center;padding:max(10px,env(safe-area-inset-top)) 16px 10px 20px;border-bottom:1px solid var(--line);font-size:14px;letter-spacing:.14em}
+.sh button{width:48px;height:48px;font-size:26px}
+.sb{flex:1;overflow:auto;padding:18px 20px 28px}
+.ci{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.ci img{width:72px;height:72px;object-fit:contain;background:#f6f5f3}
+.ci .n{font-weight:500;line-height:1.25}
+.ci .m{font-size:13px;color:var(--mute)}
+.ci .rm{font-size:13px;color:var(--mute);text-decoration:underline;min-height:44px}
+.tot{display:flex;justify-content:space-between;padding:8px 0;font-size:15px}
+.tot.g{font-weight:600;font-size:18px;border-top:1px solid var(--ink);margin-top:6px;padding-top:12px}
+.big{width:100%;min-height:52px;background:var(--ink);color:#fff;font-weight:500;font-size:16px;margin-top:14px}
+.empty{text-align:center;color:var(--mute);padding:50px 0 10px}
+form label{display:block;font-size:13px;color:var(--mute);margin:14px 0 6px}
+form input,form select{width:100%;min-height:46px;padding:10px 12px;border:1px solid #cfcac4;border-radius:0;font:16px "Instrument Sans",sans-serif;background:#fff;color:var(--ink)}
+.pay{display:grid;gap:8px}
+.pay label{display:flex;gap:10px;align-items:center;margin:0;padding:12px;border:1px solid #cfcac4;color:var(--ink);font-size:15px;cursor:pointer}
+.pay input{width:20px;min-height:20px;accent-color:#1a1a1a}
+.ferr{color:#b3261e;font-size:13px;min-height:18px;margin-top:8px}
+/* the house */
+.house{position:fixed;inset:0;z-index:35;overflow:auto;background:#fdfcfa;background-image:linear-gradient(#efebe6 1px,transparent 1px),linear-gradient(90deg,#efebe6 1px,transparent 1px);background-size:44px 44px;opacity:0;visibility:hidden;transition:.4s}
+.house.on{opacity:1;visibility:visible}
+.house .x{position:sticky;top:0;float:right;width:52px;height:52px;font-size:26px;margin:max(4px,env(safe-area-inset-top)) 6px 0 0;z-index:2}
+.hw{max-width:560px;margin:0 auto;padding:20px 24px 90px}
+.hw .lg{display:block;width:min(78%,340px);margin:20px auto 6px;mix-blend-mode:multiply}
+.hw h1{margin:0;text-align:center;font:500 30px "Noto Naskh Arabic",serif}
+.hw .sub{text-align:center;color:var(--mute);margin:0 0 30px}
+.hw h3{font-size:13px;font-weight:500;letter-spacing:.14em;margin:34px 0 10px;text-transform:uppercase}
+.hw h3 span{font-family:"Noto Naskh Arabic",serif;letter-spacing:0;text-transform:none;font-size:14px}
+.hw p{margin:0 0 14px;font-size:16px;line-height:1.65}
+.hw p.ar{text-align:right;padding-top:14px;border-top:1px solid var(--line);color:#333}
+.hw figure{margin:34px 0 0}
+.hw figure img{width:100%;border-radius:14px;display:block}
+.hw figcaption{font-size:13px;color:var(--mute);margin-top:8px}
+.kv{width:100%;border-collapse:collapse;margin:16px 0}
+.kv td{padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.kv td:first-child{color:var(--mute);width:38%}
+.q{font-size:15px;color:#333;margin:0 0 8px}
+.hw .ig{display:inline-block;margin-top:20px;font-size:16px;text-decoration:underline;min-height:44px}
+.toast{position:fixed;top:70px;left:50%;transform:translate(-50%,-10px);background:var(--ink);color:#fff;padding:10px 18px;font-size:14px;z-index:60;opacity:0;transition:.3s;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+#fallback{display:none;position:fixed;inset:70px 0 90px;overflow-x:auto;z-index:3;gap:18px;padding:0 20px;align-items:center;scroll-snap-type:x mandatory}
+#fallback button{flex:0 0 70%;scroll-snap-align:center;text-align:left}
+#fallback img{width:100%;height:46vh;object-fit:contain}
+@media(min-width:900px){.piece{flex-direction:row;align-items:center}.piece .stage{flex:1.3;display:flex;flex-direction:column;height:100%}.piece .info{flex:1}}
+@media(prefers-reduced-motion:reduce){#intro img{animation:none}}
+</style>
+</head>
+<body>
+<canvas id="scene" aria-label="Corridor of 69 R7R7A pieces"></canvas>
+<div class="top">
+  <button id="mus" aria-pressed="true">♪ on</button>
+  <button class="bag" id="bagBtn">bag <b id="bc">0</b></button>
+  <button id="houseBtn">the house ›</button>
+</div>
+<div id="hintC">SWIPE RIGHT · WALK IN<br>SWIPE LEFT · WALK BACK</div>
+<div class="bot">
+  <button id="back"><small>‹</small>Back</button>
+  <p>drag or swipe to walk · tap a piece to step in</p>
+  <button id="walk"><small>›</small>Walk in</button>
+</div>
+<div id="fallback"></div>
+
+<section id="intro">
+  <div>
+    <img src="img/logo3d.webp" alt="69 R7R7A">
+    <button class="shop" id="shopNow">shop now</button>
+    <button class="about" id="aboutUs">about us</button>
+  </div>
+</section>
+
+<section class="piece" id="piece" role="dialog" aria-modal="true" aria-labelledby="pName">
+  <button class="x" id="pX" aria-label="Close">&times;</button>
+  <div class="stage"><div class="car" id="car"></div>
+  <div class="dots"><button id="cPrev" aria-label="Previous photo">‹</button><span id="cNum">1 / 1</span><button id="cNext" aria-label="Next photo">›</button></div></div>
+  <div class="info">
+    <div class="no" id="pNo">PIECE 01</div>
+    <h2 id="pName"></h2>
+    <span class="arn ar" id="pAr"></span>
+    <div class="meta" id="pMeta"></div>
+    <p class="d">Every piece is handmade in the <span class="ar">رحرحة</span> workshop in Cairo — 1 of 69, and it ships worldwide.</p>
+    <div class="sizes" id="pSizes"></div>
+    <div class="err" id="pErr"></div>
+    <div class="acts"><button class="add" id="pAdd">Add to bag</button><a class="ow" id="pWa" href="#">Order on WhatsApp ↗</a></div>
+    <div class="edn">1 / 69 ♻</div>
+  </div>
+</section>
+
+<div class="veil" id="veil"></div>
+<aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shT">
+  <div class="sh"><span id="shT">BAG</span><button id="shX" aria-label="Close">&times;</button></div>
+  <div class="sb" id="sb"></div>
+</aside>
+
+<section class="house" id="house" aria-label="The house">
+  <button class="x" id="hX" aria-label="Close">&times;</button>
+  <div class="hw">
+    <img class="lg" src="img/logo_line.webp" alt="">
+    <h1>رحرحة</h1>
+    <p class="sub"><span class="ar">أرشيف رحرحة</span> — who we are, why we upcycle, where we stand</p>
+
+    <h3>Who we are · <span>مين إحنا</span></h3>
+    <p>69 R7R7A is an Egyptian upcycling studio, founded in Cairo in 2018 by Youssef Gamal and Jomana El Bendary, who met at Helwan University's Faculty of Fine Arts. The name is the idea: "r7r7a" from freedom, ease and lightness of spirit, and "69" two mirrored numbers holding each other, like yin and yang.</p>
+    <p class="ar">٦٩ رحرحة ستوديو مصري لإعادة التدوير، اتأسس في القاهرة سنة ٢٠١٨ على إيد يوسف جمال وجمانة البنداري، اللي اتقابلوا في كلية الفنون الجميلة، جامعة حلوان. الاسم هو الفكرة: «رحرحة» من الحرية والراحة وخفة الروح، و«٦٩» رقمين متعاكسين ماسكين في بعض، زي الين واليانج.</p>
+
+    <h3>Why upcycling · <span>ليه التدوير</span></h3>
+    <p>Fashion is one of the most polluting industries on earth. Every year, tons of clothing are burned or buried while new garments are made from scratch. Upcycling breaks that cycle: it takes what already exists and gives it a second life of higher value - no new raw material, no mass production, less waste in the ground and less carbon in the air. Circular clothing is not a trend; it is how dressing survives this century.</p>
+    <p class="ar">الموضة من أكتر الصناعات تلويثًا للعالم. كل سنة، هدوم بتتحرق أو تتدفن، وفي نفس الوقت هدوم جديدة بتتعمل من الصفر. إعادة التدوير بتكسر الدورة دي: بتاخد الموجود أصلًا وبتديله حياة تانية أغلى - من غير خامات جديدة، ومن غير إنتاج ضخم، وزبالة أقل في الأرض وكربون أقل في الهوا. التدوير مش موضة عابرة، دي الطريقة اللي اللبس هيعيش بيها القرن ده.</p>
+
+    <h3>Our place in Egypt · <span>مكاننا في مصر</span></h3>
+    <p>In Egypt, we work from the street's own memory: a grandmother's blanket (koffertit teta), a traffic sign, a car license banner, old denim. We sew them back into the culture as one-of-one pieces, fully handmade in our Cairo studio - so the world reads Egyptian everyday life as luxury, in our own Arabic tongue.</p>
+    <p class="ar">في مصر، إحنا شغالين من ذاكرة الشارع نفسه: كوفرتة تيتا، علامة مرور، بنر لوحات العربيات، وجينز قديم. بنرجّعهم للثقافة تاني قطع ماتتكررش، كلها شغل إيد في ورشتنا في القاهرة - عشان العالم يقرا حياتنا اليومية المصرية كرفاهية، وبلغتنا العربية.</p>
+
+    <h3>What we've made · <span>اللي عملناه</span></h3>
+    <p>El Kofferta (2024), a full coat from a grandmother's blanket · El Mahrousa (Oct 2026), the Monday drop of Oct 19 · Fall 2026 collection, limited quantity · the Egyptian Car Banner bag (Oct 2026), limited edition. Every piece one-of-one, fully handmade in the Cairo studio.</p>
+    <p class="ar">الكوفرتة (٢٠٢٤): بالطو كامل من بطانية تيتا · المحروسة (أكتوبر ٢٠٢٦): دروب يوم ١٩ أكتوبر · مجموعة خريف ٢٠٢٦ بكمية محدودة · شنطة بنر اللوحات المصرية (أكتوبر ٢٠٢٦) إصدار محدود. كل قطعة ماتتكررش، وكلها شغل إيد من الأول للآخر في ورشة القاهرة.</p>
+
+    <h3>Press · <span>الصحافة</span></h3>
+    <p>Al-Masry Al-Youm (May 2024) · CairoScene profile (Jul 2025) · MILLE WORLD (Aug 2025) · CairoScene flea market (Oct 2025) · CairoScene / SceneNow on the car banner bag (Oct 2026) · Complex MENA (Oct 2026).</p>
+
+    <figure><img src="img/workshop.webp" alt="The 69 R7R7A workshop in Cairo"><figcaption>From the archive — the workshop, Cairo.</figcaption></figure>
+    <table class="kv"><tr><td>Based</td><td>Cairo</td></tr><tr><td>Ships</td><td>Worldwide</td></tr><tr><td>Making</td><td>Upcycled, handmade</td></tr><tr><td>Contact</td><td><a href="https://www.instagram.com/69_r7r7a">@69_r7r7a on Instagram</a></td></tr><tr><td>WhatsApp</td><td><a href="https://wa.me/201144263092">01144263092</a></td></tr></table>
+    <p class="q">"This Egyptian brand turned a license plate into a bag and it goes hard." — Complex MENA</p>
+    <p class="q">"This designer made a bag that looks like an Egyptian car license plate." — CairoScene</p>
+    <a class="ig" href="https://www.instagram.com/69_r7r7a">@69_r7r7a ↗</a> &nbsp; <a class="ig" href="https://www.tiktok.com/@69_r7r7a">TikTok ↗</a> &nbsp; <a class="ig" href="https://www.facebook.com/share/1E5NCyVDJp/">Facebook ↗</a>
+  </div>
+</section>
+
+<a class="wa" href="https://wa.me/201144263092" aria-label="WhatsApp 01144263092"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="#25d366" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.5 4.9 2.7 1.1 3.3.9 3.9.8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+<div class="toast" id="toast"></div>
+
+<script src="three.min.js"></script>
+<script>
+{
+const WA='201144263092';
+const P=[
+ {no:'01',name:'Egyptian Car Banner Bag',ar:'شنطة بنر العربية المصرية',price:1200,mat:'Upcycled car banner',img:['img/carbag.webp'],sizes:['One size']},
+ {no:'02',name:'69 ح ر Bag',ar:'شنطة ٦٩',price:6900,mat:'Upcycled',img:['img/bag69.webp','img/bag69_life.webp'],sizes:['One size']},
+ {no:'03',name:'Belt',ar:'حزام',price:2200,mat:'Upcycled',img:['img/belt.webp'],sizes:['S','M','L']},
+ {no:'04',name:'Black Long Sleeve Guard',ar:'لونج سليف جارد',price:750,mat:'Upcycled',img:['img/guard.webp'],sizes:['S','M','L','XL']},
+ {no:'05',name:'69 X Chetah Sleeve 2',ar:'٦٩ × شيتا سليف ٢',price:1500,mat:'Upcycled',img:['img/chb.webp'],sizes:['S','M','L','XL']},
+ {no:'06',name:'69 X Chetah Sleeve',ar:'٦٩ × شيتا سليف',price:1500,mat:'Upcycled',img:['img/chw_white.webp'],sizes:['S','M','L','XL']},
+ {no:'08',name:'Sparkle Light Cap',ar:'كاب سباركل',price:1500,mat:'Upcycled',img:['img/cap.webp'],sizes:['One size']},
+ {no:'19',name:'Red Pop Guard T-Shirt',ar:'تيشيرت ريد بوب جارد',price:1500,mat:'Upcycled',img:['img/redpop.webp'],sizes:['S','M','L','XL'],sold:1},
+ {no:'20',name:'Red Gragh T-Shirt',ar:'تيشيرت ريد جراف',price:1500,mat:'Upcycled',img:['img/redgragh.webp'],sizes:['S','M','L','XL'],sold:1}
+];
+const N=P.length,$=s=>document.getElementById(s),fmt=n=>'EGP '+n.toLocaleString('en-US');
+function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>e.classList.remove('on'),1800);}
+const wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
+
+/* ---------- music: plays music.mp3 if present, otherwise a soft generated pad ---------- */
+let musicOn=true,au=null,ctx=null,pad=null;
+const mp3=new Audio('music.mp3');mp3.loop=true;mp3.preload='auto';let hasMp3=false;
+mp3.addEventListener('canplaythrough',()=>hasMp3=true,{once:true});
+function startPad(){try{ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();if(pad)return;
+ const g=ctx.createGain();g.gain.value=0;g.connect(ctx.destination);g.gain.linearRampToValueAtTime(.05,ctx.currentTime+3);
+ const f=ctx.createBiquadFilter();f.type='lowpass';f.frequency.value=900;f.connect(g);
+ const notes=[[110,164.8,220,277.2],[98,146.8,196,246.9],[87.3,130.8,174.6,220],[98,146.8,196,293.7]];let k=0;
+ const os=notes[0].map(fr=>{const o=ctx.createOscillator();o.type='sine';o.frequency.value=fr;const og=ctx.createGain();og.gain.value=.25;o.connect(og);og.connect(f);o.start();return o;});
+ const step=()=>{k=(k+1)%notes.length;os.forEach((o,i)=>o.frequency.linearRampToValueAtTime(notes[k][i],ctx.currentTime+2.5));};
+ pad={g,t:setInterval(step,7000)};ctx.resume&&ctx.resume();}catch(e){}}
+function stopPad(){if(!pad)return;try{pad.g.gain.linearRampToValueAtTime(0,ctx.currentTime+.6);}catch(e){}const p=pad;pad=null;setTimeout(()=>{clearInterval(p.t);try{p.g.disconnect()}catch(e){}},700);}
+function music(on){musicOn=on;$('mus').textContent=on?'♪ on':'♪ off';$('mus').setAttribute('aria-pressed',on);
+ if(on){if(hasMp3){mp3.play().catch(()=>{});}else{mp3.play().then(()=>{hasMp3=true}).catch(()=>startPad());}}else{mp3.pause();stopPad();}}
+$('mus').onclick=()=>music(!musicOn);
+
+/* ---------- bag ---------- */
+let bag=[];try{bag=JSON.parse(localStorage.getItem('r7bag')||'[]')}catch(e){}
+bag=bag.filter(x=>P.find(p=>p.no===x.no));
+const save=()=>{try{localStorage.setItem('r7bag',JSON.stringify(bag))}catch(e){};$('bc').textContent=bag.length;};
+const byNo=no=>P.find(p=>p.no===no);
+
+/* ---------- piece sheet ---------- */
+let pOpen=-1,sz='';
+function openPiece(i){const p=P[i];pOpen=i;sz=p.sizes.length===1?p.sizes[0]:'';
+ $('car').innerHTML=p.img.map(s=>`<div><img src="${s}" alt="${p.name}" class="${/life/.test(s)?'photo':''}"></div>`).join('');$('car').scrollLeft=0;
+ $('pNo').textContent='PIECE '+p.no;$('pName').textContent=p.name;$('pAr').textContent=p.ar;
+ $('pMeta').textContent=fmt(p.price)+' · '+p.mat+' · handmade'+(p.sold?' · sold out':'');
+ $('pSizes').innerHTML=p.sizes.length>1?p.sizes.map(s=>`<button data-s="${s}">${s}</button>`).join(''):'';$('pErr').textContent='';
+ $('pAdd').disabled=!!p.sold;$('pAdd').textContent=p.sold?'Sold out':(bag.some(x=>x.no===p.no)?'In your bag':'Add to bag');
+ $('pWa').href=wa(`Hi 69 R7R7A, I'd like to order: ${p.name} (piece ${p.no}) — ${fmt(p.price)}`);
+ $('pWa').textContent=p.sold?'Ask on WhatsApp ↗':'Order on WhatsApp ↗';
+ carNum();$('piece').classList.add('on');setTimeout(()=>$('pX').focus(),60);}
+function closePiece(){$('piece').classList.remove('on');pOpen=-1;}
+$('pX').onclick=closePiece;
+$('pSizes').onclick=e=>{const b=e.target.closest('button');if(!b)return;sz=b.dataset.s;[...$('pSizes').children].forEach(x=>x.classList.toggle('on',x===b));$('pErr').textContent='';};
+$('pAdd').onclick=()=>{const p=P[pOpen];if(p.sold)return;if(bag.some(x=>x.no===p.no)){bagView();return;}if(!sz){$('pErr').textContent='Choose a size';return;}
+ bag.push({no:p.no,s:sz});save();$('pAdd').textContent='In your bag';toast('Added to your bag');};
+const car=$('car');
+function carNum(){const n=car.children.length,i=Math.round(car.scrollLeft/Math.max(1,car.clientWidth));$('cNum').textContent=(i+1)+' / '+n;$('cPrev').disabled=i<=0;$('cNext').disabled=i>=n-1;}
+car.addEventListener('scroll',()=>{clearTimeout(carNum.t);carNum.t=setTimeout(carNum,60)});
+$('cPrev').onclick=()=>car.scrollBy({left:-car.clientWidth,behavior:'smooth'});
+$('cNext').onclick=()=>car.scrollBy({left:car.clientWidth,behavior:'smooth'});
+
+/* ---------- white sheet: bag & checkout ---------- */
+function show(t,h){$('shT').textContent=t;$('sb').innerHTML=h;$('sb').scrollTop=0;$('sheet').classList.add('on');$('veil').classList.add('on');}
+function hide(){$('sheet').classList.remove('on');$('veil').classList.remove('on');}
+$('shX').onclick=hide;$('veil').onclick=hide;
+function bagView(){closePiece();
+ if(!bag.length){show('BAG','<div class="empty">Your bag is empty.<br>Walk the corridor and step into a piece.</div><button class="big" id="go">Back to the corridor</button>');$('go').onclick=hide;return;}
+ const sub=bag.reduce((a,x)=>a+byNo(x.no).price,0);
+ show('BAG',bag.map((x,k)=>{const p=byNo(x.no);return `<div class="ci"><img src="${p.img[0]}" alt=""><div><div class="n">${p.name}</div><div class="m">${x.s} · ${fmt(p.price)} · 1 of 69</div></div><button class="rm" data-r="${k}">Remove</button></div>`}).join('')+
+ `<div class="tot" style="margin-top:12px"><span>Subtotal</span><span>${fmt(sub)}</span></div><button class="big" id="co">Checkout</button>`);
+ $('sb').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.r!==undefined){bag.splice(+b.dataset.r,1);save();bagView();}else if(b.id==='co')checkout();};}
+$('bagBtn').onclick=bagView;
+const SHIP={'Cairo / Giza':70,'Alexandria':85,'Other governorates':100,'Outside Egypt':0};
+function checkout(){const sub=bag.reduce((a,x)=>a+byNo(x.no).price,0);
+ show('CHECKOUT',`<form id="f" novalidate>
+ <label for="fn">Full name</label><input id="fn" autocomplete="name">
+ <label for="fp">Phone</label><input id="fp" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx">
+ <label for="fc">Delivery</label><select id="fc">${Object.keys(SHIP).map(k=>`<option>${k}</option>`).join('')}</select>
+ <label for="fa">Address</label><input id="fa" autocomplete="street-address">
+ <label>Payment</label><div class="pay">
+  <label><input type="radio" name="pm" value="card" checked> Card · Visa, Mastercard, Meeza</label>
+  <label><input type="radio" name="pm" value="cod"> Cash on delivery</label></div>
+ <div class="tot" style="margin-top:16px"><span>Subtotal</span><span>${fmt(sub)}</span></div>
+ <div class="tot"><span>Shipping</span><span id="sh">${fmt(70)}</span></div>
+ <div class="tot g"><span>Total</span><span id="tt">${fmt(sub+70)}</span></div>
+ <div class="ferr" id="fe"></div><button class="big" type="submit">Place order</button></form>`);
+ $('fc').onchange=()=>{const s=SHIP[$('fc').value];$('sh').textContent=s?fmt(s):'Quoted on WhatsApp';$('tt').textContent=fmt(sub+s);};
+ $('f').onsubmit=e=>{e.preventDefault();const name=$('fn').value.trim(),ph=$('fp').value.replace(/\s/g,''),ad=$('fa').value.trim();
+  if(!name||!ad){$('fe').textContent='Please add your name and address';return;}
+  if(!/^\+?\d{8,15}$/.test(ph)){$('fe').textContent='Please add a valid phone number';return;}
+  const card=document.querySelector('input[name=pm]:checked').value==='card',no='69-'+Math.floor(10000+Math.random()*89999),city=$('fc').value;
+  const lines=bag.map(x=>{const p=byNo(x.no);return `• ${p.name} (piece ${p.no}, ${x.s}) — ${fmt(p.price)}`}).join('\n');
+  const msg=`New order ${no}\n${lines}\nTotal: ${$('tt').textContent}\nName: ${name}\nPhone: ${ph}\nDelivery: ${city} — ${ad}\nPayment: ${card?'Card':'Cash on delivery'}`;
+  bag=[];save();
+  show('ORDER',`<div class="empty" style="color:#1a1a1a"><div style="font-size:24px;margin-bottom:8px">Thank you</div>Order ${no} is ready.<br>Send it on WhatsApp to confirm${card?' and get your card payment link':''}.</div><a class="big" style="display:flex;align-items:center;justify-content:center;text-decoration:none;background:#25d366" href="${wa(msg)}">Send order on WhatsApp ↗</a>`);};}
+
+/* ---------- the house ---------- */
+const openHouse=()=>{$('house').classList.add('on');$('house').scrollTop=0;setTimeout(()=>$('hX').focus(),60);};
+$('houseBtn').onclick=openHouse;$('hX').onclick=()=>$('house').classList.remove('on');
+
+/* ---------- corridor ---------- */
+const SP=3.1,Z0=-1.2,CAM0=5,WID=3.4,HT=3.8;
+let three=true,camera,renderer,scene,hits=[],zT=CAM0,zC=CAM0,vel=0,zoom=1,zoomC=1,baseFov=60,portrait=false,red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const pz=i=>Z0-i*SP, side=i=>i%2?1:-1, ZEND=pz(N-1)-SP*1.2, stopZ=i=>pz(i)+(portrait?3.5:3.4);
+function nearest(){let b=-1,d=1e9;for(let i=0;i<N;i++){const dd=Math.abs(stopZ(i)-zT);if(dd<d){d=dd;b=i}}return b;}
+function walk(dir){let i;if(dir>0){i=P.findIndex((p,k)=>stopZ(k)<zT-.3);zT=i<0?ZEND+3.4:stopZ(i);}
+ else{i=-1;for(let k=N-1;k>=0;k--)if(stopZ(k)>zT+.3){i=k;break;}zT=i<0?CAM0:stopZ(i);}vel=0;fade();}
+$('walk').onclick=()=>walk(1);$('back').onclick=()=>walk(-1);
+const fade=()=>{$('hintC').style.opacity=0};
+
+function label(p){const c=document.createElement('canvas');c.width=640;c.height=120;const x=c.getContext('2d');x.fillStyle='#222';
+ x.font='600 30px "Instrument Sans",sans-serif';x.fillText((p.no+' · '+p.name+(p.sold?' · SOLD OUT':'')).toUpperCase(),4,40);
+ x.fillStyle='#666';x.font='400 24px "Instrument Sans",sans-serif';x.fillText((fmt(p.price)+' · '+p.mat+' · handmade'+(p.sold?' · sold out':'')).toUpperCase(),4,82);
+ const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=4;return t;}
+function build(imgs){
+ renderer=new THREE.WebGLRenderer({canvas:$('scene'),antialias:true,alpha:false});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.outputEncoding=THREE.sRGBEncoding;
+ scene=new THREE.Scene();scene.background=new THREE.Color(0xffffff);scene.fog=new THREE.Fog(0xffffff,9,30);
+ camera=new THREE.PerspectiveCamera(60,1,.05,100);
+ const lm=new THREE.LineBasicMaterial({color:0xcfcac4});
+ for(const sx of[-1,1])for(const y of[0,HT]){const g=new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(sx*WID,y,CAM0+6),new THREE.Vector3(sx*WID,y,ZEND-4)]);scene.add(new THREE.Line(g,lm));}
+ const fl=new THREE.Mesh(new THREE.PlaneGeometry(WID*2,CAM0-ZEND+12),new THREE.MeshBasicMaterial({color:0xf7f6f4}));fl.rotation.x=-Math.PI/2;fl.position.set(0,-.002,(CAM0+ZEND)/2);scene.add(fl);
+ P.forEach((p,i)=>{const im=imgs[i];if(!im)return;const tx=new THREE.Texture(im);tx.needsUpdate=true;tx.encoding=THREE.sRGBEncoding;tx.anisotropy=4;
+  const ar=im.width/im.height,h=ar>1.3?1.25:1.7,w=Math.min(2.4,h*ar),hh=w/ar,s=side(i);
+  const g=new THREE.Group();g.position.set(s*1.75,0,pz(i));g.rotation.y=-s*.62;
+  const m=new THREE.Mesh(new THREE.PlaneGeometry(w,hh),new THREE.MeshBasicMaterial({map:tx,transparent:true,alphaTest:.02}));m.position.y=1.55;m.userData.i=i;hits.push(m);g.add(m);
+  const sh=new THREE.Mesh(new THREE.CircleGeometry(w*.42,32),new THREE.MeshBasicMaterial({color:0x000000,transparent:true,opacity:.06}));sh.rotation.x=-Math.PI/2;sh.scale.y=.35;sh.position.y=.003;g.add(sh);
+  const lb=new THREE.Mesh(new THREE.PlaneGeometry(1.6,.3),new THREE.MeshBasicMaterial({map:label(p),transparent:true}));lb.position.set(-w/2+.8,1.55-hh/2-.28,0);lb.userData.i=i;hits.push(lb);g.add(lb);
+  scene.add(g);});
+ const di=imgs[N];if(di){const tx=new THREE.Texture(di);tx.needsUpdate=true;tx.encoding=THREE.sRGBEncoding;
+  const d=new THREE.Mesh(new THREE.PlaneGeometry(1.5,1.5*di.height/di.width),new THREE.MeshBasicMaterial({map:tx}));d.position.set(0,1.25,ZEND-1.5);d.userData.door=1;hits.push(d);scene.add(d);}
+ const size=()=>{const w=innerWidth,h=innerHeight;portrait=w<h;renderer.setSize(w,h,false);camera.aspect=w/h;baseFov=portrait?74:56;camera.fov=baseFov*zoomC;camera.updateProjectionMatrix();};
+ addEventListener('resize',size);size();
+ const look=new THREE.Vector3();
+ const loop=()=>{if(Math.abs(vel)>.0005){zT+=vel;vel*=.92;}zT=Math.min(CAM0,Math.max(ZEND+1.8,zT));
+  zC+=(zT-zC)*(red?1:.08);zoomC+=(zoom-zoomC)*.15;const f=baseFov*zoomC;if(Math.abs(camera.fov-f)>.01){camera.fov=f;camera.updateProjectionMatrix();}
+  const ni=nearest(),near=ni>=0?Math.max(0,1-Math.abs(stopZ(ni)-zC)/1.6):0,s=ni>=0?side(ni):0;
+  camera.position.set(-s*near*(portrait?.35:.25),1.5,zC);look.set(s*near*(portrait?1.5:1.1),1.45,zC-4);camera.lookAt(look);
+  renderer.render(scene,camera);requestAnimationFrame(loop);};loop();
+ const cv=$('scene'),ray=new THREE.Raycaster(),v=new THREE.Vector2(),pts=new Map();let sx=0,sy=0,lx=0,lt=0,z0=0,pinch0=0,zm0=1,multi=false,moved=false;
+ const two=()=>{const[a,b]=[...pts.values()];return Math.hypot(a[0]-b[0],a[1]-b[1]);};
+ cv.addEventListener('pointerdown',e=>{pts.set(e.pointerId,[e.clientX,e.clientY]);try{cv.setPointerCapture(e.pointerId)}catch(_){}
+  if(pts.size===1){sx=lx=e.clientX;sy=e.clientY;lt=performance.now();z0=zT;vel=0;moved=false;multi=false;}else if(pts.size===2){multi=true;pinch0=two();zm0=zoom;}});
+ cv.addEventListener('pointermove',e=>{if(!pts.has(e.pointerId))return;pts.set(e.pointerId,[e.clientX,e.clientY]);
+  if(pts.size===2&&pinch0){zoom=Math.max(.55,Math.min(1.3,zm0*pinch0/two()));return;}
+  if(multi)return;const dx=e.clientX-sx;if(Math.abs(dx)>6)moved=true;if(!moved)return;fade();
+  const k=7/Math.max(320,innerWidth);zT=z0-dx*k;const now=performance.now();vel=-(e.clientX-lx)*k*16/Math.max(8,now-lt);lx=e.clientX;lt=now;});
+ const end=e=>{if(!pts.has(e.pointerId))return;pts.delete(e.pointerId);if(pts.size<2)pinch0=0;if(multi){if(!pts.size)multi=false;vel=0;return;}
+  if(moved||Math.abs(e.clientY-sy)>10)return;vel=0;
+  v.set(e.clientX/innerWidth*2-1,-(e.clientY/innerHeight)*2+1);ray.setFromCamera(v,camera);const h=ray.intersectObjects(hits)[0];
+  if(h){if(h.object.userData.door)openHouse();else openPiece(h.object.userData.i);}};
+ cv.addEventListener('pointerup',end);cv.addEventListener('pointercancel',e=>{pts.delete(e.pointerId);pinch0=0;vel=0;});
+ cv.addEventListener('wheel',e=>{e.preventDefault();if(e.ctrlKey){zoom=Math.max(.55,Math.min(1.3,zoom*(1+e.deltaY*.01)));return;}zT+=(e.deltaY+e.deltaX)*.006;fade();},{passive:false});
+}
+addEventListener('keydown',e=>{if(e.key==='Escape'){if($('house').classList.contains('on'))$('house').classList.remove('on');else if(pOpen>=0)closePiece();else hide();return;}
+ if(pOpen>=0||$('house').classList.contains('on')||$('sheet').classList.contains('on')||!$('intro').classList.contains('gone'))return;
+ if(e.key==='ArrowRight'||e.key==='ArrowUp'){e.preventDefault();walk(1);}else if(e.key==='ArrowLeft'||e.key==='ArrowDown'){e.preventDefault();walk(-1);}});
+
+function fallback(){three=false;const f=$('fallback');f.style.display='flex';$('hintC').style.display='none';
+ f.innerHTML=P.map((p,i)=>`<button data-i="${i}"><img src="${p.img[0]}" alt=""><div style="font-weight:600;font-size:13px;margin-top:6px">${p.no} · ${p.name.toUpperCase()}</div><div style="font-size:12px;color:#888">${fmt(p.price)}${p.sold?' · SOLD OUT':''}</div></button>`).join('');
+ f.onclick=e=>{const b=e.target.closest('button[data-i]');if(b)openPiece(+b.dataset.i);};
+ $('walk').onclick=()=>f.scrollBy({left:f.clientWidth*.7,behavior:'smooth'});$('back').onclick=()=>f.scrollBy({left:-f.clientWidth*.7,behavior:'smooth'});}
+const load=s=>new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=s;});
+const fonts=document.fonts&&document.fonts.ready?Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,2000))]):0;
+Promise.all([...P.map(p=>load(p.img[0])),load('img/door.webp'),fonts]).then(a=>{try{if(!window.THREE)throw 0;build(a);}catch(e){fallback();}});
+save();
+const enter=()=>{$('intro').classList.add('gone');music(true);setTimeout(fade,6000);};
+$('shopNow').onclick=enter;$('aboutUs').onclick=()=>{enter();openHouse();};
+}
+</script>
+</body>
+</html>
