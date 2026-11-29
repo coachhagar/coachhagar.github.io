@@ -1356,7 +1356,6 @@ function setLock(st, msg){
 }
 const ls = { get:k => { try{ return localStorage.getItem(k); }catch(e){ return null; } }, set:(k,v) => { try{ v==null ? localStorage.removeItem(k) : localStorage.setItem(k,v); }catch(e){} } };
 async function showEntry(msg){
-  if (ls.get("bsSetup")==="1") { setLock("login", msg); return; }
   setLock("loading");
   try{
     const s = await withTimeout(getDoc(doc(fs, "meta", "setup")));
@@ -1388,7 +1387,7 @@ async function lockSubmit(){
   try{
     if (lockState==="setup") {
       settingUp = true;
-      const cred = await createUserWithEmailAndPassword(auth, toEmail(u), padPw(p));
+      let cred; try{ cred = await createUserWithEmailAndPassword(auth, toEmail(u), padPw(p)); }catch(eC){ if (eC && eC.code === "auth/email-already-in-use") cred = await signInWithEmailAndPassword(auth, toEmail(u), padPw(p)); else throw eC; }
       try{
         const b = writeBatch(fs);
         b.set(doc(fs,"staff",cred.user.uid), {username:u, role:"admin", createdAt:Date.now()});
