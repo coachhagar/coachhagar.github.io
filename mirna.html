@@ -57,6 +57,12 @@ nav.days a{text-decoration:none;font-weight:700;font-size:13px;padding:6px 14px;
 .wk{font-size:13.5px;margin:6px 0 10px}
 .why{font-size:12.5px;color:var(--mute);margin:10px 0 0}
 .mis{display:grid;gap:10px;margin-top:8px}
+.jts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.jt{background:var(--bg);border-radius:14px;padding:8px 10px;min-width:0}
+.jt h4{font-family:'Poppins',sans-serif;font-size:12.5px;text-align:right;line-height:1.3}
+.jt img{display:block;width:100%;height:120px;object-fit:contain;background:#fff;border-radius:10px;margin-top:6px}
+.jt em{display:block;font-style:normal;font-weight:700;font-size:11.5px;color:var(--dc);margin-top:4px}
+.jt p{margin:2px 0 0;font-size:12px;line-height:1.6}
 .mi{background:var(--bg);border-radius:16px;padding:10px 12px}
 .mh{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
 .mi img{display:block;width:100%;height:190px;object-fit:contain;background:#fff;border-radius:12px;margin-top:8px}
@@ -106,8 +112,8 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   <h1>MIRNA<span>STRONG &amp; LEAN</span></h1>
   <div class="by">C/ Hagar Gamal</div>
   <div class="chips"><span>🔥 دهون البطن</span><span>🦵 رجل وجلوتس</span><span>🧍‍♀️ وقفة الضهر</span><span>🛡️ آمن على الرقبة</span></div>
-  <div class="stats"><div><b>3</b><small>DAYS / WEEK</small></div><div><b>8</b><small>EXERCISES</small></div><div><b>70</b><small>MIN</small></div><div><b>4</b><small>WEEKS</small></div></div>
-  <p class="tm" dir="rtl">⏱️ وقت التمرين حوالي <b>70 دقيقة</b>: تسخين 12 دقيقة، والتمارين 55 دقيقة، والإطالات 3 دقايق. وبعدها الكارديو: <b>20–25 دقيقة</b> في اليوم الأول، و<b>20 دقيقة</b> في التاني، و<b>25–30 دقيقة</b> في التالت.</p>
+  <div class="stats"><div><b>3</b><small>DAYS / WEEK</small></div><div><b>8</b><small>EXERCISES</small></div><div><b>75</b><small>MIN</small></div><div><b>4</b><small>WEEKS</small></div></div>
+  <p class="tm" dir="rtl">⏱️ وقت التمرين حوالي <b>75 دقيقة</b>: تسخين 15 دقيقة (مشي + مفاصل + تراي وبطن)، والتمارين 55 دقيقة، والإطالات 3 دقايق. وبعدها الكارديو: <b>20–25 دقيقة</b> في اليوم الأول، و<b>20 دقيقة</b> في التاني، و<b>25–30 دقيقة</b> في التالت.</p>
 </div></div>
 <nav class="days"><a href="#d1" style="background:#e76f51">يوم 1 · رجل</a><a href="#d2" style="background:#2a9d8f">يوم 2 · ضهر وصدر</a><a href="#d3" style="background:#7b4fa3">يوم 3 · جسم كامل</a></nav>
 <div class="wrap">
@@ -137,8 +143,11 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   <header class="dh"><div class="dn">01</div><div><small>DAY 1</small><h2>رجل وجلوتس</h2><p dir="ltr">LOWER BODY · Quads · Hamstrings · Glutes · Calves</p></div></header>
 
   <div class="blk"><h5>🔥 التسخين · <span dir="ltr">Warm-Up</span></h5>
-    <p class="wk" dir="rtl"><b dir="ltr">Treadmill 8 min</b> مشي مريح والسرعة بتزيد شوية بشوية، وبعدين التمرينتين دول:</p>
-    <div class="mis"><div class="mi"><div class="mh"><span class="tg">تراي</span><h4 dir="ltr">Dumbbell Triceps Kickback</h4><em><bdi dir="ltr">15</bdi> × <bdi dir="ltr">2</bdi></em></div><img src="" data-i="0" alt="Dumbbell Triceps Kickback"><p dir="rtl">دمبل خفيف في كل إيد. ميلي لقدام وضهرك مفرود وركبك مثنية سنة، والكوع لازق جنبك. افردي دراعك لورا لحد ما يتفرد وsqueeze التراي ثانية، وارجعي بالراحة. الكوع ثابت ميتحركش.</p><a class="vl sm" href="https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-tricep-kickback-side.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="mi"><div class="mh"><span class="tg">بطن من تحت</span><h4 dir="ltr">Flutter Kicks</h4><em><bdi dir="ltr">20</bdi> × <bdi dir="ltr">2</bdi> (<bdi dir="ltr">10</bdi> كل رجل)</em></div><img src="" data-i="1" alt="Flutter Kicks"><p dir="rtl">نامي على ضهرك ورجليكي مفرودين، وإيديكي جنبك أو تحت وسطك. شدي بطنك من تحت ولزقي أسفل ضهرك في الأرض، وارفعي رجليكي شوية من الأرض، وحركيهم فوق وتحت بالتبادل حركات صغيرة. لو أسفل ضهرك بيتشد ارفعي رجليكي لفوق أكتر.</p><a class="vl sm" href="https://videos.ctfassets.net/0k812o62ndtw/5z6w37Byh0iQZe2PvCJTVy/3bf0ea9e3501141b51f5204d59c43bc8/0139_-_Scissor_Kickd1e1fb03c91eb8b39e71f7af431db791.mp4" target="_blank" rel="noopener">▶ فيديو</a></div></div>
+    <p class="wk" dir="rtl"><b>1 · </b><b dir="ltr">Treadmill 8 min</b> مشي مريح والسرعة بتزيد شوية بشوية.</p>
+    <p class="wk" dir="rtl"><b>2 · تسخين المفاصل</b> (حوالي 3 دقايق، حركات بطيئة من غير وزن):</p>
+    <div class="jts"><div class="jt"><h4 dir="ltr">Ankle Circles</h4><img src="" data-i="0" alt="Ankle Circles"><em><bdi dir="ltr">10</bdi> كل اتجاه · كل رجل</em><p dir="rtl">اسندي إيدك على حاجة، وارفعي رجل شوية ولفّي رسغ رجلك دواير لبرة وبعدين لجوه.</p><a class="vl sm" href="https://media.physitrack.com/exercises/89081626-48f3-41ef-b674-6f0407bcbc36/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="jt"><h4 dir="ltr">Wrist Circles</h4><img src="" data-i="1" alt="Wrist Circles"><em><bdi dir="ltr">10</bdi> كل اتجاه</em><p dir="rtl">لفّي رسغ إيديكي الاتنين دواير بالراحة لبرة وبعدين لجوه.</p><a class="vl sm" href="https://media.physitrack.com/exercises/524b5d4d-da8b-45b0-a665-6683ec46b264/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="jt"><h4 dir="ltr">Standing Hip Circles</h4><img src="" data-i="2" alt="Standing Hip Circles"><em><bdi dir="ltr">8</bdi> كل اتجاه · كل رجل</em><p dir="rtl">إيديكي على وسطك. ارفعي ركبة لقدام، ولفّيها للجنب وبعدين لورا ونزّليها، وبعدين اعكسي الاتجاه. لو التوازن صعب اسندي على الحيطة.</p><a class="vl sm" href="https://media.physitrack.com/exercises/df2dbfcc-055d-4e28-a72d-45a83b422556/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="jt"><h4 dir="ltr">Leg Swings</h4><img src="" data-i="3" alt="Leg Swings"><em><bdi dir="ltr">10</bdi> كل رجل</em><p dir="rtl">اسندي إيدك على الحيطة، ومرجحي رجل لقدام ولورا بالراحة، والمرجحة تكبر شوية بشوية. ضهرك مفرود.</p><a class="vl sm" href="https://media.physitrack.com/exercises/38e2b291-628b-4c1c-ae0c-27a2febfcd6c/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="jt"><h4 dir="ltr">Standing Trunk Rotation</h4><img src="" data-i="4" alt="Standing Trunk Rotation"><em><bdi dir="ltr">10</bdi> كل ناحية</em><p dir="rtl">رجليكي بعرض كتافك ودراعاتك سايبة. لفّي جسمك يمين وشمال بالراحة ودراعاتك بتلف معاكي. راسك بتلف مع جسمك مش لوحدها.</p><a class="vl sm" href="https://media.physitrack.com/exercises/6f24aa37-f01e-402b-832b-05da356b976c/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div></div>
+    <p class="wk" dir="rtl" style="margin-top:14px"><b>3 · </b>وبعدين التمرينتين دول:</p>
+    <div class="mis"><div class="mi"><div class="mh"><span class="tg">تراي</span><h4 dir="ltr">Dumbbell Triceps Kickback</h4><em><bdi dir="ltr">15</bdi> × <bdi dir="ltr">2</bdi></em></div><img src="" data-i="5" alt="Dumbbell Triceps Kickback"><p dir="rtl">دمبل خفيف في كل إيد. ميلي لقدام وضهرك مفرود وركبك مثنية سنة، والكوع لازق جنبك. افردي دراعك لورا لحد ما يتفرد وsqueeze التراي ثانية، وارجعي بالراحة. الكوع ثابت ميتحركش.</p><a class="vl sm" href="https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-tricep-kickback-side.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="mi"><div class="mh"><span class="tg">بطن من تحت</span><h4 dir="ltr">Flutter Kicks</h4><em><bdi dir="ltr">20</bdi> × <bdi dir="ltr">2</bdi> (<bdi dir="ltr">10</bdi> كل رجل)</em></div><img src="" data-i="6" alt="Flutter Kicks"><p dir="rtl">نامي على ضهرك ورجليكي مفرودين، وإيديكي جنبك أو تحت وسطك. شدي بطنك من تحت ولزقي أسفل ضهرك في الأرض، وارفعي رجليكي شوية من الأرض، وحركيهم فوق وتحت بالتبادل حركات صغيرة. لو أسفل ضهرك بيتشد ارفعي رجليكي لفوق أكتر.</p><a class="vl sm" href="https://videos.ctfassets.net/0k812o62ndtw/5z6w37Byh0iQZe2PvCJTVy/3bf0ea9e3501141b51f5204d59c43bc8/0139_-_Scissor_Kickd1e1fb03c91eb8b39e71f7af431db791.mp4" target="_blank" rel="noopener">▶ فيديو</a></div></div>
     <p class="why" dir="rtl">💡 كل يوم في التسخين تمرين للتراي وتمرين عشان البطن من تحت.</p>
   </div>
 
@@ -146,7 +155,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   <div class="exs">
   <article class="ex" data-name="Dumbbell Goblet Squat">
     <div class="eh"><span class="no">01</span><h3 dir="ltr">Dumbbell Goblet Squat</h3></div>
-    <div class="ph"><img src="" data-i="2" alt="Dumbbell Goblet Squat"></div>
+    <div class="ph"><img src="" data-i="7" alt="Dumbbell Goblet Squat"></div>
     <div class="bd">
       <div class="tls"><div class="tl"><small>Sets</small><b dir="ltr">3</b></div><div class="tl"><small>Reps</small><b dir="ltr">12</b></div><div class="tl"><small>Load</small><b dir="ltr">Dumbbell 6–10 kg</b></div><div class="tl"><small>Rest</small><b dir="ltr">60s</b></div></div>
       <p class="tx" dir="rtl">امسكي الدمبل قدام صدرك بإيديكي الاتنين، ورجليكي أوسع من وسطك سنة. انزلي لورا كإنك هتقعدي على كرسي لحد ما فخدك يبقى موازي للأرض، واطلعي من كعبك وsqueeze الجلوتس فوق.</p><p class="nk" dir="rtl">⚠️ الدمبل لازق في صدرك مش في رقبتك، وعينك قدامك.</p>
@@ -156,7 +165,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   </article>
   <article class="ex" data-name="Dumbbell Split Squat">
     <div class="eh"><span class="no">02</span><h3 dir="ltr">Dumbbell Split Squat</h3></div>
-    <div class="ph"><img src="" data-i="3" alt="Dumbbell Split Squat"></div>
+    <div class="ph"><img src="" data-i="8" alt="Dumbbell Split Squat"></div>
     <div class="bd">
       <div class="tls"><div class="tl"><small>Sets</small><b dir="ltr">3</b></div><div class="tl"><small>Reps</small><b dir="ltr">10 each leg</b></div><div class="tl"><small>Load</small><b dir="ltr">Dumbbell 3–5 kg / hand</b></div><div class="tl"><small>Rest</small><b dir="ltr">75s</b></div></div>
       <p class="tx" dir="rtl">دمبل في كل إيد جنبك. رجل قدام ورجل ورا والمسافة بينهم خطوة كبيرة، والرجلين ثابتين مكانهم من غير خطوات. انزلي لتحت لحد ما ركبة الرجل اللي ورا تقرب من الأرض، واطلعي بكعب الرجل اللي قدام. خلّصي العدات وبدّلي.</p><p class="nk" dir="rtl">⚠️ كتافك نازلة وصدرك مفرود، وعينك قدامك.</p>
@@ -166,7 +175,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   </article>
   <article class="ex" data-name="Donkey Kicks">
     <div class="eh"><span class="no">03</span><h3 dir="ltr">Donkey Kicks</h3></div>
-    <div class="ph"><img src="" data-i="4" alt="Donkey Kicks"></div>
+    <div class="ph"><img src="" data-i="9" alt="Donkey Kicks"></div>
     <div class="bd">
       <div class="tls"><div class="tl"><small>Sets</small><b dir="ltr">3</b></div><div class="tl"><small>Reps</small><b dir="ltr">15 each side</b></div><div class="tl"><small>Load</small><b dir="ltr">Bodyweight → Ankle Weight</b></div><div class="tl"><small>Rest</small><b dir="ltr">45s</b></div></div>
       <p class="tx" dir="rtl">انزلي على إيديكي وركبك، وإيديكي تحت كتافك وركبك تحت وسطك. والركبة مثنية زاوية قايمة، ارفعي رجل لفوق ناحية السقف لحد ما فخدك يبقى في مستوى ضهرك، وsqueeze الجلوتس ثانية، ونزّلي بالراحة من غير ما الركبة تلمس الأرض. خلّصي <bdi dir="ltr">15</bdi> وبدّلي.</p><p class="nk" dir="rtl">⚠️ بصي للأرض بين إيديكي، راسك على امتداد ضهرك. ووسطك ثابت متلفيهوش.</p>
@@ -176,7 +185,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   </article>
   <article class="ex" data-name="45° Back Extension">
     <div class="eh"><span class="no">04</span><h3 dir="ltr">45° Back Extension</h3></div>
-    <div class="ph"><img src="" data-i="5" alt="45° Back Extension"></div>
+    <div class="ph"><img src="" data-i="10" alt="45° Back Extension"></div>
     <div class="bd">
       <div class="tls"><div class="tl"><small>Sets</small><b dir="ltr">3</b></div><div class="tl"><small>Reps</small><b dir="ltr">12</b></div><div class="tl"><small>Load</small><b dir="ltr">Bodyweight</b></div><div class="tl"><small>Rest</small><b dir="ltr">60s</b></div></div>
       <p class="tx" dir="rtl">ظبطي الجهاز بحيث المخدة تحت وسطك بالظبط، وكعوبك تحت المسند. حطي إيديكي متشابكة على صدرك. انزلي لقدام وضهرك مفرود، واطلعي بالجلوتس لحد ما جسمك يبقى خط مستقيم بس، وsqueeze الجلوتس فوق.</p><p class="nk" dir="rtl">⚠️ إيدك على صدرك مش ورا راسك، وراسك على امتداد ضهرك. متطلعيش أعلى من الخط المستقيم.</p>
@@ -186,7 +195,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   </article>
   <article class="ex" data-name="Banded Crab Walk">
     <div class="eh"><span class="no">05</span><h3 dir="ltr">Banded Crab Walk</h3></div>
-    <div class="ph"><img src="" data-i="6" alt="Banded Crab Walk"></div>
+    <div class="ph"><img src="" data-i="11" alt="Banded Crab Walk"></div>
     <div class="bd">
       <div class="tls"><div class="tl"><small>Sets</small><b dir="ltr">3</b></div><div class="tl"><small>Reps</small><b dir="ltr">12 steps each side</b></div><div class="tl"><small>Load</small><b dir="ltr">Mini Band</b></div><div class="tl"><small>Rest</small><b dir="ltr">60s</b></div></div>
       <p class="tx" dir="rtl">حطي الباند الصغير فوق ركبك، وانزلي نص سكوات. امشي للجنب خطوات صغيرة والباند مشدود طول الوقت وركبك لبرة. خلّصي الخطوات وارجعي للناحية التانية.</p><p class="nk" dir="rtl">⚠️ صدرك مفرود وعينك قدامك.</p>
@@ -196,7 +205,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   </article>
   <article class="ex" data-name="Dumbbell Standing Calf Raise">
     <div class="eh"><span class="no">06</span><h3 dir="ltr">Dumbbell Standing Calf Raise</h3></div>
-    <div class="ph"><img src="" data-i="7" alt="Dumbbell Standing Calf Raise"></div>
+    <div class="ph"><img src="" data-i="12" alt="Dumbbell Standing Calf Raise"></div>
     <div class="bd">
       <div class="tls"><div class="tl"><small>Sets</small><b dir="ltr">3</b></div><div class="tl"><small>Reps</small><b dir="ltr">15</b></div><div class="tl"><small>Load</small><b dir="ltr">Dumbbell 4–6 kg / hand</b></div><div class="tl"><small>Rest</small><b dir="ltr">45s</b></div></div>
       <p class="tx" dir="rtl">اقفي وصوابع رجلك على طرف ستيب أو طارة وكعوبك برة، ودمبل في كل إيد جنبك. ارفعي كعوبك لفوق على الآخر واثبتي ثانية، وانزلي بالراحة لحد ما تحسي بشدة في السمانة.</p><p class="nk" dir="rtl">⚠️ الدمبلز متدلية جنبك وكتافك نازلة، متشديهمش لفوق.</p>
@@ -206,7 +215,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   </article><h5 class="sec core">🎯 بطن وكور · <span dir="ltr">Core Finisher</span></h5>
   <article class="ex" data-name="Lying Leg Raise">
     <div class="eh"><span class="no">07</span><h3 dir="ltr">Lying Leg Raise</h3></div>
-    <div class="ph"><img src="" data-i="8" alt="Lying Leg Raise"></div>
+    <div class="ph"><img src="" data-i="13" alt="Lying Leg Raise"></div>
     <div class="bd">
       <div class="tls"><div class="tl"><small>Sets</small><b dir="ltr">3</b></div><div class="tl"><small>Reps</small><b dir="ltr">12</b></div><div class="tl"><small>Load</small><b dir="ltr">Bodyweight</b></div><div class="tl"><small>Rest</small><b dir="ltr">45s</b></div></div>
       <p class="tx" dir="rtl">نامي على بنش أو على الأرض، وامسكي طرف البنش ورا راسك أو حطي إيديكي جنبك. شدي بطنك من تحت ولزقي أسفل ضهرك. ارفعي رجليكي مفرودين مع بعض لحد ما يبقوا عمودي، ونزّليهم بالراحة في <bdi dir="ltr">3</bdi> ثواني لحد ما يقربوا من الأرض من غير ما يلمسوها. لو صعبة اثني ركبك شوية.</p><p class="nk" dir="rtl">⚠️ راسك على البنش طول الوقت، متشديهاش لقدام.</p>
@@ -216,7 +225,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   </article>
   <article class="ex" data-name="Side Plank Hip Dips">
     <div class="eh"><span class="no">08</span><h3 dir="ltr">Side Plank Hip Dips</h3></div>
-    <div class="ph"><img src="" data-i="9" alt="Side Plank Hip Dips"></div>
+    <div class="ph"><img src="" data-i="14" alt="Side Plank Hip Dips"></div>
     <div class="bd">
       <div class="tls"><div class="tl"><small>Sets</small><b dir="ltr">3</b></div><div class="tl"><small>Reps</small><b dir="ltr">12 each side</b></div><div class="tl"><small>Load</small><b dir="ltr">Bodyweight</b></div><div class="tl"><small>Rest</small><b dir="ltr">45s</b></div></div>
       <p class="tx" dir="rtl">نامي على جنبك وسندي على كوعك، والكوع تحت كتفك بالظبط، ورجليكي مفرودين فوق بعض. ارفعي وسطك لحد ما جسمك يبقى خط مستقيم من راسك لرجلك، ونزّلي وسطك لحد ما يقرب من الأرض من غير ما يلمسها، وارفعيه تاني وsqueeze جنب البطن. خلّصي الناحية وبدّلي. لو صعبة اثني ركبك وارتكزي عليها.</p><p class="nk" dir="rtl">⚠️ راسك على امتداد جسمك وعينك قدامك، والكتف اللي ساندة عليه بعيد عن ودنك.</p>
@@ -231,7 +240,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
     <p class="tx" dir="rtl">امشي على التريدميل من غير ما تمسكي في الجهاز، وضهرك مفرود وعينك قدامك.</p>
   </div>
   <div class="blk"><h5>🧘‍♀️ إطالات · <span dir="ltr">Cool-Down</span></h5>
-    <div class="mis"><div class="mi"><div class="mh"><h4 dir="ltr">Quadruped Rock Back</h4><em><bdi dir="ltr">10</bdi> مرات</em></div><img src="" data-i="10" alt="Quadruped Rock Back"><p dir="rtl">على إيديكي وركبك، وافتحي ركبك على قد ما تقدري. ارجعي بوسطك لورا ناحية كعوبك بالراحة لحد ما تحسي بشدة في الفخد من جوه، وارجعي.</p><a class="vl sm" href="https://media.physitrack.com/exercises/6b5f93f9-afcb-44ff-8251-81daf81a15e3/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="mi"><div class="mh"><h4 dir="ltr">Kneeling Hip Flexor Stretch</h4><em><bdi dir="ltr">30</bdi> ثانية كل رجل</em></div><img src="" data-i="11" alt="Kneeling Hip Flexor Stretch"><p dir="rtl">انزلي على ركبة واحدة والرجل التانية قدام، وادفعي وسطك لقدام بالراحة وصدرك مفرود.</p><a class="vl sm" href="https://videos.ctfassets.net/0k812o62ndtw/7qmVfBMjMRfZXo10BkYfjy/2becd2f7a122eb9fd78183be12300d2e/2543_hip_flexors_phone1bdd313826a1cb7be1117a1ca853b9c8.mp4" target="_blank" rel="noopener">▶ فيديو</a></div></div>
+    <div class="mis"><div class="mi"><div class="mh"><h4 dir="ltr">Quadruped Rock Back</h4><em><bdi dir="ltr">10</bdi> مرات</em></div><img src="" data-i="15" alt="Quadruped Rock Back"><p dir="rtl">على إيديكي وركبك، وافتحي ركبك على قد ما تقدري. ارجعي بوسطك لورا ناحية كعوبك بالراحة لحد ما تحسي بشدة في الفخد من جوه، وارجعي.</p><a class="vl sm" href="https://media.physitrack.com/exercises/6b5f93f9-afcb-44ff-8251-81daf81a15e3/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="mi"><div class="mh"><h4 dir="ltr">Kneeling Hip Flexor Stretch</h4><em><bdi dir="ltr">30</bdi> ثانية كل رجل</em></div><img src="" data-i="16" alt="Kneeling Hip Flexor Stretch"><p dir="rtl">انزلي على ركبة واحدة والرجل التانية قدام، وادفعي وسطك لقدام بالراحة وصدرك مفرود.</p><a class="vl sm" href="https://videos.ctfassets.net/0k812o62ndtw/7qmVfBMjMRfZXo10BkYfjy/2becd2f7a122eb9fd78183be12300d2e/2543_hip_flexors_phone1bdd313826a1cb7be1117a1ca853b9c8.mp4" target="_blank" rel="noopener">▶ فيديو</a></div></div>
   </div>
   <div class="tip" dir="rtl"><b>Coach Hagar 💬</b> ابدئي بأقل وزن مكتوب لحد ما الحركة تبقى مظبوطة، واكتبي وزن كل set. المشي في الآخر ده أهم حاجة لدهون البطن.</div>
   <a class="wa" data-day="1" href="https://wa.me/201158285321?text=%D9%85%D9%8A%D8%B1%D9%86%D8%A7%20%C2%B7%20%D9%8A%D9%88%D9%85%201%0A%D8%AF%D9%8A%20%D8%A3%D9%88%D8%B2%D8%A7%D9%86%D9%8A%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%B1%D8%AF%D9%87%3A%0A" target="_blank" rel="noopener"><b>ابعتيلي أوزان اليوم 1</b><span>بيفتح الواتساب والأوزان مكتوبة في الرسالة، دوسي إرسال</span></a>
@@ -242,8 +251,11 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   <header class="dh"><div class="dn">02</div><div><small>DAY 2</small><h2>ضهر وصدر ودراعات</h2><p dir="ltr">UPPER BODY · Back · Chest · Shoulders · Arms</p></div></header>
 
   <div class="blk"><h5>🔥 التسخين · <span dir="ltr">Warm-Up</span></h5>
-    <p class="wk" dir="rtl"><b dir="ltr">Treadmill 8 min</b> مشي مريح والسرعة بتزيد شوية بشوية، وبعدين التمرينتين دول:</p>
-    <div class="mis"><div class="mi"><div class="mh"><span class="tg">تراي</span><h4 dir="ltr">Dumbbell Tate Press</h4><em><bdi dir="ltr">12</bdi> × <bdi dir="ltr">2</bdi></em></div><img src="" data-i="12" alt="Dumbbell Tate Press"><p dir="rtl">نامي على البنش، ودمبل خفيف في كل إيد فوق صدرك وكفوفك لتحت. اثني الكوع للجنب ونزّلي الدمبلز لحد ما يلمسوا صدرك، وافردي تاني بالتراي.</p><a class="vl sm" href="https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-tate-press-front.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="mi"><div class="mh"><span class="tg">بطن من تحت</span><h4 dir="ltr">Reverse Crunch</h4><em><bdi dir="ltr">12</bdi> × <bdi dir="ltr">2</bdi></em></div><img src="" data-i="13" alt="Reverse Crunch"><p dir="rtl">نامي على ضهرك وإيديكي جنبك على الأرض، وارفعي رجليكي وركبك مثنية. شدي بطنك من تحت واسحبي ركبك ناحية صدرك لحد ما وسطك يترفع من الأرض شوية، ونزّلي وسطك ورجليكي بالراحة من غير ما رجليكي تلمس الأرض. الحركة من بطنك مش بالزق.</p><a class="vl sm" href="https://videos.ctfassets.net/0k812o62ndtw/7VYRKPgxnBZk1fMweyKR5/28ca01cc31a47cceea908eee0f88edf7/7486_-_Bent_Leg_Raise___Hip_Lift318fb9cca491142c874ed7555b44ef2a.mp4" target="_blank" rel="noopener">▶ فيديو</a></div></div>
+    <p class="wk" dir="rtl"><b>1 · </b><b dir="ltr">Treadmill 8 min</b> مشي مريح والسرعة بتزيد شوية بشوية.</p>
+    <p class="wk" dir="rtl"><b>2 · تسخين المفاصل</b> (حوالي 3 دقايق، حركات بطيئة من غير وزن):</p>
+    <div class="jts"><div class="jt"><h4 dir="ltr">Ankle Circles</h4><img src="" data-i="17" alt="Ankle Circles"><em><bdi dir="ltr">10</bdi> كل اتجاه · كل رجل</em><p dir="rtl">اسندي إيدك على حاجة، وارفعي رجل شوية ولفّي رسغ رجلك دواير لبرة وبعدين لجوه.</p><a class="vl sm" href="https://media.physitrack.com/exercises/89081626-48f3-41ef-b674-6f0407bcbc36/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="jt"><h4 dir="ltr">Wrist Circles</h4><img src="" data-i="18" alt="Wrist Circles"><em><bdi dir="ltr">10</bdi> كل اتجاه</em><p dir="rtl">لفّي رسغ إيديكي الاتنين دواير بالراحة لبرة وبعدين لجوه.</p><a class="vl sm" href="https://media.physitrack.com/exercises/524b5d4d-da8b-45b0-a665-6683ec46b264/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="jt"><h4 dir="ltr">Standing Hip Circles</h4><img src="" data-i="19" alt="Standing Hip Circles"><em><bdi dir="ltr">8</bdi> كل اتجاه · كل رجل</em><p dir="rtl">إيديكي على وسطك. ارفعي ركبة لقدام، ولفّيها للجنب وبعدين لورا ونزّليها، وبعدين اعكسي الاتجاه. لو التوازن صعب اسندي على الحيطة.</p><a class="vl sm" href="https://media.physitrack.com/exercises/df2dbfcc-055d-4e28-a72d-45a83b422556/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="jt"><h4 dir="ltr">Leg Swings</h4><img src="" data-i="20" alt="Leg Swings"><em><bdi dir="ltr">10</bdi> كل رجل</em><p dir="rtl">اسندي إيدك على الحيطة، ومرجحي رجل لقدام ولورا بالراحة، والمرجحة تكبر شوية بشوية. ضهرك مفرود.</p><a class="vl sm" href="https://media.physitrack.com/exercises/38e2b291-628b-4c1c-ae0c-27a2febfcd6c/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="jt"><h4 dir="ltr">Standing Trunk Rotation</h4><img src="" data-i="21" alt="Standing Trunk Rotation"><em><bdi dir="ltr">10</bdi> كل ناحية</em><p dir="rtl">رجليكي بعرض كتافك ودراعاتك سايبة. لفّي جسمك يمين وشمال بالراحة ودراعاتك بتلف معاكي. راسك بتلف مع جسمك مش لوحدها.</p><a class="vl sm" href="https://media.physitrack.com/exercises/6f24aa37-f01e-402b-832b-05da356b976c/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div></div>
+    <p class="wk" dir="rtl" style="margin-top:14px"><b>3 · </b>وبعدين التمرينتين دول:</p>
+    <div class="mis"><div class="mi"><div class="mh"><span class="tg">تراي</span><h4 dir="ltr">Dumbbell Tate Press</h4><em><bdi dir="ltr">12</bdi> × <bdi dir="ltr">2</bdi></em></div><img src="" data-i="22" alt="Dumbbell Tate Press"><p dir="rtl">نامي على البنش، ودمبل خفيف في كل إيد فوق صدرك وكفوفك لتحت. اثني الكوع للجنب ونزّلي الدمبلز لحد ما يلمسوا صدرك، وافردي تاني بالتراي.</p><a class="vl sm" href="https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-tate-press-front.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="mi"><div class="mh"><span class="tg">بطن من تحت</span><h4 dir="ltr">Reverse Crunch</h4><em><bdi dir="ltr">12</bdi> × <bdi dir="ltr">2</bdi></em></div><img src="" data-i="23" alt="Reverse Crunch"><p dir="rtl">نامي على ضهرك وإيديكي جنبك على الأرض، وارفعي رجليكي وركبك مثنية. شدي بطنك من تحت واسحبي ركبك ناحية صدرك لحد ما وسطك يترفع من الأرض شوية، ونزّلي وسطك ورجليكي بالراحة من غير ما رجليكي تلمس الأرض. الحركة من بطنك مش بالزق.</p><a class="vl sm" href="https://videos.ctfassets.net/0k812o62ndtw/7VYRKPgxnBZk1fMweyKR5/28ca01cc31a47cceea908eee0f88edf7/7486_-_Bent_Leg_Raise___Hip_Lift318fb9cca491142c874ed7555b44ef2a.mp4" target="_blank" rel="noopener">▶ فيديو</a></div></div>
     <p class="why" dir="rtl">💡 كل يوم في التسخين تمرين للتراي وتمرين عشان البطن من تحت.</p>
   </div>
 
@@ -251,7 +263,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   <div class="exs">
   <article class="ex" data-name="Assisted Pull-Up Machine">
     <div class="eh"><span class="no">01</span><h3 dir="ltr">Assisted Pull-Up Machine</h3></div>
-    <div class="ph"><img src="" data-i="14" alt="Assisted Pull-Up Machine"></div>
+    <div class="ph"><img src="" data-i="24" alt="Assisted Pull-Up Machine"></div>
     <div class="bd">
       <div class="tls"><div class="tl"><small>Sets</small><b dir="ltr">3</b></div><div class="tl"><small>Reps</small><b dir="ltr">10</b></div><div class="tl"><small>Load</small><b dir="ltr">Assist 25–35 kg</b></div><div class="tl"><small>Rest</small><b dir="ltr">75s</b></div></div>
       <p class="tx" dir="rtl">اطلعي على الجهاز وحطي ركبك على المسند، وامسكي المسكات بعرض كتافك. شدي نفسك لفوق لحد ما دقنك توصل مستوى إيديكي، وانزلي بالراحة لحد ما دراعاتك تتفرد. كل ما الوزن المساعد يزيد التمرين يبقى أسهل.</p><p class="nk" dir="rtl">⚠️ متمديش راسك لفوق عشان توصلي. عينك قدامك ورقبتك مستقيمة.</p>
@@ -261,7 +273,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   </article>
   <article class="ex" data-name="Flat Dumbbell Bench Press">
     <div class="eh"><span class="no">02</span><h3 dir="ltr">Flat Dumbbell Bench Press</h3></div>
-    <div class="ph"><img src="" data-i="15" alt="Flat Dumbbell Bench Press"></div>
+    <div class="ph"><img src="" data-i="25" alt="Flat Dumbbell Bench Press"></div>
     <div class="bd">
       <div class="tls"><div class="tl"><small>Sets</small><b dir="ltr">3</b></div><div class="tl"><small>Reps</small><b dir="ltr">12</b></div><div class="tl"><small>Load</small><b dir="ltr">Dumbbell 4–7 kg / hand</b></div><div class="tl"><small>Rest</small><b dir="ltr">60s</b></div></div>
       <p class="tx" dir="rtl">نامي على بنش مفرود ورجليكي على الأرض، ودمبل في كل إيد جنب صدرك. زقي الدمبلز لفوق قدام صدرك لحد ما دراعاتك تتفرد، وانزلي بالراحة لحد ما الدمبلز تيجي جنب صدرك والكوع تحت مستوى البنش شوية.</p><p class="nk" dir="rtl">⚠️ راسك على البنش طول الوقت.</p>
@@ -271,7 +283,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   </article>
   <article class="ex" data-name="Dumbbell Bent-Over Row">
     <div class="eh"><span class="no">03</span><h3 dir="ltr">Dumbbell Bent-Over Row</h3></div>
-    <div class="ph"><img src="" data-i="16" alt="Dumbbell Bent-Over Row"></div>
+    <div class="ph"><img src="" data-i="26" alt="Dumbbell Bent-Over Row"></div>
     <div class="bd">
       <div class="tls"><div class="tl"><small>Sets</small><b dir="ltr">3</b></div><div class="tl"><small>Reps</small><b dir="ltr">12</b></div><div class="tl"><small>Load</small><b dir="ltr">Dumbbell 4–7.5 kg / hand</b></div><div class="tl"><small>Rest</small><b dir="ltr">75s</b></div></div>
       <p class="tx" dir="rtl">دمبل في كل إيد، ورجليكي بعرض وسطك وركبك مثنية سنة. ميلي لقدام من وسطك وضهرك مفرود لحد ما صدرك يبقى قريب من مستوى الأرض، والدمبلز متدلية تحت كتافك. اسحبي الدمبلز لجنب وسطك والكوع لورا، واضغطي لوحي كتفك ثانية، ونزّلي بالراحة.</p><p class="nk" dir="rtl">⚠️ بصي للأرض قدام رجلك بشوية، متطلعيش براسك.</p>
@@ -281,7 +293,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   </article>
   <article class="ex" data-name="Cable External Rotation">
     <div class="eh"><span class="no">04</span><h3 dir="ltr">Cable External Rotation</h3></div>
-    <div class="ph"><img src="" data-i="17" alt="Cable External Rotation"></div>
+    <div class="ph"><img src="" data-i="27" alt="Cable External Rotation"></div>
     <div class="bd">
       <div class="tls"><div class="tl"><small>Sets</small><b dir="ltr">3</b></div><div class="tl"><small>Reps</small><b dir="ltr">12 each arm</b></div><div class="tl"><small>Load</small><b dir="ltr">Cable 2.5–5 kg</b></div><div class="tl"><small>Rest</small><b dir="ltr">45s</b></div></div>
       <p class="tx" dir="rtl">ظبطي الكابل في مستوى وسطك، واقفي جنبه والإيد البعيدة هي اللي ماسكة. الكوع لازق جنبك ومثني زاوية قايمة. لفّي إيدك لبرة بعيد عن بطنك والكوع مكانه، وارجعي بالراحة. خلّصي وبدّلي.</p><p class="nk" dir="rtl">⚠️ ده تمرين لوقفة الكتف والضهر، والوزن فيه خفيف. كتافك نازلة.</p>
@@ -291,7 +303,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   </article>
   <article class="ex" data-name="Dumbbell Concentration Curl">
     <div class="eh"><span class="no">05</span><h3 dir="ltr">Dumbbell Concentration Curl</h3></div>
-    <div class="ph"><img src="" data-i="18" alt="Dumbbell Concentration Curl"></div>
+    <div class="ph"><img src="" data-i="28" alt="Dumbbell Concentration Curl"></div>
     <div class="bd">
       <div class="tls"><div class="tl"><small>Sets</small><b dir="ltr">3</b></div><div class="tl"><small>Reps</small><b dir="ltr">12 each arm</b></div><div class="tl"><small>Load</small><b dir="ltr">Dumbbell 3–5 kg</b></div><div class="tl"><small>Rest</small><b dir="ltr">45s</b></div></div>
       <p class="tx" dir="rtl">اقعدي على طرف البنش ورجليكي مفتوحة، وسندي ضهر دراعك على فخدك من جوه. اطلعي بالدمبل لحد كتفك وsqueeze الباي، وانزلي في <bdi dir="ltr">3</bdi> ثواني لحد ما دراعك يتفرد.</p><p class="nk" dir="rtl">⚠️ بصي للدمبل من غير ما تحني راسك قوي. ضهرك مفرود.</p>
@@ -301,7 +313,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   </article>
   <article class="ex" data-name="Alternating Superman">
     <div class="eh"><span class="no">06</span><h3 dir="ltr">Alternating Superman</h3></div>
-    <div class="ph"><img src="" data-i="19" alt="Alternating Superman"></div>
+    <div class="ph"><img src="" data-i="29" alt="Alternating Superman"></div>
     <div class="bd">
       <div class="tls"><div class="tl"><small>Sets</small><b dir="ltr">3</b></div><div class="tl"><small>Reps</small><b dir="ltr">10 each side</b></div><div class="tl"><small>Load</small><b dir="ltr">Bodyweight</b></div><div class="tl"><small>Rest</small><b dir="ltr">45s</b></div></div>
       <p class="tx" dir="rtl">نامي على بطنك ودراعاتك مفرودة قدامك ورجليكي مفرودين. ارفعي دراع والرجل العكسية مع بعض شوية من الأرض، واثبتي ثانيتين وsqueeze ضهرك والجلوتس، ونزّلي بالراحة، وبدّلي.</p><p class="nk" dir="rtl">⚠️ جبهتك قريبة من الأرض وعينك على الأرض. ارفعي الدراع والرجل بس، متطلعيش براسك ولا صدرك.</p>
@@ -311,7 +323,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   </article><h5 class="sec core">🎯 بطن وكور · <span dir="ltr">Core Finisher</span></h5>
   <article class="ex" data-name="Seated Knee Tuck">
     <div class="eh"><span class="no">07</span><h3 dir="ltr">Seated Knee Tuck</h3></div>
-    <div class="ph"><img src="" data-i="20" alt="Seated Knee Tuck"></div>
+    <div class="ph"><img src="" data-i="30" alt="Seated Knee Tuck"></div>
     <div class="bd">
       <div class="tls"><div class="tl"><small>Sets</small><b dir="ltr">3</b></div><div class="tl"><small>Reps</small><b dir="ltr">15</b></div><div class="tl"><small>Load</small><b dir="ltr">Bodyweight</b></div><div class="tl"><small>Rest</small><b dir="ltr">45s</b></div></div>
       <p class="tx" dir="rtl">اقعدي على طرف البنش وامسكي جنبه بإيديكي، وميلي بضهرك لورا شوية ورجليكي مرفوعة. افردي رجليكي لقدام، وبعدين اسحبي ركبك لصدرك وsqueeze بطنك. خلي رجليكي مرفوعة طول الset.</p><p class="nk" dir="rtl">⚠️ ضهرك مفرود وراسك على امتداد ضهرك، متحنيش رقبتك لقدام.</p>
@@ -321,7 +333,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   </article>
   <article class="ex" data-name="Bear Crawl">
     <div class="eh"><span class="no">08</span><h3 dir="ltr">Bear Crawl</h3></div>
-    <div class="ph"><img src="" data-i="21" alt="Bear Crawl"></div>
+    <div class="ph"><img src="" data-i="31" alt="Bear Crawl"></div>
     <div class="bd">
       <div class="tls"><div class="tl"><small>Sets</small><b dir="ltr">3</b></div><div class="tl"><small>Reps</small><b dir="ltr">10 steps forward + 10 back</b></div><div class="tl"><small>Load</small><b dir="ltr">Bodyweight</b></div><div class="tl"><small>Rest</small><b dir="ltr">60s</b></div></div>
       <p class="tx" dir="rtl">انزلي على إيديكي وصوابع رجلك وركبك مرفوعة شوية من الأرض (تقريباً <bdi dir="ltr">5</bdi> سم). امشي لقدام خطوات صغيرة إيد ورجل عكس بعض، وبعدين ارجعي لورا بنفس الطريقة. ضهرك مستقيم ووسطك مايطلعش لفوق.</p><p class="nk" dir="rtl">⚠️ بصي للأرض قدام إيديكي بشوية، رقبتك على امتداد ضهرك.</p>
@@ -336,7 +348,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
     <p class="tx" dir="rtl">امشي على التريدميل من غير ما تمسكي في الجهاز، وضهرك مفرود وعينك قدامك.</p>
   </div>
   <div class="blk"><h5>🧘‍♀️ إطالات · <span dir="ltr">Cool-Down</span></h5>
-    <div class="mis"><div class="mi"><div class="mh"><h4 dir="ltr">Cross-Body Shoulder Stretch</h4><em><bdi dir="ltr">30</bdi> ثانية كل دراع</em></div><img src="" data-i="22" alt="Cross-Body Shoulder Stretch"><p dir="rtl">هاتي دراعك قدام صدرك واسنديه بالإيد التانية من عند الكوع.</p><a class="vl sm" href="https://media.physitrack.com/exercises/40ee45b5-28ba-4a1d-83d3-6bba3aced160/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="mi"><div class="mh"><h4 dir="ltr">Wall Arm Stretch</h4><em><bdi dir="ltr">30</bdi> ثانية كل دراع</em></div><img src="" data-i="23" alt="Wall Arm Stretch"><p dir="rtl">إيدك على الحيطة ودراعك مفرود، وقرّبي بجسمك من الحيطة بالراحة لحد ما تحسي بشدة تحت الكتف.</p><a class="vl sm" href="https://media.physitrack.com/exercises/c54c247d-6f3f-42f8-a03f-77a311c47515/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div></div>
+    <div class="mis"><div class="mi"><div class="mh"><h4 dir="ltr">Cross-Body Shoulder Stretch</h4><em><bdi dir="ltr">30</bdi> ثانية كل دراع</em></div><img src="" data-i="32" alt="Cross-Body Shoulder Stretch"><p dir="rtl">هاتي دراعك قدام صدرك واسنديه بالإيد التانية من عند الكوع.</p><a class="vl sm" href="https://media.physitrack.com/exercises/40ee45b5-28ba-4a1d-83d3-6bba3aced160/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="mi"><div class="mh"><h4 dir="ltr">Wall Arm Stretch</h4><em><bdi dir="ltr">30</bdi> ثانية كل دراع</em></div><img src="" data-i="33" alt="Wall Arm Stretch"><p dir="rtl">إيدك على الحيطة ودراعك مفرود، وقرّبي بجسمك من الحيطة بالراحة لحد ما تحسي بشدة تحت الكتف.</p><a class="vl sm" href="https://media.physitrack.com/exercises/c54c247d-6f3f-42f8-a03f-77a311c47515/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div></div>
   </div>
   <div class="tip" dir="rtl"><b>Coach Hagar 💬</b> مفيش أي وزن فوق الراس ولا على الكتف في اليوم ده. لو حسيتي بتنميل في الدراع أو الإيد، وقفي وكلميني على طول.</div>
   <a class="wa" data-day="2" href="https://wa.me/201158285321?text=%D9%85%D9%8A%D8%B1%D9%86%D8%A7%20%C2%B7%20%D9%8A%D9%88%D9%85%202%0A%D8%AF%D9%8A%20%D8%A3%D9%88%D8%B2%D8%A7%D9%86%D9%8A%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%B1%D8%AF%D9%87%3A%0A" target="_blank" rel="noopener"><b>ابعتيلي أوزان اليوم 2</b><span>بيفتح الواتساب والأوزان مكتوبة في الرسالة، دوسي إرسال</span></a>
@@ -347,8 +359,11 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   <header class="dh"><div class="dn">03</div><div><small>DAY 3</small><h2>جسم كامل وحرق</h2><p dir="ltr">FULL BODY · Legs · Chest · Back · Core</p></div></header>
 
   <div class="blk"><h5>🔥 التسخين · <span dir="ltr">Warm-Up</span></h5>
-    <p class="wk" dir="rtl"><b dir="ltr">Treadmill 8 min</b> مشي مريح والسرعة بتزيد شوية بشوية، وبعدين التمرينتين دول:</p>
-    <div class="mis"><div class="mi"><div class="mh"><span class="tg">تراي</span><h4 dir="ltr">Single-Arm Overhead Triceps Extension</h4><em><bdi dir="ltr">12</bdi> × <bdi dir="ltr">2</bdi> كل دراع</em></div><img src="" data-i="24" alt="Single-Arm Overhead Triceps Extension"><p dir="rtl">دمبل خفيف (<bdi dir="ltr">2–3</bdi> كيلو) في إيد واحدة. ارفعي دراعك لفوق والكوع جنب ودنك، واثني الكوع ونزّلي الدمبل ورا راسك بالراحة، وافردي دراعك تاني لفوق بالتراي. الكوع ثابت مكانه. خلّصي الدراع وبدّلي، وسندي الإيد التانية على وسطك.</p><a class="vl sm" href="https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-single-arm-overhead-tricep-extension-side.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="mi"><div class="mh"><span class="tg">بطن من تحت</span><h4 dir="ltr">Alternating Straight Leg Raise</h4><em><bdi dir="ltr">10</bdi> × <bdi dir="ltr">2</bdi> كل رجل</em></div><img src="" data-i="25" alt="Alternating Straight Leg Raise"><p dir="rtl">نامي على ضهرك ورجليكي مفرودين لفوق. شدي بطنك من تحت ولزقي أسفل ضهرك في الأرض، ونزّلي رجل واحدة بالراحة لحد ما تقرب من الأرض، ورجعيها، وبدّلي. لو صعبة اثني الركبة شوية.</p><a class="vl sm" href="https://videos.ctfassets.net/0k812o62ndtw/2BQCFdAJ8Rrb70jLA5j0nh/75654e109811984dfc275f4fa868610b/2366_alternating_straight_leg_raise_phone8dfee137817b6b5c86301cd545d97e3a.mp4" target="_blank" rel="noopener">▶ فيديو</a></div></div>
+    <p class="wk" dir="rtl"><b>1 · </b><b dir="ltr">Treadmill 8 min</b> مشي مريح والسرعة بتزيد شوية بشوية.</p>
+    <p class="wk" dir="rtl"><b>2 · تسخين المفاصل</b> (حوالي 3 دقايق، حركات بطيئة من غير وزن):</p>
+    <div class="jts"><div class="jt"><h4 dir="ltr">Ankle Circles</h4><img src="" data-i="34" alt="Ankle Circles"><em><bdi dir="ltr">10</bdi> كل اتجاه · كل رجل</em><p dir="rtl">اسندي إيدك على حاجة، وارفعي رجل شوية ولفّي رسغ رجلك دواير لبرة وبعدين لجوه.</p><a class="vl sm" href="https://media.physitrack.com/exercises/89081626-48f3-41ef-b674-6f0407bcbc36/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="jt"><h4 dir="ltr">Wrist Circles</h4><img src="" data-i="35" alt="Wrist Circles"><em><bdi dir="ltr">10</bdi> كل اتجاه</em><p dir="rtl">لفّي رسغ إيديكي الاتنين دواير بالراحة لبرة وبعدين لجوه.</p><a class="vl sm" href="https://media.physitrack.com/exercises/524b5d4d-da8b-45b0-a665-6683ec46b264/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="jt"><h4 dir="ltr">Standing Hip Circles</h4><img src="" data-i="36" alt="Standing Hip Circles"><em><bdi dir="ltr">8</bdi> كل اتجاه · كل رجل</em><p dir="rtl">إيديكي على وسطك. ارفعي ركبة لقدام، ولفّيها للجنب وبعدين لورا ونزّليها، وبعدين اعكسي الاتجاه. لو التوازن صعب اسندي على الحيطة.</p><a class="vl sm" href="https://media.physitrack.com/exercises/df2dbfcc-055d-4e28-a72d-45a83b422556/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="jt"><h4 dir="ltr">Leg Swings</h4><img src="" data-i="37" alt="Leg Swings"><em><bdi dir="ltr">10</bdi> كل رجل</em><p dir="rtl">اسندي إيدك على الحيطة، ومرجحي رجل لقدام ولورا بالراحة، والمرجحة تكبر شوية بشوية. ضهرك مفرود.</p><a class="vl sm" href="https://media.physitrack.com/exercises/38e2b291-628b-4c1c-ae0c-27a2febfcd6c/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="jt"><h4 dir="ltr">Standing Trunk Rotation</h4><img src="" data-i="38" alt="Standing Trunk Rotation"><em><bdi dir="ltr">10</bdi> كل ناحية</em><p dir="rtl">رجليكي بعرض كتافك ودراعاتك سايبة. لفّي جسمك يمين وشمال بالراحة ودراعاتك بتلف معاكي. راسك بتلف مع جسمك مش لوحدها.</p><a class="vl sm" href="https://media.physitrack.com/exercises/6f24aa37-f01e-402b-832b-05da356b976c/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div></div>
+    <p class="wk" dir="rtl" style="margin-top:14px"><b>3 · </b>وبعدين التمرينتين دول:</p>
+    <div class="mis"><div class="mi"><div class="mh"><span class="tg">تراي</span><h4 dir="ltr">Single-Arm Overhead Triceps Extension</h4><em><bdi dir="ltr">12</bdi> × <bdi dir="ltr">2</bdi> كل دراع</em></div><img src="" data-i="39" alt="Single-Arm Overhead Triceps Extension"><p dir="rtl">دمبل خفيف (<bdi dir="ltr">2–3</bdi> كيلو) في إيد واحدة. ارفعي دراعك لفوق والكوع جنب ودنك، واثني الكوع ونزّلي الدمبل ورا راسك بالراحة، وافردي دراعك تاني لفوق بالتراي. الكوع ثابت مكانه. خلّصي الدراع وبدّلي، وسندي الإيد التانية على وسطك.</p><a class="vl sm" href="https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-single-arm-overhead-tricep-extension-side.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="mi"><div class="mh"><span class="tg">بطن من تحت</span><h4 dir="ltr">Alternating Straight Leg Raise</h4><em><bdi dir="ltr">10</bdi> × <bdi dir="ltr">2</bdi> كل رجل</em></div><img src="" data-i="40" alt="Alternating Straight Leg Raise"><p dir="rtl">نامي على ضهرك ورجليكي مفرودين لفوق. شدي بطنك من تحت ولزقي أسفل ضهرك في الأرض، ونزّلي رجل واحدة بالراحة لحد ما تقرب من الأرض، ورجعيها، وبدّلي. لو صعبة اثني الركبة شوية.</p><a class="vl sm" href="https://videos.ctfassets.net/0k812o62ndtw/2BQCFdAJ8Rrb70jLA5j0nh/75654e109811984dfc275f4fa868610b/2366_alternating_straight_leg_raise_phone8dfee137817b6b5c86301cd545d97e3a.mp4" target="_blank" rel="noopener">▶ فيديو</a></div></div>
     <p class="why" dir="rtl">💡 كل يوم في التسخين تمرين للتراي وتمرين عشان البطن من تحت.</p>
   </div>
 
@@ -356,7 +371,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   <div class="exs">
   <article class="ex" data-name="Single-Leg Box Squat">
     <div class="eh"><span class="no">01</span><h3 dir="ltr">Single-Leg Box Squat</h3></div>
-    <div class="ph"><img src="" data-i="26" alt="Single-Leg Box Squat"></div>
+    <div class="ph"><img src="" data-i="41" alt="Single-Leg Box Squat"></div>
     <div class="bd">
       <div class="tls"><div class="tl"><small>Sets</small><b dir="ltr">3</b></div><div class="tl"><small>Reps</small><b dir="ltr">10 each leg</b></div><div class="tl"><small>Load</small><b dir="ltr">Bodyweight → Dumbbell 3 kg</b></div><div class="tl"><small>Rest</small><b dir="ltr">60s</b></div></div>
       <p class="tx" dir="rtl">اقفي قدام البنش على رجل واحدة، والرجل التانية مرفوعة قدامك شوية. انزلي بالراحة لحد ما تقعدي على البنش، واطلعي بنفس الرجل. لو صعبة: اقعدي بالرجلين واطلعي برجل واحدة، ولو لسه صعبة اقعدي واطلعي بالرجلين لحد ما تقوي.</p><p class="nk" dir="rtl">⚠️ صدرك مفرود وعينك قدامك.</p>
@@ -366,7 +381,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   </article>
   <article class="ex" data-name="Standing Cable Chest Press">
     <div class="eh"><span class="no">02</span><h3 dir="ltr">Standing Cable Chest Press</h3></div>
-    <div class="ph"><img src="" data-i="27" alt="Standing Cable Chest Press"></div>
+    <div class="ph"><img src="" data-i="42" alt="Standing Cable Chest Press"></div>
     <div class="bd">
       <div class="tls"><div class="tl"><small>Sets</small><b dir="ltr">3</b></div><div class="tl"><small>Reps</small><b dir="ltr">12</b></div><div class="tl"><small>Load</small><b dir="ltr">Cable 15–30 kg</b></div><div class="tl"><small>Rest</small><b dir="ltr">60s</b></div></div>
       <p class="tx" dir="rtl">ظبطي الكابلين في مستوى صدرك، واقفي في النص ورجل قدام رجل. زقي المسكات لقدام لحد ما دراعاتك تتفرد وإيديكي تقرب من بعض، وsqueeze الصدر ثانية، وارجعي بالراحة.</p><p class="nk" dir="rtl">⚠️ كتافك نازلة وعينك قدامك.</p>
@@ -376,7 +391,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   </article>
   <article class="ex" data-name="Kneeling High-to-Low Cable Row">
     <div class="eh"><span class="no">03</span><h3 dir="ltr">Kneeling High-to-Low Cable Row</h3></div>
-    <div class="ph"><img src="" data-i="28" alt="Kneeling High-to-Low Cable Row"></div>
+    <div class="ph"><img src="" data-i="43" alt="Kneeling High-to-Low Cable Row"></div>
     <div class="bd">
       <div class="tls"><div class="tl"><small>Sets</small><b dir="ltr">3</b></div><div class="tl"><small>Reps</small><b dir="ltr">12 each arm</b></div><div class="tl"><small>Load</small><b dir="ltr">Cable 15–30 kg</b></div><div class="tl"><small>Rest</small><b dir="ltr">60s</b></div></div>
       <p class="tx" dir="rtl">ظبطي الكابل فوق، وانزلي على ركبة واحدة جنبه. امسكي المسكة بإيد واحدة واسحبيها لتحت ناحية وسطك والكوع قريب من جسمك، واضغطي لوح الكتف ثانية، وارجعي بالراحة. خلّصي وبدّلي.</p><p class="nk" dir="rtl">⚠️ الإيد فوق قدامك مش فوق راسك، وعينك قدامك.</p>
@@ -386,7 +401,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   </article>
   <article class="ex" data-name="Dumbbell Step-Up">
     <div class="eh"><span class="no">04</span><h3 dir="ltr">Dumbbell Step-Up</h3></div>
-    <div class="ph"><img src="" data-i="29" alt="Dumbbell Step-Up"></div>
+    <div class="ph"><img src="" data-i="44" alt="Dumbbell Step-Up"></div>
     <div class="bd">
       <div class="tls"><div class="tl"><small>Sets</small><b dir="ltr">3</b></div><div class="tl"><small>Reps</small><b dir="ltr">10 each leg</b></div><div class="tl"><small>Load</small><b dir="ltr">Dumbbell 3–5 kg / hand</b></div><div class="tl"><small>Rest</small><b dir="ltr">60s</b></div></div>
       <p class="tx" dir="rtl">اقفي قدام بنش أو ستيب واطي، ودمبل في كل إيد جنبك. حطي رجلك كلها على البنش، وادّي بكعبها لحد ما تقفي فوق مفرودة وsqueeze الجلوتس، وانزلي بالراحة بنفس الرجل. خلّصي الرجل وبدّلي. لو صعبة ابدئي من غير دمبلز.</p><p class="nk" dir="rtl">⚠️ عينك قدامك وكتافك نازلة، والدمبلز متدلية جنبك.</p>
@@ -396,7 +411,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   </article>
   <article class="ex" data-name="Cable Woodchop">
     <div class="eh"><span class="no">05</span><h3 dir="ltr">Cable Woodchop</h3></div>
-    <div class="ph"><img src="" data-i="30" alt="Cable Woodchop"></div>
+    <div class="ph"><img src="" data-i="45" alt="Cable Woodchop"></div>
     <div class="bd">
       <div class="tls"><div class="tl"><small>Sets</small><b dir="ltr">3</b></div><div class="tl"><small>Reps</small><b dir="ltr">12 each side</b></div><div class="tl"><small>Load</small><b dir="ltr">Cable 15–30 kg</b></div><div class="tl"><small>Rest</small><b dir="ltr">45s</b></div></div>
       <p class="tx" dir="rtl">ظبطي الكابل في مستوى كتفك، واقفي جنبه ورجليكي بعرض كتافك. امسكي المسكة بإيديكي الاتنين ودراعاتك مفرودة، ولفّي جسمك وانزلي بإيديكي بالعرض ناحية فخدك التاني، وارجعي بالراحة. خلّصي وبدّلي.</p><p class="nk" dir="rtl">⚠️ اللف من وسطك وكتافك مع بعض، راسك بتلف مع جسمك مش لوحدها.</p>
@@ -406,7 +421,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   </article>
   <article class="ex" data-name="Dumbbell Zottman Curl">
     <div class="eh"><span class="no">06</span><h3 dir="ltr">Dumbbell Zottman Curl</h3></div>
-    <div class="ph"><img src="" data-i="31" alt="Dumbbell Zottman Curl"></div>
+    <div class="ph"><img src="" data-i="46" alt="Dumbbell Zottman Curl"></div>
     <div class="bd">
       <div class="tls"><div class="tl"><small>Sets</small><b dir="ltr">3</b></div><div class="tl"><small>Reps</small><b dir="ltr">12</b></div><div class="tl"><small>Load</small><b dir="ltr">Dumbbell 3–5 kg / hand</b></div><div class="tl"><small>Rest</small><b dir="ltr">45s</b></div></div>
       <p class="tx" dir="rtl">اقفي ودمبل في كل إيد وكفوفك لقدام. اطلعي بالدمبلز لحد كتافك، ولفّي إيدك فوق لحد ما الكف يبقى لتحت، وانزلي كده بالراحة في <bdi dir="ltr">3</bdi> ثواني. ولفّي إيدك تاني تحت.</p><p class="nk" dir="rtl">⚠️ كتافك نازلة والكوع لازق جنبك.</p>
@@ -416,7 +431,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   </article><h5 class="sec core">🎯 بطن وكور · <span dir="ltr">Core Finisher</span></h5>
   <article class="ex" data-name="Plank Twist">
     <div class="eh"><span class="no">07</span><h3 dir="ltr">Plank Twist</h3></div>
-    <div class="ph"><img src="" data-i="32" alt="Plank Twist"></div>
+    <div class="ph"><img src="" data-i="47" alt="Plank Twist"></div>
     <div class="bd">
       <div class="tls"><div class="tl"><small>Sets</small><b dir="ltr">3</b></div><div class="tl"><small>Reps</small><b dir="ltr">10 each side</b></div><div class="tl"><small>Load</small><b dir="ltr">Bodyweight</b></div><div class="tl"><small>Rest</small><b dir="ltr">60s</b></div></div>
       <p class="tx" dir="rtl">اقفي وضع البلانك على إيديكي، وإيديكي تحت كتافك وجسمك خط مستقيم. لفي جسمك كله لناحية وارفعي إيدك لفوق ناحية السقف لحد ما تبقي في وضع side plank، ورجليكي بتلف معاكي، وارجعي للبلانك بالراحة، وبعدين الناحية التانية. لو صعبة اعمليها وانتي على ركبك.</p><p class="nk" dir="rtl">⚠️ راسك على امتداد ضهرك، وبتلف مع جسمك. ولما تلفي عينك على إيدك اللي فوق.</p>
@@ -426,7 +441,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
   </article>
   <article class="ex" data-name="Heel Touch">
     <div class="eh"><span class="no">08</span><h3 dir="ltr">Heel Touch</h3></div>
-    <div class="ph"><img src="" data-i="33" alt="Heel Touch"></div>
+    <div class="ph"><img src="" data-i="48" alt="Heel Touch"></div>
     <div class="bd">
       <div class="tls"><div class="tl"><small>Sets</small><b dir="ltr">3</b></div><div class="tl"><small>Reps</small><b dir="ltr">20 (10 each side)</b></div><div class="tl"><small>Load</small><b dir="ltr">Bodyweight</b></div><div class="tl"><small>Rest</small><b dir="ltr">45s</b></div></div>
       <p class="tx" dir="rtl">نامي على ضهرك وركبك مثنية ورجليكي على الأرض بعرض وسطك، ودراعاتك جنبك. ارفعي كتافك شوية صغيرة من الأرض، ومدي إيدك اليمين ناحية كعبك اليمين وانتي بتميلي للجنب، وبعدين الشمال. الحركة من جنب البطن.</p><p class="nk" dir="rtl">⚠️ سيبي مسافة قبضة بين دقنك وصدرك وعينك على السقف. ولو رقبتك تعبت، نزّلي راسك على الأرض وكملي الحركة.</p>
@@ -441,7 +456,7 @@ footer{text-align:center;margin:40px 0 30px;font-family:'Poppins',sans-serif;fon
     <p class="tx" dir="rtl">امشي على التريدميل من غير ما تمسكي في الجهاز، وضهرك مفرود وعينك قدامك.</p>
   </div>
   <div class="blk"><h5>🧘‍♀️ إطالات · <span dir="ltr">Cool-Down</span></h5>
-    <div class="mis"><div class="mi"><div class="mh"><h4 dir="ltr">Supine Spinal Twist</h4><em><bdi dir="ltr">30</bdi> ثانية كل ناحية</em></div><img src="" data-i="34" alt="Supine Spinal Twist"><p dir="rtl">نامي على ضهرك ودراعاتك مفتوحة للجنب. هاتي ركبة على الناحية التانية بالراحة وكتافك على الأرض.</p><a class="vl sm" href="https://media.physitrack.com/exercises/b963ceff-f970-4b7b-af8d-a06f2c654e6a/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="mi"><div class="mh"><h4 dir="ltr">Standing Calf Stretch</h4><em><bdi dir="ltr">30</bdi> ثانية كل رجل</em></div><img src="" data-i="35" alt="Standing Calf Stretch"><p dir="rtl">اسندي إيديكي على الحيطة، ورجل ورا مفرودة وكعبها على الأرض، وميلي لقدام بالراحة.</p><a class="vl sm" href="https://media.physitrack.com/exercises/b0435490-27bd-4bcc-bf78-728f6a237ac7/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div></div>
+    <div class="mis"><div class="mi"><div class="mh"><h4 dir="ltr">Supine Spinal Twist</h4><em><bdi dir="ltr">30</bdi> ثانية كل ناحية</em></div><img src="" data-i="49" alt="Supine Spinal Twist"><p dir="rtl">نامي على ضهرك ودراعاتك مفتوحة للجنب. هاتي ركبة على الناحية التانية بالراحة وكتافك على الأرض.</p><a class="vl sm" href="https://media.physitrack.com/exercises/b963ceff-f970-4b7b-af8d-a06f2c654e6a/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="mi"><div class="mh"><h4 dir="ltr">Standing Calf Stretch</h4><em><bdi dir="ltr">30</bdi> ثانية كل رجل</em></div><img src="" data-i="50" alt="Standing Calf Stretch"><p dir="rtl">اسندي إيديكي على الحيطة، ورجل ورا مفرودة وكعبها على الأرض، وميلي لقدام بالراحة.</p><a class="vl sm" href="https://media.physitrack.com/exercises/b0435490-27bd-4bcc-bf78-728f6a237ac7/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div></div>
   </div>
   <div class="tip" dir="rtl"><b>Coach Hagar 💬</b> اليوم ده بيشغل الجسم كله. خلي الراحة على الوقت المكتوب بالظبط، والمشي في الآخر نص ساعة لو قدرتي.</div>
   <a class="wa" data-day="3" href="https://wa.me/201158285321?text=%D9%85%D9%8A%D8%B1%D9%86%D8%A7%20%C2%B7%20%D9%8A%D9%88%D9%85%203%0A%D8%AF%D9%8A%20%D8%A3%D9%88%D8%B2%D8%A7%D9%86%D9%8A%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%B1%D8%AF%D9%87%3A%0A" target="_blank" rel="noopener"><b>ابعتيلي أوزان اليوم 3</b><span>بيفتح الواتساب والأوزان مكتوبة في الرسالة، دوسي إرسال</span></a>
