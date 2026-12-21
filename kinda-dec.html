@@ -1,0 +1,636 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta property="og:title" content="Kinda · December Program">
+<meta property="og:description" content="برنامج كيندا ديسمبر من كوتش هاجر جمال">
+<meta property="og:image" content="https://coachhagar.github.io/kinda-dec-cover.jpg">
+<meta property="og:url" content="https://coachhagar.github.io/kinda-dec">
+<meta property="og:type" content="website">
+
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kinda · December Program</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf6ef;--ink:#1b2238;--mut:#6c6a73;--card:#fff;--line:#eadfd2;--navy:#14213d;--coral:#ef6f5e;--blush:#f7d9d1;--gold:#e9b872}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:'Cairo',system-ui,sans-serif;font-size:15px;line-height:1.65;-webkit-text-size-adjust:100%}
+.wrap{max-width:640px;margin:0 auto;padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env(safe-area-inset-right))}
+.hero{background:var(--navy);color:#fff;padding-block:16px 30px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:200px;height:200px;border-radius:50%;background:var(--coral);opacity:.85;left:-120px;top:-120px}
+.hero .wrap{position:relative;z-index:1}
+.top{display:flex;justify-content:space-between;align-items:center}
+.logo{display:inline-flex;align-items:center;gap:6px;background:#fff;border-radius:10px;padding:5px 9px;direction:ltr}
+.logo small{font-family:'Poppins',sans-serif;font-size:8px;letter-spacing:.18em;color:#0E9F9A;font-weight:700;line-height:1.15}
+.tag{font-family:'Poppins',sans-serif;font-size:10px;letter-spacing:.2em;color:var(--gold);font-weight:600}
+.hero h1{margin:26px 0 0;font-size:54px;line-height:1;font-weight:900}
+.hero h1 span{display:block;font-family:'Poppins',sans-serif;font-size:13px;letter-spacing:.3em;color:var(--blush);font-weight:600;margin-top:10px}
+.hero p.lead{margin:14px 0 0;max-width:46ch;color:#d9dcea;font-size:14.5px}
+.facts{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap}
+.facts div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:8px 12px;text-align:center;min-width:70px}
+.facts b{display:block;font-family:'Poppins',sans-serif;font-size:18px}
+.facts small{font-size:11px;color:#c9cde0}
+.wk-pick{background:var(--card);border-radius:18px;margin-top:-14px;position:relative;z-index:2;padding:12px;box-shadow:0 8px 24px rgba(20,33,61,.12)}
+.wk-pick p{margin:0 0 8px;font-weight:700;font-size:13.5px;text-align:center}
+.wkb{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.wkb button{border:2px solid var(--line);background:#fff;border-radius:12px;padding:8px 0;font-family:'Cairo';font-weight:800;font-size:14px;cursor:pointer;color:var(--ink)}
+.wkb button.on{background:var(--coral);border-color:var(--coral);color:#fff}
+.nav{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;position:sticky;top:0;z-index:5;background:var(--bg);padding-block:10px}
+.nav a{background:var(--card);border-radius:12px;text-decoration:none;color:var(--ink);text-align:center;padding:6px 2px;border-top:4px solid var(--c);box-shadow:0 2px 8px rgba(0,0,0,.05)}
+.nav b{display:block;font-family:'Poppins',sans-serif;font-size:17px;color:var(--c);line-height:1.2}
+.nav small{font-size:8.5px;color:var(--mut);letter-spacing:.04em;display:block;line-height:1.3}
+.info{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px;margin-top:14px}
+.info h5{margin:0 0 6px;font-size:16px;color:var(--navy)}
+.info ul{margin:0;padding-inline-start:18px}.info li{margin:4px 0}
+.ib{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:8px 0}
+.ib div{background:var(--bg);border-radius:12px;padding:6px;text-align:center}
+.ib b{display:block;font-family:'Poppins',sans-serif;font-size:16px;color:var(--coral)}.ib small{font-size:11px;color:var(--mut)}
+.day{margin-top:30px;scroll-margin-top:70px}
+.dh{display:flex;gap:12px;align-items:center;background:var(--c);color:#fff;border-radius:20px;padding:14px 16px}
+.dnum{font-family:'Poppins',sans-serif;font-weight:800;font-size:44px;line-height:1;opacity:.95;background:rgba(255,255,255,.18);border-radius:16px;width:62px;height:62px;display:grid;place-items:center;flex:none}
+.dh small{font-family:'Poppins',sans-serif;font-size:10px;letter-spacing:.14em;opacity:.85}
+.dh h2{margin:0;font-size:21px;line-height:1.3}.dh p{margin:2px 0 0;font-size:12.5px;opacity:.9}
+.blk{background:var(--card);border-radius:18px;padding:12px 14px;margin-top:12px;border:1px solid var(--line)}
+.blk h5{margin:0 0 6px;font-size:15px}
+.wk{margin:4px 0;font-size:14px}
+.jts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.jt{background:var(--bg);border-radius:12px;padding:8px 10px;min-width:0}
+.jt h4{font-family:'Poppins',sans-serif;font-size:12px;margin:0;text-align:right}
+.jt img{display:block;width:100%;height:110px;object-fit:contain;background:#fff;border-radius:10px;margin-top:6px}
+.jt em{display:block;font-style:normal;font-weight:800;font-size:11.5px;color:var(--c);margin-top:4px}
+.jt p{margin:2px 0 0;font-size:12px;line-height:1.6}
+.sec{margin:18px 4px 8px;font-size:16px;color:var(--c)}
+.exs{display:grid;gap:12px}
+.ss{border-inline-start:7px solid var(--c);border-radius:6px;padding-inline-start:10px;display:grid;gap:0}
+.one{border-inline-start:7px solid #0000;padding-inline-start:10px}
+.ssl{text-align:center;font-weight:900;font-size:26px;color:var(--c);line-height:1.1;padding:4px 0 2px}.ssl span{display:block;font-family:Poppins,sans-serif;font-size:30px}
+.ssn{text-align:center;margin:0 0 10px;font-size:13px;opacity:.8}
+.plus{text-align:center;font-size:34px;font-weight:900;color:var(--c);line-height:1;padding:6px 0}
+.ex{background:var(--card);border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:0 4px 14px rgba(20,33,61,.05)}
+.ph{position:relative;background:#fff;border-bottom:1px solid var(--line)}
+.ph img{display:block;width:100%;max-height:300px;object-fit:contain}
+.ttl{margin:0;padding:12px 14px 10px;font-size:17px;display:flex;align-items:center;gap:10px;justify-content:flex-end;border-bottom:1px solid #0001}
+.no{background:var(--c);color:#fff;font-family:'Poppins',sans-serif;font-weight:800;font-size:15px;border-radius:12px;padding:3px 10px}
+.bd{padding:12px 14px 14px}
+.bd h3{margin:0 0 8px;font-family:'Poppins',sans-serif;font-size:17px;text-align:right;color:var(--navy)}
+.chs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.chs span{background:var(--bg);border-radius:12px;padding:6px 4px;text-align:center;min-width:0}
+.chs small{display:block;font-family:'Poppins',sans-serif;font-size:10px;letter-spacing:.08em;color:var(--mut);text-transform:uppercase}
+.chs b{font-size:13.5px;font-family:'Poppins','Cairo',sans-serif}
+.ld{margin-top:6px;background:var(--blush);border-radius:12px;padding:6px 10px;display:flex;gap:8px;align-items:center;justify-content:space-between}
+.ld small{font-family:'Poppins',sans-serif;font-size:10px;letter-spacing:.08em;color:#9b4a3e;text-transform:uppercase}
+.ld b{font-size:13.5px}
+.tx{margin:10px 0 0}
+.tp{margin:8px 0 0;font-size:13.5px;background:#eef3f8;border-radius:12px;padding:7px 10px}
+.vl{display:inline-block;margin-top:10px;color:var(--c);border:1.5px solid var(--c);border-radius:20px;padding:4px 12px;font-size:12.5px;font-weight:700;text-decoration:none}
+.vl.sm{margin-top:4px;padding:2px 10px;font-size:11.5px}
+.trk{margin-top:10px}.trk p{margin:0 0 4px;font-size:12.5px;font-weight:700}
+.sw{display:grid;gap:6px}
+.sw label{background:var(--bg);border-radius:10px;padding:4px;text-align:center}
+.sw small{display:block;font-size:10px;color:var(--mut);font-family:'Poppins',sans-serif}
+.sw input{width:100%;border:1px solid var(--line);border-radius:8px;padding:6px 2px;text-align:center;font-size:15px;font-family:'Poppins',sans-serif;background:#fff;color:var(--ink)}
+.dn{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:10px;border:1.5px dashed var(--c);border-radius:12px;padding:9px;font-weight:800;font-size:14px;color:var(--c);cursor:pointer}.dn input{width:20px;height:20px;accent-color:var(--c)}.ex:has(.dn input:checked){opacity:.72}.ex:has(.dn input:checked) .dn{background:var(--c);color:#fff;border-style:solid}
+.miss{display:none;margin-top:12px;background:#fff4e5;border:2px solid #f0a33a;border-radius:14px;padding:10px 12px;font-size:13.5px}.miss b{color:#b35c00}
+.cd{border:2.5px solid var(--c);background:#fff}.cd h5{color:var(--c);font-size:16px}.cd .chs span{background:var(--bg)}
+.cdk{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:10px;background:var(--bg);border-radius:12px;padding:10px;font-weight:800;font-size:15px;cursor:pointer}.cdk input{width:22px;height:22px;accent-color:var(--c)}
+.sts{display:grid;gap:10px}
+.st{display:grid;grid-template-columns:110px 1fr;gap:10px;align-items:center;background:var(--bg);border-radius:14px;padding:8px}
+.st img{width:110px;height:90px;object-fit:contain;background:#fff;border-radius:10px}
+.st h4{margin:0;font-family:'Poppins',sans-serif;font-size:13px}.st em{font-style:normal;font-size:12px;font-weight:800;color:var(--c)}.st p{margin:2px 0 0;font-size:12.5px}
+.coach{background:#fff;border:2px dashed var(--c);border-radius:16px;padding:10px 14px;margin:14px 0 0;font-size:14px}
+.wa{display:flex;flex-direction:column;align-items:center;gap:2px;margin-top:12px;background:#25D366;color:#fff;text-decoration:none;border-radius:16px;padding:12px;text-align:center;box-shadow:0 4px 0 #1a9e4b}
+.wa b{font-size:16px}.wa span{font-size:12px;opacity:.95}
+.wa:active{transform:translateY(3px);box-shadow:0 1px 0 #1a9e4b}
+.foot{text-align:center;margin:34px 0 30px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.foot b{font-size:18px;color:var(--navy)}.foot small{font-size:12.5px;color:var(--mut)}
+.ig{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(45deg,#f9a33a,#e1306c 50%,#833ab4);color:#fff;text-decoration:none;font-family:'Poppins',sans-serif;font-weight:600;font-size:14px;border-radius:24px;padding:10px 20px;box-shadow:0 4px 12px rgba(225,48,108,.3)}
+</style></head><body>
+<header class="hero"><div class="wrap">
+ <div class="top"><div class="logo" aria-label="HG — Hagar Gamal"><svg width="36" height="27" viewBox="0 0 40 30" aria-hidden="true"><g fill="#111"><rect x="1" y="3" width="4" height="24" rx="1"/><rect x="15" y="3" width="4" height="24" rx="1"/></g><g fill="#0E9F9A"><rect x="4" y="13.5" width="12" height="3" rx="1"/><rect x="5.5" y="10.5" width="2" height="9" rx="1"/><rect x="12.5" y="10.5" width="2" height="9" rx="1"/></g><path fill="#111" d="M27 5.5a2.6 2.6 0 0 1 5.2 0v2.1a9.4 9.4 0 1 1-5.2 0Zm1.6 2.6V5.5a1 1 0 0 1 2 0v2.6Z"/><path fill="#fff" d="M33.6 17.6h-3.4v-2h5.6v2.2a6 6 0 1 1-1.4-4.2l-1.5 1.3a4 4 0 1 0 .7 2.7Z"/></svg><small>HAGAR<br>GAMAL</small></div><span class="tag">DECEMBER · 4 WEEKS</span></div>
+ <h1 dir="ltr" style="font-family:'Poppins',sans-serif">Kinda</h1>
+ 
+ <div class="facts"><div><b>4</b><small dir="ltr">Days / Week</small></div><div><b>70</b><small dir="ltr">Minutes</small></div><div><b>4</b><small dir="ltr">Weeks</small></div></div>
+</div></header>
+<main class="wrap">
+ <div class="wk-pick"><p>انتي في أسبوع كام؟ 👇 دوسي عليه قبل ما تكتبي الأوزان</p><div class="wkb"><button data-w="1">أسبوع 1</button><button data-w="2">أسبوع 2</button><button data-w="3">أسبوع 3</button><button data-w="4">أسبوع 4</button></div></div>
+ <nav class="nav"><a href="#d1" style="--c:#e2614f"><b>1</b><small dir="ltr">QUADS & BURN</small></a><a href="#d2" style="--c:#2f5d8a"><b>2</b><small dir="ltr">BACK & ARMS</small></a><a href="#d3" style="--c:#8e4a7a"><b>3</b><small dir="ltr">GLUTES & HAMSTRINGS</small></a><a href="#d4" style="--c:#2a8c82"><b>4</b><small dir="ltr">CHEST & SHOULDERS</small></a></nav>
+ <div class="info"><h5>📌 قبل ما تبدئي</h5><ul>
+  <li>رتّبي الأيام بحيث يكون بين يوم <bdi dir="ltr">1</bdi> ويوم <bdi dir="ltr">3</bdi> عشان رجلك ترتاح ما بينهم يوم على الأقل.</li>
+  <li>ابدئي كل تمرين برجل الشمال أو إيد الشمال لأنها الأضعف في الانبادي.</li><li>السوبرسيت يعني تمرينين ورا بعض من غير راحة وبعد التاني ارتاحي دقيقة وارجعي للأول.</li>
+  <li>الراحة بين كل set والتاني مكتوبة في كل تمرين ومتزيديش عن دقيقة ونص.</li>
+  <li>بعد ما تخلصي كل تمرين دوسي على "خلّصت التمرين ده ✓" اللي تحت مربعات الأوزان وفي الآخر لو فيه حاجة ناقصة هقولك قبل ما تبعتي.</li>
+  <li>الكارديو في آخر اليوم بعد تمارين البطن وتحته مربع "عملت الكارديو" وعلّمي عليه عشان أعرف.</li><li>الكارديو تعمليه كله للآخر من غير ما تقطعيه ونبضك فيه يبقى من <bdi dir="ltr">125</bdi> لـ <bdi dir="ltr">140</bdi>. لو حسيتيه سهل زودي السرعة أو الميل.</li>
+  <li>اختاري أسبوعك فوق واكتبي الوزن في المربعات وفي آخر اليوم دوسي الزرار الأخضر وابعتيلي.</li>
+  <li>👟 لو تعرفي تعملي كارديو في الأيام اللي مفيهاش تمرين اعملي.</li>
+ </ul></div>
+ <div class="info"><h5>📊 آخر انبادي يوم 21 ديسمبر</h5>
+  <div class="ib"><div><b>66.6</b><small>الوزن</small></div><div><b>41.4%</b><small>الدهون</small></div><div><b>21.3</b><small>العضل</small></div><div><b>11</b><small>دهون البطن</small></div></div>
+  <p style="margin:0;font-size:13.5px">أوزانك في الحديد زادت بس الدهون زادت معاها. عشان كده البرنامج ده كله حرق والأكل هو الأهم 👇</p></div>
+ <div class="info"><h5>🍽️ الأكل أهم حاجة الشهر ده</h5><ul>
+  <li>السعرات <bdi dir="ltr">1300</bdi> سعرة في اليوم والبروتين <bdi dir="ltr">115</bdi> جرام.</li>
+  <li>السعرات المخفية هي اللي بتفرق من غير ما تاخدي بالك زي الزيت والسمنة في الطبيخ والعصاير والقهوة بالسكر واللبن والمكسرات والحتة الصغيرة من الحلو. معلقة زيت واحدة زيادة يعني <bdi dir="ltr">120</bdi> سعرة.</li>
+  <li>قيسي الزيت بالمعلقة متصبيهوش من الإزازة.</li>
+  <li>بروتين في كل وجبة وطبق السلطة أو الخضار يبقى نص الطبق.</li>
+  <li>المية من <bdi dir="ltr">2.5</bdi> لـ <bdi dir="ltr">3</bdi> لتر في اليوم وده بيساعد كمان على الإمساك والانتفاخ.</li>
+  <li>الويك إند والخروجات بيحسبوا زي باقي الأيام.</li>
+  <li>📸 صوريلي أكلك كله أول <bdi dir="ltr">3</bdi> أيام زي ما هو من غير ما تغيري فيه حاجة وأنا أظبطهولك.</li>
+ </ul></div>
+ <div class="info"><h5>📈 التحميل التدريجي</h5><ul>
+  <li>أول أسبوع اعملي الأوزان المكتوبة وركزي على الحركة الجديدة.</li>
+  <li>لو كملتي كل العدات بسهولة زودي الوزن الأسبوع اللي بعده كيلو في الدمبل و<bdi dir="ltr">2.5</bdi> لـ <bdi dir="ltr">5</bdi> في الأجهزة والكابل.</li>
+  <li>لو مكملتيش <bdi dir="ltr">10</bdi> عدات بحركة صح خليكي على نفس الوزن وزودي عدة كل أسبوع.</li>
+  <li>آخر set في كل تمرين يبقى صعب يعني آخر عدتين بالعافية بس بحركة صح.</li>
+ </ul></div>
+ 
+<section class="day" id="d1" style="--c:#e2614f">
+ <header class="dh"><span class="dnum">1</span><div><small dir="ltr">DAY 01 · QUADS & BURN</small><h2>رجل وحرق</h2><p>⏱ حوالي 70 دقيقة</p></div></header>
+ <div class="blk"><h5>🔥 التسخين</h5>
+  <p class="wk"><b>1 </b><b dir="ltr">Treadmill 5 min</b> مشي سريع بميل خفيف.</p>
+  <p class="wk"><b>2 تسخين المفاصل</b> حوالي 3 دقايق</p>
+  <div class="jts"><div class="jt"><h4 dir="ltr">Ankle Rotations</h4><img src="" data-i="0" alt="Ankle Rotations" loading="lazy"><em><bdi dir="ltr">10</bdi> كل اتجاه لكل رجل</em><p dir="rtl">اقفي على رجل واسندي على الحيطة لو محتاجة وارفعي كعب الرجل التانية ولفّي رسغ رجلك دواير لبرة وبعدين لجوه.</p><a class="vl sm" href="https://media.physitrack.com/exercises/21f31b25-0ca4-4851-af15-a42e9483fcec/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="jt"><h4 dir="ltr">Wall Squat</h4><img src="" data-i="1" alt="Wall Squat" loading="lazy"><em><bdi dir="ltr">60</bdi> ثانية</em><p dir="rtl">سندي ضهرك على الحيطة وانزلي لحد ما فخدك يبقى موازي للأرض وركبك فوق كعبك واثبتي.</p><a class="vl sm" href="https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-wall-sit-side.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="jt"><h4 dir="ltr">Same-Side Arm &amp; Leg Raise</h4><img src="" data-i="2" alt="Same-Side Arm &amp; Leg Raise" loading="lazy"><em><bdi dir="ltr">10</bdi> لكل ناحية</em><p dir="rtl">على إيديكي وركبك وشدي بطنك. ارفعي دراعك الشمال لقدام ورجلك الشمال لورا في نفس الوقت لحد ما يبقوا على خط واحد مع ضهرك واثبتي ثانيتين وارجعي وبعدين اليمين. وسطك ثابت وميلفّش.</p></div></div>
+ </div>
+ <h5 class="sec">💪 التمارين</h5>
+ <div class="exs"><div class="one"><article class="ex" data-name="Smith Machine Squat">
+ <h3 class="ttl" dir="ltr"><span class="no">01</span>Smith Machine Squat</h3>
+ <div class="ph"><img src="" data-i="3" alt="Smith Machine Squat" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">4</b></span><span><small>Reps</small><b dir="ltr">12</b></span><span><small>Rest</small><b dir="ltr">75s</b></span></div>
+  <div class="ld"><small>Load</small><b dir="rtl">بار السميث + <bdi dir="ltr">2.5–5</bdi> كجم كل ناحية</b></div>
+  <p class="tx">ادخلي تحت بار السميث وحطيه على ضهرك من فوق مش على رقبتك ورجليكي قدام البار بخطوة صغيرة وبعرض كتافك. فكي البار وانزلي كأنك هتقعدي على كرسي لحد ما فخدك يبقى موازي للأرض واطلعي وادفعي الأرض بكعوبك.</p>
+  <p class="tp">💡 بار السميث نفسه له وزن فابدئي بيه لوحده أول set. ركبك في اتجاه صوابع رجليكي وضهرك مفرود طول الوقت.</p>
+  <a class="vl" href="https://videos.ctfassets.net/0k812o62ndtw/68EhvllxOi1l1LsuMKj3OF/99867e6db28f3bd8785e51c50ff951aa/2590_squat_smith_phoneaac0e2fec331d0307fb182c30f13d800.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  <div class="trk"><p>اكتبي الوزن في كل set</p><div class="sw" style="grid-template-columns:repeat(4,1fr)"><label><small>Set 1</small><input type="text" inputmode="decimal" data-d="1" data-i="1" data-j="1" placeholder="كجم"></label><label><small>Set 2</small><input type="text" inputmode="decimal" data-d="1" data-i="1" data-j="2" placeholder="كجم"></label><label><small>Set 3</small><input type="text" inputmode="decimal" data-d="1" data-i="1" data-j="3" placeholder="كجم"></label><label><small>Set 4</small><input type="text" inputmode="decimal" data-d="1" data-i="1" data-j="4" placeholder="كجم"></label></div></div>
+  <label class="dn"><input type="checkbox" data-dn="1:1"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article></div><div class="ss"><div class="ssl"><span>A</span>سوبرسيت</div><p class="ssn">اعملي التمرينين ورا بعض من غير راحة وبعد التاني ارتاحي دقيقة</p><article class="ex" data-name="Leg Press">
+ <h3 class="ttl" dir="ltr"><span class="no">02</span>Leg Press</h3>
+ <div class="ph"><img src="" data-i="4" alt="Leg Press" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">12</b></span><span><small>Rest</small><b dir="ltr">على طول</b></span></div>
+  <div class="ld"><small>Load</small><b dir="rtl"><bdi dir="ltr">40–60</bdi> كجم</b></div>
+  <p class="tx">اقعدي على جهاز الليج بريس وضهرك لازق في المسند ورجليكي في نص المسند بعرض كتافك. نزلي المسند بالراحة لحد ما ركبك تيجي ناحية صدرك وادفعي لفوق من غير ما تفردي ركبك على الآخر.</p>
+  <p class="tp">💡 ادفعي بكعوبك مش بصوابعك وركبك في اتجاه صوابع رجليكي. ضهرك من تحت ميتشالش من المسند.</p>
+  <a class="vl" href="https://videos.ctfassets.net/0k812o62ndtw/2KxIyvCD55guVmeybgVrXH/5437a0685c9f4b5e1f151c7d1a4f725e/2169_leg_press_phone422546c6ca2de9ddfd1d93caacb7cb27.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  <div class="trk"><p>اكتبي الوزن في كل set</p><div class="sw" style="grid-template-columns:repeat(3,1fr)"><label><small>Set 1</small><input type="text" inputmode="decimal" data-d="1" data-i="2" data-j="1" placeholder="كجم"></label><label><small>Set 2</small><input type="text" inputmode="decimal" data-d="1" data-i="2" data-j="2" placeholder="كجم"></label><label><small>Set 3</small><input type="text" inputmode="decimal" data-d="1" data-i="2" data-j="3" placeholder="كجم"></label></div></div>
+  <label class="dn"><input type="checkbox" data-dn="1:2"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article><div class="plus">+</div><article class="ex" data-name="Step Jump">
+ <h3 class="ttl" dir="ltr"><span class="no">03</span>Step Jump</h3>
+ <div class="ph"><img src="" data-i="5" alt="Step Jump" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">10</b></span><span><small>Rest</small><b dir="ltr">60s</b></span></div>
+  <div class="ld"><small>Load</small><b dir="ltr">Step</b></div>
+  <p class="tx">اقفي قدام الستيب ورجليكي بعرض وسطك. انزلي نص سكوات ومرجحي دراعاتك ونطي على الستيب برجليكي الاتنين وانزلي من عليه خطوة خطوة.</p>
+  <p class="tp">💡 انزلي على الستيب بنعومة وركبك مثنية سنة. لو النط تقيل عليكي اطلعي على الستيب بسرعة من غير نط.</p>
+  <a class="vl" href="https://videos.ctfassets.net/0k812o62ndtw/351sjK7o1XCKPV2VTXihCO/78bef60ddf9c9179c9c338541d473508/Step_Jumpc0d2cb110368619f3684ee642581231f.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  
+  <label class="dn"><input type="checkbox" data-dn="1:3"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article></div><div class="ss"><div class="ssl"><span>B</span>سوبرسيت</div><p class="ssn">اعملي التمرينين ورا بعض من غير راحة وبعد التاني ارتاحي دقيقة</p><article class="ex" data-name="Spanish Squat">
+ <h3 class="ttl" dir="ltr"><span class="no">04</span>Spanish Squat</h3>
+ <div class="ph"><img src="" data-i="6" alt="Spanish Squat" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">15 + 3s hold</b></span><span><small>Rest</small><b dir="ltr">على طول</b></span></div>
+  <div class="ld"><small>Load</small><b dir="ltr">Band تقيل</b></div>
+  <p class="tx">اربطي أستك تقيل في حاجة ثابتة على ارتفاع ركبتك وادخلي فيه والأستك ورا ركبك من تحت. ارجعي لورا لحد ما الأستك يتشد ورجليكي بعرض وسطك. انزلي سكوات وجسمك مفرود وركبك ثابتة مكانها والأستك شايلها لورا لحد ما فخدك يبقى موازي للأرض واثبتي 3 ثواني تحت واطلعي.</p>
+  <p class="tp">💡 الأستك بيخلي الشغل كله على الفخد من قدام ومن غير ضغط على ركبتك. لو حسيتي إنه سهل ارجعي خطوة كمان عشان الأستك يتشد أكتر.</p>
+  <a class="vl" href="https://media.physitrack.com/exercises/60ed9a58-a61b-422e-83e2-aabe03818f50/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  
+  <label class="dn"><input type="checkbox" data-dn="1:4"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article><div class="plus">+</div><article class="ex" data-name="Wall Ball">
+ <h3 class="ttl" dir="ltr"><span class="no">05</span>Wall Ball</h3>
+ <div class="ph"><img src="" data-i="7" alt="Wall Ball" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">15</b></span><span><small>Rest</small><b dir="ltr">60s</b></span></div>
+  <div class="ld"><small>Load</small><b dir="rtl">Ball <bdi dir="ltr">4–6</bdi> kg</b></div>
+  <p class="tx">اقفي قدام الحيطة بخطوة وامسكي الكورة قدام صدرك. انزلي سكوات واطلعي بقوة وارمي الكورة لفوق على الحيطة واستلميها وانزلي على طول للعدة اللي بعدها.</p>
+  <p class="tp">💡 الرمية جاية من رجليكي مش من دراعك بس. خلي نفسك ماشي وانتي بتعدي.</p>
+  <a class="vl" href="https://media.musclewiki.com/media/uploads/videos/branded/female-Medicine-Ball-wall-ball-front.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  <div class="trk"><p>اكتبي الوزن في كل set</p><div class="sw" style="grid-template-columns:repeat(3,1fr)"><label><small>Set 1</small><input type="text" inputmode="decimal" data-d="1" data-i="5" data-j="1" placeholder="كجم"></label><label><small>Set 2</small><input type="text" inputmode="decimal" data-d="1" data-i="5" data-j="2" placeholder="كجم"></label><label><small>Set 3</small><input type="text" inputmode="decimal" data-d="1" data-i="5" data-j="3" placeholder="كجم"></label></div></div>
+  <label class="dn"><input type="checkbox" data-dn="1:5"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article></div><div class="one"><article class="ex" data-name="Bike Sprint">
+ <h3 class="ttl" dir="ltr"><span class="no">06</span>Bike Sprint</h3>
+ <div class="ph"><img src="" data-i="8" alt="Bike Sprint" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">45s</b></span><span><small>Rest</small><b dir="ltr">60s</b></span></div>
+  <div class="ld"><small>Load</small><b dir="ltr">Resistance <bdi dir="ltr">6–8</bdi></b></div>
+  <p class="tx">اقعدي على العجلة وخلي المقاومة متوسطة. بدّلي بأسرع ما عندك 45 ثانية وبعدين بدّلي بالراحة دقيقة وارجعي تاني.</p>
+  <p class="tp">💡 المقاومة لازم تبقى حاسة بيها في رجلك مش بتلفي في الهوا. آخر 10 ثواني ادي كل اللي عندك.</p>
+  <a class="vl" href="https://media.musclewiki.com/media/uploads/videos/branded/female-Cardio-stationary-bike-side.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  
+  <label class="dn"><input type="checkbox" data-dn="1:6"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article></div></div>
+ <h5 class="sec">🎯 البطن <span dir="ltr">Core Finisher</span></h5>
+ <div class="exs"><article class="ex core" data-name="Jack Knife Sit-Up">
+ <h3 class="ttl" dir="ltr"><span class="no">07</span>Jack Knife Sit-Up</h3>
+ <div class="ph"><img src="" data-i="9" alt="Jack Knife Sit-Up" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">12</b></span><span><small>Rest</small><b dir="ltr">45s</b></span></div>
+  <div class="ld"><small>Load</small><b dir="ltr">Bodyweight</b></div>
+  <p class="tx">نامي على ضهرك ودراعاتك مفرودة فوق راسك ورجليكي مفرودين. ارفعي دراعاتك ورجليكي في نفس الوقت لحد ما إيديكي تقرب من رجليكي فوق وانزلي بالراحة.</p>
+  <p class="tp">💡 النزول يبقى بطيء ومتخبطيش في الأرض. لو صعبة اثني ركبك سنة.</p>
+  <a class="vl" href="https://videos.ctfassets.net/0k812o62ndtw/4141MXAHXN9kACV4UpsSD6/16b5b9180e0bfb659a2b56bdce13eff6/Straight-Leg_Jackknife1807df03334b1f6b329d7358219af804.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  
+  <label class="dn"><input type="checkbox" data-dn="1:7"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article><article class="ex core" data-name="Plank Jacks">
+ <h3 class="ttl" dir="ltr"><span class="no">08</span>Plank Jacks</h3>
+ <div class="ph"><img src="" data-i="10" alt="Plank Jacks" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">20</b></span><span><small>Rest</small><b dir="ltr">45s</b></span></div>
+  <div class="ld"><small>Load</small><b dir="ltr">Bodyweight</b></div>
+  <p class="tx">انزلي في وضع البلانك على إيديكي وجسمك مفرود. نطي برجليكي لبرة وبعدين لجوه زي الجامبنج جاك ووسطك ثابت مكانه.</p>
+  <p class="tp">💡 وسطك ميطلعش لفوق ولا يقع لتحت وبطنك مشدودة طول الوقت.</p>
+  <a class="vl" href="https://videos.ctfassets.net/0k812o62ndtw/5XxtDL1xNfKC0SQvXI15vz/64a92e6b4602191858f521be6acfb092/7577_-_Outward_Snap_Jump229b7f898afe41cdd592a5e7fc4a5da0.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  
+  <label class="dn"><input type="checkbox" data-dn="1:8"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article></div>
+ <div class="blk cd"><h5>🏃‍♀️ وبعد البطن الكارديو <span dir="ltr">Treadmill Incline Walk</span></h5>
+  <div class="chs"><span><small>Time</small><b dir="ltr">30 min</b></span><span><small>Setting</small><b dir="ltr">Incline 8–10</b></span><span><small>Pace</small><b dir="ltr">HR 125–140</b></span></div>
+  <label class="cdk"><input type="checkbox" data-cd="1"><span>عملت الكارديو ✓</span></label></div>
+ <div class="blk"><h5>🧘‍♀️ إطالات</h5><div class="sts"><div class="st"><img src="" data-i="11" alt="Seated Calf Stretch" loading="lazy"><div><h4 dir="ltr">Seated Calf Stretch</h4><em>30 ثانية</em><p>اقعدي ورجليكي مفرودين قدامك وميلي لقدام وامسكي صوابع رجليكي أو أبعد حاجة توصليلها.</p><a class="vl sm" href="https://videos.ctfassets.net/0k812o62ndtw/7EqKIpJ96U7zBe4edp4Xut/5e555712626cd1ca121f97a574b0a946/Stretch_Calves_Hamstrings_ForwardFold-7205cc941763da77ae3043c0161018ba024.mp4" target="_blank" rel="noopener">▶ فيديو</a></div></div><div class="st"><img src="" data-i="12" alt="Downward Dog" loading="lazy"><div><h4 dir="ltr">Downward Dog</h4><em>30 ثانية</em><p>إيديكي ورجليكي على الأرض وسطك مرفوع لفوق وادفعي كعوبك ناحية الأرض.</p><a class="vl sm" href="https://videos.ctfassets.net/0k812o62ndtw/b7MSZqqNWsCK5jfEMLBIh/a1ccb725ac519ccd86e5657dbeb06cdc/5247_downward_dog_phone360f7711b19cd31f5a9db5fd6e9fd806.mp4" target="_blank" rel="noopener">▶ فيديو</a></div></div></div></div>
+ <p class="coach"><b>كوتش هاجر 💬</b> اليوم ده للرجل والحرق. في السوبرسيت اعملي التمرينين ورا بعض من غير راحة وارتاحي بعد التاني بس.</p>
+ <div class="miss"></div>
+ <a class="wa" href="#" data-day="1" data-name="QUADS & BURN"><b>ابعتيلي أوزان يوم 1</b><span>👆 دوسي هنا وهيفتح الواتساب والأوزان مكتوبة وانتي دوسي إرسال</span></a>
+</section>
+<section class="day" id="d2" style="--c:#2f5d8a">
+ <header class="dh"><span class="dnum">2</span><div><small dir="ltr">DAY 02 · BACK, BICEPS & CORE</small><h2>ضهر ودراع وبطن</h2><p>⏱ حوالي 70 دقيقة</p></div></header>
+ <div class="blk"><h5>🔥 التسخين</h5>
+  <p class="wk"><b>1 </b><b dir="ltr">Rower 5 min</b> أو مشي سريع لو الجهاز مش فاضي.</p>
+  <p class="wk"><b>2 تسخين المفاصل</b> حوالي 3 دقايق</p>
+  <div class="jts"><div class="jt"><h4 dir="ltr">Wrist Circles</h4><img src="" data-i="13" alt="Wrist Circles" loading="lazy"><em><bdi dir="ltr">10</bdi> كل اتجاه</em><p dir="rtl">لفّي رسغ إيديكي الاتنين دواير بالراحة لبرة وبعدين لجوه.</p><a class="vl sm" href="https://media.physitrack.com/exercises/524b5d4d-da8b-45b0-a665-6683ec46b264/en/video_1280x720.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="jt"><h4 dir="ltr">Band Pull-Aparts</h4><img src="" data-i="14" alt="Band Pull-Aparts" loading="lazy"><em><bdi dir="ltr">15</bdi> مرة</em><p dir="rtl">امسكي الأستك قدامك بعرض كتافك ودراعاتك مفرودة. افتحي دراعاتك لبرة لحد ما الأستك يقرب من صدرك وقربي لوحين كتفك من بعض وارجعي بالراحة.</p><a class="vl sm" href="https://videos.ctfassets.net/0k812o62ndtw/2swYqNHXQGa9Z1diuBeD0X/e9f650a30ba787b52c5bff6c599c5fcb/1821_band_pull_aparts_phone9e23aee533ffd44d9b71749035a7f19f.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="jt"><h4 dir="ltr">Supine Thoracic Rotation</h4><img src="" data-i="15" alt="Supine Thoracic Rotation" loading="lazy"><em><bdi dir="ltr">8</bdi> لكل ناحية</em><p dir="rtl">نامي على جنبك وركبتك اللي فوق مسنودة على فوم رولر أو مخدة ودراعاتك قدامك. افتحي الدراع اللي فوق ولفّي بصدرك للناحية التانية وبصي على إيدك وارجعي.</p><a class="vl sm" href="https://videos.ctfassets.net/0k812o62ndtw/W9pEKca0EVIBkcyyx7WBR/5a1642be9d686da658cea4ea3531e907/3000_foam_thoracic_rotation_phone24c655f46bad7fd1be5f14f0911d4cdc.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="jt"><h4 dir="ltr">Same-Side Arm &amp; Leg Raise</h4><img src="" data-i="16" alt="Same-Side Arm &amp; Leg Raise" loading="lazy"><em><bdi dir="ltr">10</bdi> لكل ناحية</em><p dir="rtl">على إيديكي وركبك وشدي بطنك. ارفعي دراعك الشمال لقدام ورجلك الشمال لورا في نفس الوقت لحد ما يبقوا على خط واحد مع ضهرك واثبتي ثانيتين وارجعي وبعدين اليمين. وسطك ثابت وميلفّش.</p></div></div>
+ </div>
+ <h5 class="sec">💪 التمارين</h5>
+ <div class="exs"><div class="one"><article class="ex" data-name="Assisted Pull-Up">
+ <h3 class="ttl" dir="ltr"><span class="no">01</span>Assisted Pull-Up</h3>
+ <div class="ph"><img src="" data-i="17" alt="Assisted Pull-Up" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">4</b></span><span><small>Reps</small><b dir="ltr">10</b></span><span><small>Rest</small><b dir="ltr">75s</b></span></div>
+  <div class="ld"><small>Load</small><b dir="rtl">Assist <bdi dir="ltr">30–40</bdi> كجم</b></div>
+  <p class="tx">حطي ركبك على مسند جهاز الـ Assisted Pull-Up وامسكي البار أعرض من كتافك. اسحبي نفسك لفوق لحد ما دقنك تقرب من البار وكتافك لتحت بعيد عن ودانك وانزلي بالراحة لحد ما دراعك يتفرد.</p>
+  <p class="tp">💡 وزن المساعدة كل ما يقل التمرين بيصعب. لو خلصتي الـ 10 عدات بسهولة قللي المساعدة 5 كيلو الأسبوع اللي بعده.</p>
+  <a class="vl" href="https://media.musclewiki.com/media/uploads/videos/branded/female-Machine-machine-assisted-pull-up-side.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  <div class="trk"><p>اكتبي الوزن في كل set</p><div class="sw" style="grid-template-columns:repeat(4,1fr)"><label><small>Set 1</small><input type="text" inputmode="decimal" data-d="2" data-i="1" data-j="1" placeholder="كجم"></label><label><small>Set 2</small><input type="text" inputmode="decimal" data-d="2" data-i="1" data-j="2" placeholder="كجم"></label><label><small>Set 3</small><input type="text" inputmode="decimal" data-d="2" data-i="1" data-j="3" placeholder="كجم"></label><label><small>Set 4</small><input type="text" inputmode="decimal" data-d="2" data-i="1" data-j="4" placeholder="كجم"></label></div></div>
+  <label class="dn"><input type="checkbox" data-dn="2:1"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article></div><div class="ss"><div class="ssl"><span>A</span>سوبرسيت</div><p class="ssn">اعملي التمرينين ورا بعض من غير راحة وبعد التاني ارتاحي دقيقة</p><article class="ex" data-name="Chest-Supported Dumbbell Row">
+ <h3 class="ttl" dir="ltr"><span class="no">02</span>Chest-Supported Dumbbell Row</h3>
+ <div class="ph"><img src="" data-i="18" alt="Chest-Supported Dumbbell Row" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">12</b></span><span><small>Rest</small><b dir="ltr">على طول</b></span></div>
+  <div class="ld"><small>Load</small><b dir="rtl">Dumbbell <bdi dir="ltr">7.5–10</bdi> kg / hand</b></div>
+  <p class="tx">نامي على بطنك على بنش مايل ودمبل في كل إيد تحت. اسحبي الدمبل لفوق ناحية وسطك وكوعك لورا وقربي لوحين كتفك من بعض واثبتي ثانية ونزلي بالراحة.</p>
+  <p class="tp">💡 صدرك مسنود فالضهر بيشتغل لوحده من غير ما وسطك يتعب ومن غير ما تزقي بجسمك.</p>
+  <a class="vl" href="https://videos.ctfassets.net/0k812o62ndtw/YTdmpv368nH18bjRqJG6V/d7f8033747a2f511800a59d66eb05b0d/2068_A_incline_bench_row_neutral_phonef721b1f75e37441a8ee02ceb32c049db.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  <div class="trk"><p>اكتبي الوزن في كل set</p><div class="sw" style="grid-template-columns:repeat(3,1fr)"><label><small>Set 1</small><input type="text" inputmode="decimal" data-d="2" data-i="2" data-j="1" placeholder="كجم"></label><label><small>Set 2</small><input type="text" inputmode="decimal" data-d="2" data-i="2" data-j="2" placeholder="كجم"></label><label><small>Set 3</small><input type="text" inputmode="decimal" data-d="2" data-i="2" data-j="3" placeholder="كجم"></label></div></div>
+  <label class="dn"><input type="checkbox" data-dn="2:2"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article><div class="plus">+</div><article class="ex" data-name="Zottman Curl">
+ <h3 class="ttl" dir="ltr"><span class="no">03</span>Zottman Curl</h3>
+ <div class="ph"><img src="" data-i="19" alt="Zottman Curl" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">12</b></span><span><small>Rest</small><b dir="ltr">60s</b></span></div>
+  <div class="ld"><small>Load</small><b dir="ltr">Dumbbell <bdi dir="ltr">5</bdi> kg / hand</b></div>
+  <p class="tx">دمبل في كل إيد وكفوفك لقدام. اطلعي بالدمبل لكتفك وانتي فوق لفّي كفك لتحت ونزّلي بالراحة والكف لتحت وتحت لفّيه تاني لقدام.</p>
+  <p class="tp">💡 بيشغّل البايسبس وانتي طالعة والساعد وانتي نازلة. كوعك ثابت جنبك.</p>
+  <a class="vl" href="https://videos.ctfassets.net/0k812o62ndtw/20icXTOokZpMSTwZCPX30O/30152d4bc76ebc1f1b6b33becc02f485/2075_zottman_curl_phoned018a2a2a083508a12290b3e9bbbdb56.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  <div class="trk"><p>اكتبي الوزن في كل set</p><div class="sw" style="grid-template-columns:repeat(3,1fr)"><label><small>Set 1</small><input type="text" inputmode="decimal" data-d="2" data-i="3" data-j="1" placeholder="كجم"></label><label><small>Set 2</small><input type="text" inputmode="decimal" data-d="2" data-i="3" data-j="2" placeholder="كجم"></label><label><small>Set 3</small><input type="text" inputmode="decimal" data-d="2" data-i="3" data-j="3" placeholder="كجم"></label></div></div>
+  <label class="dn"><input type="checkbox" data-dn="2:3"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article></div><div class="ss"><div class="ssl"><span>B</span>سوبرسيت</div><p class="ssn">اعملي التمرينين ورا بعض من غير راحة وبعد التاني ارتاحي دقيقة</p><article class="ex" data-name="High-to-Low Single-Arm Row">
+ <h3 class="ttl" dir="ltr"><span class="no">04</span>High-to-Low Single-Arm Row</h3>
+ <div class="ph"><img src="" data-i="20" alt="High-to-Low Single-Arm Row" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">12 each arm</b></span><span><small>Rest</small><b dir="ltr">على طول</b></span></div>
+  <div class="ld"><small>Load</small><b dir="rtl">Cable <bdi dir="ltr">25–35</bdi> كجم</b></div>
+  <p class="tx">اركعي على ركبة واحدة قدام الكابل والبكرة فوق وامسكي المسكة بإيد واحدة. اسحبي لتحت ولورا ناحية وسطك وكوعك لازق جنبك وارجعي بالراحة لحد ما دراعك يتفرد. ابدئي بإيد الشمال وخلّصي العدات وبدّلي.</p>
+  <p class="tp">💡 الزاوية دي بتشغّل جنب الضهر تحت وبتدي شكل الوسط الرفيع.</p>
+  <a class="vl" href="https://videos.ctfassets.net/0k812o62ndtw/7CqKV153I1e53UhyiHo6lT/22ede25371de383c56331bd8a5cb3c6f/2144_high_low_single_arm_row_cable_kneeling_phone610758886532f5449f28e4d320987704.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  <div class="trk"><p>اكتبي الوزن في كل set</p><div class="sw" style="grid-template-columns:repeat(3,1fr)"><label><small>Set 1</small><input type="text" inputmode="decimal" data-d="2" data-i="4" data-j="1" placeholder="كجم"></label><label><small>Set 2</small><input type="text" inputmode="decimal" data-d="2" data-i="4" data-j="2" placeholder="كجم"></label><label><small>Set 3</small><input type="text" inputmode="decimal" data-d="2" data-i="4" data-j="3" placeholder="كجم"></label></div></div>
+  <label class="dn"><input type="checkbox" data-dn="2:4"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article><div class="plus">+</div><article class="ex" data-name="Single-Arm Reverse Cable Fly">
+ <h3 class="ttl" dir="ltr"><span class="no">05</span>Single-Arm Reverse Cable Fly</h3>
+ <div class="ph"><img src="" data-i="21" alt="Single-Arm Reverse Cable Fly" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">12 each arm</b></span><span><small>Rest</small><b dir="ltr">60s</b></span></div>
+  <div class="ld"><small>Load</small><b dir="ltr">Cable <bdi dir="ltr">10–15</bdi> kg</b></div>
+  <p class="tx">اقفي جنب الكابل وامسكي المسكة بالإيد البعيدة عنه والكابل على ارتفاع كتفك. افردي دراعك لبرة وناحية ضهرك ودراعك مفرود وارجعي بالراحة. ابدئي بإيد الشمال وخلّصي العدات وبدّلي.</p>
+  <p class="tp">💡 ده لضهر الكتف وبيعدل وقفة الكتف لقدام. الوزن خفيف والحركة بطيئة.</p>
+  <a class="vl" href="https://videos.ctfassets.net/0k812o62ndtw/2F3IfRy4zVWrSDgVHoCcSQ/5525281e887009b6097630ad047401b5/2638_single_arm_reverse_fly_cable_neutral_phonec71edba9d79c877775b40c0f45b0bf35.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  <div class="trk"><p>اكتبي الوزن في كل set</p><div class="sw" style="grid-template-columns:repeat(3,1fr)"><label><small>Set 1</small><input type="text" inputmode="decimal" data-d="2" data-i="5" data-j="1" placeholder="كجم"></label><label><small>Set 2</small><input type="text" inputmode="decimal" data-d="2" data-i="5" data-j="2" placeholder="كجم"></label><label><small>Set 3</small><input type="text" inputmode="decimal" data-d="2" data-i="5" data-j="3" placeholder="كجم"></label></div></div>
+  <label class="dn"><input type="checkbox" data-dn="2:5"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article></div><div class="one"><article class="ex" data-name="Single-Arm Kettlebell Clean &amp; Press">
+ <h3 class="ttl" dir="ltr"><span class="no">06</span>Single-Arm Kettlebell Clean &amp; Press</h3>
+ <div class="ph"><img src="" data-i="22" alt="Single-Arm Kettlebell Clean &amp; Press" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">10 each side</b></span><span><small>Rest</small><b dir="ltr">60s</b></span></div>
+  <div class="ld"><small>Load</small><b dir="rtl">Kettlebell <bdi dir="ltr">6–8</bdi> kg</b></div>
+  <p class="tx">الكتلبل قدامك على الأرض بين رجليكي. امسكيه بإيد الشمال وانزلي بوسطك لورا واسحبيه بقوة لحد كتفك وبعدين ادفعيه فوق راسك ونزليه لكتفك وبعدين للأرض. خلّصي العدات وبدّلي.</p>
+  <p class="tp">💡 القوة من وسطك ورجليكي مش من دراعك بس. لما يطلع لكتفك يبقى لازق في دراعك وميخبطش في إيدك.</p>
+  <a class="vl" href="https://videos.ctfassets.net/0k812o62ndtw/6uX4izniKnqaqcHGC8Y74D/b97b8fb3ae7efdc0fd112ff31345d6a4/2770_single_arm_clean_press_kb_phone586b94d197daf161003bbaa6bfea5553.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  <div class="trk"><p>اكتبي الوزن في كل set</p><div class="sw" style="grid-template-columns:repeat(3,1fr)"><label><small>Set 1</small><input type="text" inputmode="decimal" data-d="2" data-i="6" data-j="1" placeholder="كجم"></label><label><small>Set 2</small><input type="text" inputmode="decimal" data-d="2" data-i="6" data-j="2" placeholder="كجم"></label><label><small>Set 3</small><input type="text" inputmode="decimal" data-d="2" data-i="6" data-j="3" placeholder="كجم"></label></div></div>
+  <label class="dn"><input type="checkbox" data-dn="2:6"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article></div></div>
+ <h5 class="sec">🎯 البطن <span dir="ltr">Core Finisher</span></h5>
+ <div class="exs"><article class="ex core" data-name="Toe Touchers">
+ <h3 class="ttl" dir="ltr"><span class="no">07</span>Toe Touchers</h3>
+ <div class="ph"><img src="" data-i="23" alt="Toe Touchers" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">15</b></span><span><small>Rest</small><b dir="ltr">45s</b></span></div>
+  <div class="ld"><small>Load</small><b dir="rtl">Plate <bdi dir="ltr">2.5–5</bdi> kg</b></div>
+  <p class="tx">نامي على ضهرك وارفعي رجليكي مفرودين لفوق وامسكي الطارة بإيديكي. ارفعي كتافك من الأرض ووصلي الطارة ناحية صوابع رجليكي وانزلي بالراحة.</p>
+  <p class="tp">💡 رجليكي ثابتة فوق والحركة من بطنك مش من رقبتك.</p>
+  <a class="vl" href="https://videos.ctfassets.net/0k812o62ndtw/2RLdvMOueOk5mlXuPbwE82/0b8eff8ed7c5f9e587e2bd36c965be89/7492_-_Toe_Tap8b8c67b1e5c5e80f49f80212aca5338a.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  <div class="trk"><p>اكتبي الوزن في كل set</p><div class="sw" style="grid-template-columns:repeat(3,1fr)"><label><small>Set 1</small><input type="text" inputmode="decimal" data-d="2" data-i="7" data-j="1" placeholder="كجم"></label><label><small>Set 2</small><input type="text" inputmode="decimal" data-d="2" data-i="7" data-j="2" placeholder="كجم"></label><label><small>Set 3</small><input type="text" inputmode="decimal" data-d="2" data-i="7" data-j="3" placeholder="كجم"></label></div></div>
+  <label class="dn"><input type="checkbox" data-dn="2:7"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article><article class="ex core" data-name="Weighted Sit-Up">
+ <h3 class="ttl" dir="ltr"><span class="no">08</span>Weighted Sit-Up</h3>
+ <div class="ph"><img src="" data-i="24" alt="Weighted Sit-Up" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">12</b></span><span><small>Rest</small><b dir="ltr">45s</b></span></div>
+  <div class="ld"><small>Load</small><b dir="rtl">Plate <bdi dir="ltr">5</bdi> kg</b></div>
+  <p class="tx">نامي على ضهرك وركبك مثنية ورجليكي على الأرض وامسكي الطارة فوق صدرك ودراعاتك مفرودة. اطلعي لحد ما تقعدي والطارة بتطلع لفوق وانزلي بالراحة.</p>
+  <p class="tp">💡 لو رجليكي بتتشال من الأرض ثبتيها تحت حاجة. النزول بطيء فقرة فقرة.</p>
+  <a class="vl" href="https://videos.ctfassets.net/0k812o62ndtw/Q4VK4wbg68sfr9USXe3GO/c35f435ed9d3a94733946f3841fb94e7/0146_-_Weighted_Bent_Leg_Sit_Up1975307d3c7a3b45390b6e3150010f74.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  <div class="trk"><p>اكتبي الوزن في كل set</p><div class="sw" style="grid-template-columns:repeat(3,1fr)"><label><small>Set 1</small><input type="text" inputmode="decimal" data-d="2" data-i="8" data-j="1" placeholder="كجم"></label><label><small>Set 2</small><input type="text" inputmode="decimal" data-d="2" data-i="8" data-j="2" placeholder="كجم"></label><label><small>Set 3</small><input type="text" inputmode="decimal" data-d="2" data-i="8" data-j="3" placeholder="كجم"></label></div></div>
+  <label class="dn"><input type="checkbox" data-dn="2:8"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article></div>
+ <div class="blk cd"><h5>🏃‍♀️ وبعد البطن الكارديو <span dir="ltr">Stairmaster</span></h5>
+  <div class="chs"><span><small>Time</small><b dir="ltr">25 min</b></span><span><small>Setting</small><b dir="ltr">Level 5–7</b></span><span><small>Pace</small><b dir="ltr">HR 125–140</b></span></div>
+  <label class="cdk"><input type="checkbox" data-cd="2"><span>عملت الكارديو ✓</span></label></div>
+ <div class="blk"><h5>🧘‍♀️ إطالات</h5><div class="sts"><div class="st"><img src="" data-i="25" alt="Lateral Stretch" loading="lazy"><div><h4 dir="ltr">Lateral Stretch</h4><em>30 ثانية كل ناحية</em><p>ارفعي دراع فوق راسك وميلي للناحية التانية لحد ما تحسي بشدة في جنبك.</p><a class="vl sm" href="https://videos.ctfassets.net/0k812o62ndtw/ild0Aaxac8RXZj7DDxAxr/c3b6d908cede3778952a9d14008b81da/7769_-_Lats__28Right_29_-_BIG0a7efa82ba55eaa460fe4480edb557d1.mp4" target="_blank" rel="noopener">▶ فيديو</a></div></div><div class="st"><img src="" data-i="26" alt="Cat Cow" loading="lazy"><div><h4 dir="ltr">Cat Cow</h4><em>10 مرات</em><p>على إيديكي وركبك وقوّسي ضهرك لفوق وبعدين نزّليه لتحت مع النفس.</p><a class="vl sm" href="https://videos.ctfassets.net/0k812o62ndtw/5KHfVleEXictyLPOefM6Gk/7b68db43b0c92b847763a275749a5b4a/2600_cat_cow_phone299a4ad43c1862e518c23853998bf184.mp4" target="_blank" rel="noopener">▶ فيديو</a></div></div></div></div>
+ <p class="coach"><b>كوتش هاجر 💬</b> اليوم ده للضهر والدراع. ركزي إن السحب يبقى من ضهرك مش من إيدك.</p>
+ <div class="miss"></div>
+ <a class="wa" href="#" data-day="2" data-name="BACK & ARMS"><b>ابعتيلي أوزان يوم 2</b><span>👆 دوسي هنا وهيفتح الواتساب والأوزان مكتوبة وانتي دوسي إرسال</span></a>
+</section>
+<section class="day" id="d3" style="--c:#8e4a7a">
+ <header class="dh"><span class="dnum">3</span><div><small dir="ltr">DAY 03 · GLUTES & HAMSTRINGS</small><h2>جلوتس وخلفية</h2><p>⏱ حوالي 70 دقيقة</p></div></header>
+ <div class="blk"><h5>🔥 التسخين</h5>
+  <p class="wk"><b>1 </b><b dir="ltr">Treadmill 5 min</b> مشي سريع.</p>
+  <p class="wk"><b>2 تسخين المفاصل</b> حوالي 3 دقايق</p>
+  <div class="jts"><div class="jt"><h4 dir="ltr">Air Skipping</h4><img src="" data-i="27" alt="Air Skipping" loading="lazy"><em><bdi dir="ltr">30</bdi> ثانية</em><p dir="rtl">نطي نطات صغيرة في مكانك كأنك بتنطي حبل وإيديكي بتلف جنبك.</p><a class="vl sm" href="https://videos.ctfassets.net/0k812o62ndtw/7MRJl1ymql5e0OmXGIQMIv/2ccf85ccfeead0c53dd7437f75b93c1b/5189_air_skipping_13_phone23b96bfe6c69d2538b25e05e81362225.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="jt"><h4 dir="ltr">Side-Lying Circle</h4><img src="" data-i="28" alt="Side-Lying Circle" loading="lazy"><em><bdi dir="ltr">10</bdi> لكل رجل</em><p dir="rtl">نامي على جنبك ورجليكي مفرودين وارفعي الرجل اللي فوق شوية ولفيها دواير صغيرة. ابدئي برجل الشمال.</p><a class="vl sm" href="https://videos.ctfassets.net/0k812o62ndtw/7hbnjdrndbDaSv2v0GwaGT/a2b2d966e660393f80efa12d8c8722cc/3029_circles_side_lying_phone2f7bc0dadb503d5d3cd1734ba0837215.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="jt"><h4 dir="ltr">Same-Side Arm &amp; Leg Raise</h4><img src="" data-i="29" alt="Same-Side Arm &amp; Leg Raise" loading="lazy"><em><bdi dir="ltr">10</bdi> لكل ناحية</em><p dir="rtl">على إيديكي وركبك وشدي بطنك. ارفعي دراعك الشمال لقدام ورجلك الشمال لورا في نفس الوقت لحد ما يبقوا على خط واحد مع ضهرك واثبتي ثانيتين وارجعي وبعدين اليمين. وسطك ثابت وميلفّش.</p></div></div>
+ </div>
+ <h5 class="sec">💪 التمارين</h5>
+ <div class="exs"><div class="one"><article class="ex" data-name="Barbell Hip Thrust">
+ <h3 class="ttl" dir="ltr"><span class="no">01</span>Barbell Hip Thrust</h3>
+ <div class="ph"><img src="" data-i="30" alt="Barbell Hip Thrust" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">4</b></span><span><small>Reps</small><b dir="ltr">12</b></span><span><small>Rest</small><b dir="ltr">75s</b></span></div>
+  <div class="ld"><small>Load</small><b dir="rtl">البار الكبير + <bdi dir="ltr">5–10</bdi> كجم كل ناحية</b></div>
+  <p class="tx">اسندي ضهرك من تحت لوحك على البنش والبار على وسطك وحطي عليه مخدة ورجليكي على الأرض بعرض وسطك. ادفعي بكعبك وارفعي وسطك لحد ما جسمك يبقى خط مستقيم من كتفك لركبتك وsqueeze للجلوتس ثانيتين فوق وانزلي بالراحة.</p>
+  <p class="tp">💡 أقوى تمرين للجلوتس بأوزان تقيلة. دقنك لتحت وبصي قدامك مش للسقف.</p>
+  <a class="vl" href="https://videos.ctfassets.net/0k812o62ndtw/2UxJGhePN5KOEYMYYHknNM/9ba206e1efe133f39ab32556a4d1f7ed/2098_hip_thrust_oly_bb_phonea3d80f140da7abd4da327b0f96a7f31c.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  <div class="trk"><p>اكتبي الوزن في كل set</p><div class="sw" style="grid-template-columns:repeat(4,1fr)"><label><small>Set 1</small><input type="text" inputmode="decimal" data-d="3" data-i="1" data-j="1" placeholder="كجم"></label><label><small>Set 2</small><input type="text" inputmode="decimal" data-d="3" data-i="1" data-j="2" placeholder="كجم"></label><label><small>Set 3</small><input type="text" inputmode="decimal" data-d="3" data-i="1" data-j="3" placeholder="كجم"></label><label><small>Set 4</small><input type="text" inputmode="decimal" data-d="3" data-i="1" data-j="4" placeholder="كجم"></label></div></div>
+  <label class="dn"><input type="checkbox" data-dn="3:1"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article></div><div class="ss"><div class="ssl"><span>A</span>سوبرسيت</div><p class="ssn">اعملي التمرينين ورا بعض من غير راحة وبعد التاني ارتاحي دقيقة</p><article class="ex" data-name="Dumbbell Romanian Deadlift">
+ <h3 class="ttl" dir="ltr"><span class="no">02</span>Dumbbell Romanian Deadlift</h3>
+ <div class="ph"><img src="" data-i="31" alt="Dumbbell Romanian Deadlift" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">12</b></span><span><small>Rest</small><b dir="ltr">على طول</b></span></div>
+  <div class="ld"><small>Load</small><b dir="rtl">Dumbbell <bdi dir="ltr">7.5–10</bdi> kg / hand</b></div>
+  <p class="tx">دمبل في كل إيد قدام فخدك ورجليكي بعرض وسطك وركبك مثنية سنة. ارجعي بوسطك لورا ونزلي الدمبل لازقين في رجليكي لحد نص السمانة وانتي حاسة بشد ورا الفخد واطلعي وsqueeze الجلوتس فوق.</p>
+  <p class="tp">💡 ضهرك مفرود طول الوقت والحركة من وسطك مش من ضهرك. متنزليش أكتر من اللي ضهرك يفضل فيه مفرود.</p>
+  <a class="vl" href="https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-romanian-deadlift-side.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  <div class="trk"><p>اكتبي الوزن في كل set</p><div class="sw" style="grid-template-columns:repeat(3,1fr)"><label><small>Set 1</small><input type="text" inputmode="decimal" data-d="3" data-i="2" data-j="1" placeholder="كجم"></label><label><small>Set 2</small><input type="text" inputmode="decimal" data-d="3" data-i="2" data-j="2" placeholder="كجم"></label><label><small>Set 3</small><input type="text" inputmode="decimal" data-d="3" data-i="2" data-j="3" placeholder="كجم"></label></div></div>
+  <label class="dn"><input type="checkbox" data-dn="3:2"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article><div class="plus">+</div><article class="ex" data-name="Glute Bridge Walkout">
+ <h3 class="ttl" dir="ltr"><span class="no">03</span>Glute Bridge Walkout</h3>
+ <div class="ph"><img src="" data-i="32" alt="Glute Bridge Walkout" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">10</b></span><span><small>Rest</small><b dir="ltr">60s</b></span></div>
+  <div class="ld"><small>Load</small><b dir="ltr">Ankle Weight <bdi dir="ltr">2</bdi> kg</b></div>
+  <p class="tx">البسي الأنكل ويت في رجليكي. نامي على ضهرك وارفعي وسطك زي البريدج. امشي برجليكي خطوات صغيرة لقدام لحد ما رجليكي تبقى شبه مفرودة ووسطك لسه مرفوع وارجعي بنفس الخطوات لحد ما ركبك ترجع فوق كعبك.</p>
+  <p class="tp">💡 بيشغّل ورا الرجل والجلوتس مع بعض جامد. وسطك ميقعش طول الحركة.</p>
+  <a class="vl" href="https://videos.ctfassets.net/0k812o62ndtw/1UKpsxlBWwifWzVchzF0On/0bd7aa0059279960c57a09aab8ed7c64/5105_glute_bridge_walkout_13_phone8158521cfbf019dd358b16c4c9cefcc7.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  
+  <label class="dn"><input type="checkbox" data-dn="3:3"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article></div><div class="ss"><div class="ssl"><span>B</span>سوبرسيت</div><p class="ssn">اعملي التمرينين ورا بعض من غير راحة وبعد التاني ارتاحي دقيقة</p><article class="ex" data-name="Cable Glute Kickback">
+ <h3 class="ttl" dir="ltr"><span class="no">04</span>Cable Glute Kickback</h3>
+ <div class="ph"><img src="" data-i="33" alt="Cable Glute Kickback" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">12 each leg</b></span><span><small>Rest</small><b dir="ltr">على طول</b></span></div>
+  <div class="ld"><small>Load</small><b dir="rtl">Cable <bdi dir="ltr">20</bdi> kg</b></div>
+  <p class="tx">البسي حزام الرجل في رجل الشمال وامسكي الجهاز قدامك وميلي لقدام سنة. ارجعي برجلك لورا ولفوق لحد ما تحسي الجلوتس اتقفل وsqueeze ثانية وارجعي بالراحة. خلّصي العدات وبدّلي.</p>
+  <p class="tp">💡 ابدئي بالشمال دايما. وسطك ثابت ومتلفيهوش وانتي بترجعي برجلك.</p>
+  <a class="vl" href="https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-glute-kickback-side.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  <div class="trk"><p>اكتبي الوزن في كل set</p><div class="sw" style="grid-template-columns:repeat(3,1fr)"><label><small>Set 1</small><input type="text" inputmode="decimal" data-d="3" data-i="4" data-j="1" placeholder="كجم"></label><label><small>Set 2</small><input type="text" inputmode="decimal" data-d="3" data-i="4" data-j="2" placeholder="كجم"></label><label><small>Set 3</small><input type="text" inputmode="decimal" data-d="3" data-i="4" data-j="3" placeholder="كجم"></label></div></div>
+  <label class="dn"><input type="checkbox" data-dn="3:4"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article><div class="plus">+</div><article class="ex" data-name="Banded Side Lying Hip Abduction">
+ <h3 class="ttl" dir="ltr"><span class="no">05</span>Banded Side Lying Hip Abduction</h3>
+ <div class="ph"><img src="" data-i="34" alt="Banded Side Lying Hip Abduction" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">15 each side</b></span><span><small>Rest</small><b dir="ltr">60s</b></span></div>
+  <div class="ld"><small>Load</small><b dir="ltr">Band</b></div>
+  <p class="tx">البسي الأستك فوق ركبك ونامي على جنبك ورجليكي مفرودين فوق بعض. ارفعي رجلك اللي فوق لفوق وهي مفرودة وصوابعك قدام ونزليها بالراحة والأستك فاضل مشدود. ابدئي برجل الشمال.</p>
+  <p class="tp">💡 وسطك ميرجعش لورا وانتي بترفعي. الحركة من جنب الجلوتس مش من وسطك.</p>
+  <a class="vl" href="https://media.musclewiki.com/media/uploads/videos/branded/female-Band-mini-band-side-laying-hip-abduction-side.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  
+  <label class="dn"><input type="checkbox" data-dn="3:5"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article></div><div class="one"><article class="ex" data-name="Treadmill Sprint">
+ <h3 class="ttl" dir="ltr"><span class="no">06</span>Treadmill Sprint</h3>
+ <div class="ph"><img src="" data-i="35" alt="Treadmill Sprint" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">1 min</b></span><span><small>Rest</small><b dir="ltr">60s</b></span></div>
+  <div class="ld"><small>Load</small><b dir="ltr">Speed <bdi dir="ltr">9–11</bdi></b></div>
+  <p class="tx">اطلعي على التريدميل وخليه على سرعة الجري. اجري دقيقة كاملة وبعدين انزلي برجليكي على جناب التريدميل وارتاحي دقيقة وارجعي تاني.</p>
+  <p class="tp">💡 دي أكتر حاجة بتحرق في اليوم. اختاري سرعة تتعبك بس تقدري تكملي الدقيقة.</p>
+  <a class="vl" href="https://media.musclewiki.com/media/uploads/videos/branded/female-Cardio-treadmill-sprint-side.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  
+  <label class="dn"><input type="checkbox" data-dn="3:6"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article></div></div>
+ <h5 class="sec">🎯 البطن <span dir="ltr">Core Finisher</span></h5>
+ <div class="exs"><article class="ex core" data-name="Single-Leg Crunch">
+ <h3 class="ttl" dir="ltr"><span class="no">07</span>Single-Leg Crunch</h3>
+ <div class="ph"><img src="" data-i="36" alt="Single-Leg Crunch" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">15 each leg</b></span><span><small>Rest</small><b dir="ltr">45s</b></span></div>
+  <div class="ld"><small>Load</small><b dir="ltr">Bodyweight</b></div>
+  <p class="tx">نامي على ضهرك وإيديكي ورا رقبتك ورجل مثنية والتانية مفرودة ومرفوعة من الأرض وثابتة. ارفعي راسك وكتافك بعضلة بطنك وانزلي بالراحة والرجل المرفوعة متنزلش على الأرض. خلّصي العدات وبدّلي الرجل.</p>
+  <p class="tp">💡 إيديكي سنادة لراسك بس متشديش رقبتك. بطنك مشدودة وضهرك من تحت لازق في الأرض.</p>
+  <a class="vl" href="https://videos.ctfassets.net/0k812o62ndtw/suXAcRPOiluewZWwJmeNU/343ad8397c1120d8ee25062f69ef0d43/7478_-_Single_Leg_Ab_Bikeae6756843d587e1fa8bec1f077423639.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  
+  <label class="dn"><input type="checkbox" data-dn="3:7"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article><article class="ex core" data-name="Bear Crawl">
+ <h3 class="ttl" dir="ltr"><span class="no">08</span>Bear Crawl</h3>
+ <div class="ph"><img src="" data-i="37" alt="Bear Crawl" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">10 steps fwd + 10 back</b></span><span><small>Rest</small><b dir="ltr">45s</b></span></div>
+  <div class="ld"><small>Load</small><b dir="ltr">Bodyweight</b></div>
+  <p class="tx">على إيديكي ورجليكي وركبك مرفوعة شبر من الأرض. امشي لقدام إيد ورجل عكس بعض وبعدين ارجعي لورا.</p>
+  <p class="tp">💡 ضهرك مستوي وركبك قريبة من الأرض طول الوقت.</p>
+  <a class="vl" href="https://videos.ctfassets.net/0k812o62ndtw/5Fhs7IsthMqFb3iCRKwhHy/fbdb43cd1b71809ae0bd65b6ae4486a4/5215_bear_crawl_phone63c6e97cdab5b075fdc2b22d1b1de42c.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  
+  <label class="dn"><input type="checkbox" data-dn="3:8"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article></div>
+ <div class="blk cd"><h5>🏃‍♀️ وبعد البطن الكارديو <span dir="ltr">Treadmill Intervals</span></h5>
+  <div class="chs"><span><small>Time</small><b dir="ltr">20 min</b></span><span><small>Setting</small><b dir="ltr">1 min fast / 1 min walk</b></span><span><small>Pace</small><b dir="ltr">Repeat × 10</b></span></div>
+  <label class="cdk"><input type="checkbox" data-cd="3"><span>عملت الكارديو ✓</span></label></div>
+ <div class="blk"><h5>🧘‍♀️ إطالات</h5><div class="sts"><div class="st"><img src="" data-i="38" alt="Dancer&#x27;s Stretch" loading="lazy"><div><h4 dir="ltr">Dancer&#x27;s Stretch</h4><em>30 ثانية كل رجل</em><p>اقعدي وحطي رجل فوق ركبة التانية واسحبيها ناحية صدرك لحد ما تحسي بشدة في الجلوتس.</p><a class="vl sm" href="https://videos.ctfassets.net/0k812o62ndtw/3mIR8iThdzFojVoTQZhH66/bbecb83bfcdc19e31f052449efc748e7/2537_glutes_seated_twist_phone1275582b4eeb53c1a8c7acec262ae8fb.mp4" target="_blank" rel="noopener">▶ فيديو</a></div></div><div class="st"><img src="" data-i="39" alt="Straddle Stretch" loading="lazy"><div><h4 dir="ltr">Straddle Stretch</h4><em>30 ثانية كل ناحية</em><p>افتحي رجليكي واسع وانتي قاعدة وميلي ناحية رجل ودراعك فوق راسك.</p><a class="vl sm" href="https://videos.ctfassets.net/0k812o62ndtw/7Ii1IJ2WfhDnsyZ4PnjplI/693da5686fdc8a75bd87b7bc7010b15b/3172_adductors_straddle_side_phone7c34dda5ea4bfef4dfdcedda9b107435.mp4" target="_blank" rel="noopener">▶ فيديو</a></div></div></div></div>
+ <p class="coach"><b>كوتش هاجر 💬</b> اليوم ده للجلوتس والخلفية. في الـ Romanian Deadlift ضهرك مفرود طول الوقت وفي السوبرسيت متقعديش بين التمرينين.</p>
+ <div class="miss"></div>
+ <a class="wa" href="#" data-day="3" data-name="GLUTES & HAMSTRINGS"><b>ابعتيلي أوزان يوم 3</b><span>👆 دوسي هنا وهيفتح الواتساب والأوزان مكتوبة وانتي دوسي إرسال</span></a>
+</section>
+<section class="day" id="d4" style="--c:#2a8c82">
+ <header class="dh"><span class="dnum">4</span><div><small dir="ltr">DAY 04 · CHEST, SHOULDERS & BURN</small><h2>صدر وكتف وتراي وحرق</h2><p>⏱ حوالي 70 دقيقة</p></div></header>
+ <div class="blk"><h5>🔥 التسخين</h5>
+  <p class="wk"><b>1 </b><b dir="ltr">Bike 5 min</b> أو مشي سريع.</p>
+  <p class="wk"><b>2 تسخين المفاصل</b> حوالي 3 دقايق</p>
+  <div class="jts"><div class="jt"><h4 dir="ltr">Arm Swing</h4><img src="" data-i="40" alt="Arm Swing" loading="lazy"><em><bdi dir="ltr">15</bdi> مرة</em><p dir="rtl">اقفي مفرودة ومرجحي دراعاتك لقدام ولفوق وبعدين لورا بالراحة وكبّري الحركة شوية بشوية.</p><a class="vl sm" href="https://videos.ctfassets.net/0k812o62ndtw/oaOBx3w7ZWxT9KaIAj4RZ/a3c6cf80b42714c5cc03b1386b3fac23/0087_-_Arm_Swings__28Double_299761b8a2676e7e27223199dce7ff82cd.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="jt"><h4 dir="ltr">Scapular Push-Ups</h4><img src="" data-i="41" alt="Scapular Push-Ups" loading="lazy"><em><bdi dir="ltr">10</bdi> مرات</em><p dir="rtl">ابدئي في وضع البلانك على إيديكي ودراعاتك مفرودة. قربي لوحين كتفك من بعض وصدرك ينزل سنة وبعدين ادفعي الأرض وبعّديهم عن بعض ودراعك فاضل مفرود.</p><a class="vl sm" href="https://videos.ctfassets.net/0k812o62ndtw/25V01vYMmLO1imW1ZzKUDP/8eff39822f69a7e4cfe351fec59d9931/3143_scapular_push_up_knees_phonebfa3dbd61554fa20fb75330b710e0160.mp4" target="_blank" rel="noopener">▶ فيديو</a></div><div class="jt"><h4 dir="ltr">Same-Side Arm &amp; Leg Raise</h4><img src="" data-i="42" alt="Same-Side Arm &amp; Leg Raise" loading="lazy"><em><bdi dir="ltr">10</bdi> لكل ناحية</em><p dir="rtl">على إيديكي وركبك وشدي بطنك. ارفعي دراعك الشمال لقدام ورجلك الشمال لورا في نفس الوقت لحد ما يبقوا على خط واحد مع ضهرك واثبتي ثانيتين وارجعي وبعدين اليمين. وسطك ثابت وميلفّش.</p></div></div>
+ </div>
+ <h5 class="sec">💪 التمارين</h5>
+ <div class="exs"><div class="one"><article class="ex" data-name="Flat Dumbbell Bench Press">
+ <h3 class="ttl" dir="ltr"><span class="no">01</span>Flat Dumbbell Bench Press</h3>
+ <div class="ph"><img src="" data-i="43" alt="Flat Dumbbell Bench Press" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">4</b></span><span><small>Reps</small><b dir="ltr">12</b></span><span><small>Rest</small><b dir="ltr">75s</b></span></div>
+  <div class="ld"><small>Load</small><b dir="rtl">Dumbbell <bdi dir="ltr">7.5</bdi> kg / hand</b></div>
+  <p class="tx">نامي على بنش مستوي ورجليكي على الأرض ودمبل في كل إيد جنب صدرك. ادفعي الدمبل لفوق لحد ما دراعاتك يتفردوا ونزلي بالراحة لحد جنب صدرك.</p>
+  <p class="tp">💡 ضهرك وكتافك لازقين في البنش وكوعك نازل لتحت شوية مش مفتوح على الآخر. لو الـ 7.5 تقيلة ابدئي بـ 5.</p>
+  <a class="vl" href="https://videos.ctfassets.net/0k812o62ndtw/45XKFp6W5XG0aXgNy7MaeG/7fe3d6752ce732697c9209973ed94a66/Chest_Press_Flat_DB_Pronated_SIDE-72045f2739323b3c40013d4a85763b2acaa.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  <div class="trk"><p>اكتبي الوزن في كل set</p><div class="sw" style="grid-template-columns:repeat(4,1fr)"><label><small>Set 1</small><input type="text" inputmode="decimal" data-d="4" data-i="1" data-j="1" placeholder="كجم"></label><label><small>Set 2</small><input type="text" inputmode="decimal" data-d="4" data-i="1" data-j="2" placeholder="كجم"></label><label><small>Set 3</small><input type="text" inputmode="decimal" data-d="4" data-i="1" data-j="3" placeholder="كجم"></label><label><small>Set 4</small><input type="text" inputmode="decimal" data-d="4" data-i="1" data-j="4" placeholder="كجم"></label></div></div>
+  <label class="dn"><input type="checkbox" data-dn="4:1"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article></div><div class="ss"><div class="ssl"><span>A</span>سوبرسيت</div><p class="ssn">اعملي التمرينين ورا بعض من غير راحة وبعد التاني ارتاحي دقيقة</p><article class="ex" data-name="Standing Dumbbell Shoulder Press">
+ <h3 class="ttl" dir="ltr"><span class="no">02</span>Standing Dumbbell Shoulder Press</h3>
+ <div class="ph"><img src="" data-i="44" alt="Standing Dumbbell Shoulder Press" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">12</b></span><span><small>Rest</small><b dir="ltr">على طول</b></span></div>
+  <div class="ld"><small>Load</small><b dir="rtl">Dumbbell <bdi dir="ltr">5</bdi> kg / hand</b></div>
+  <p class="tx">اقفي ورجليكي بعرض وسطك ودمبل في كل إيد جنب كتافك وكفوفك لقدام. ادفعي الدمبل لفوق لحد ما دراعك يتفرد ونزليهم بالراحة لحد كتافك.</p>
+  <p class="tp">💡 شدي بطنك ومتقوسيش ضهرك وانتي بتزقي لفوق. لو ضهرك اتقوس يبقى الوزن تقيل.</p>
+  <a class="vl" href="https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-overhead-press-front.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  <div class="trk"><p>اكتبي الوزن في كل set</p><div class="sw" style="grid-template-columns:repeat(3,1fr)"><label><small>Set 1</small><input type="text" inputmode="decimal" data-d="4" data-i="2" data-j="1" placeholder="كجم"></label><label><small>Set 2</small><input type="text" inputmode="decimal" data-d="4" data-i="2" data-j="2" placeholder="كجم"></label><label><small>Set 3</small><input type="text" inputmode="decimal" data-d="4" data-i="2" data-j="3" placeholder="كجم"></label></div></div>
+  <label class="dn"><input type="checkbox" data-dn="4:2"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article><div class="plus">+</div><article class="ex" data-name="Cable Triceps Kickback">
+ <h3 class="ttl" dir="ltr"><span class="no">03</span>Cable Triceps Kickback</h3>
+ <div class="ph"><img src="" data-i="45" alt="Cable Triceps Kickback" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">12 each arm</b></span><span><small>Rest</small><b dir="ltr">60s</b></span></div>
+  <div class="ld"><small>Load</small><b dir="rtl">Cable <bdi dir="ltr">10–15</bdi> kg</b></div>
+  <p class="tx">امسكي المسكة اللي في الكابل اللي تحت بإيد واحدة وميلي لقدام وكوعك لازق جنبك. افردي دراعك لورا لحد ما يبقى مفرود وsqueeze ثانية وارجعي بالراحة. ابدئي بإيد الشمال وخلّصي العدات وبدّلي.</p>
+  <p class="tp">💡 كوعك ثابت مكانه والحركة من الكوع لتحت بس. رسغك مفرود مع دراعك ومتثنيهوش.</p>
+  <a class="vl" href="https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-tricep-kickback-front.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  <div class="trk"><p>اكتبي الوزن في كل set</p><div class="sw" style="grid-template-columns:repeat(3,1fr)"><label><small>Set 1</small><input type="text" inputmode="decimal" data-d="4" data-i="3" data-j="1" placeholder="كجم"></label><label><small>Set 2</small><input type="text" inputmode="decimal" data-d="4" data-i="3" data-j="2" placeholder="كجم"></label><label><small>Set 3</small><input type="text" inputmode="decimal" data-d="4" data-i="3" data-j="3" placeholder="كجم"></label></div></div>
+  <label class="dn"><input type="checkbox" data-dn="4:3"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article></div><div class="ss"><div class="ssl"><span>B</span>سوبرسيت</div><p class="ssn">اعملي التمرينين ورا بعض من غير راحة وبعد التاني ارتاحي دقيقة</p><article class="ex" data-name="Cable Y-Raise">
+ <h3 class="ttl" dir="ltr"><span class="no">04</span>Cable Y-Raise</h3>
+ <div class="ph"><img src="" data-i="46" alt="Cable Y-Raise" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">12</b></span><span><small>Rest</small><b dir="ltr">على طول</b></span></div>
+  <div class="ld"><small>Load</small><b dir="rtl">Cable <bdi dir="ltr">5–10</bdi> kg</b></div>
+  <p class="tx">اقفي في نص جهاز الكابل والبكرتين تحت وامسكي المسكة الشمال بإيد اليمين واليمين بإيد الشمال. ارفعي دراعاتك لفوق وبرة على شكل حرف Y ودراعك مفرود وانزلي بالراحة.</p>
+  <p class="tp">💡 الوزن خفيف والحركة بطيئة. كتافك لتحت بعيد عن ودانك طول الوقت.</p>
+  <a class="vl" href="https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-y-raise-front.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  <div class="trk"><p>اكتبي الوزن في كل set</p><div class="sw" style="grid-template-columns:repeat(3,1fr)"><label><small>Set 1</small><input type="text" inputmode="decimal" data-d="4" data-i="4" data-j="1" placeholder="كجم"></label><label><small>Set 2</small><input type="text" inputmode="decimal" data-d="4" data-i="4" data-j="2" placeholder="كجم"></label><label><small>Set 3</small><input type="text" inputmode="decimal" data-d="4" data-i="4" data-j="3" placeholder="كجم"></label></div></div>
+  <label class="dn"><input type="checkbox" data-dn="4:4"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article><div class="plus">+</div><article class="ex" data-name="Dumbbell Punches">
+ <h3 class="ttl" dir="ltr"><span class="no">05</span>Dumbbell Punches</h3>
+ <div class="ph"><img src="" data-i="47" alt="Dumbbell Punches" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">30s</b></span><span><small>Rest</small><b dir="ltr">60s</b></span></div>
+  <div class="ld"><small>Load</small><b dir="rtl">Bodyweight → Dumbbell <bdi dir="ltr">5</bdi> kg</b></div>
+  <p class="tx">اقفي رجل قدام ورجل ورا وركبك مثنية سنة وإيديكي جنب دقنك. اضربي لقدام بإيد ورجعيها وبعدين التانية بسرعة ورا بعض طول الـ 30 ثانية.</p>
+  <p class="tp">💡 أول أسبوع اعمليها من غير دمبل ولو بقت سهلة امسكي دمبل 5 في كل إيد. السرعة هي اللي بتحرق. بطنك مشدودة ودراعك ميتفردش على الآخر.</p>
+  <a class="vl" href="https://videos.ctfassets.net/0k812o62ndtw/3gx3ugRgSZhgL8Rcq0WW8Y/1cf030ac879701f0c4fc4a3e0d2f23f4/2756_straights_db_phone671903ce1919fcfef75aa1bfd1557a45.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  <div class="trk"><p>اكتبي الوزن في كل set</p><div class="sw" style="grid-template-columns:repeat(3,1fr)"><label><small>Set 1</small><input type="text" inputmode="decimal" data-d="4" data-i="5" data-j="1" placeholder="كجم"></label><label><small>Set 2</small><input type="text" inputmode="decimal" data-d="4" data-i="5" data-j="2" placeholder="كجم"></label><label><small>Set 3</small><input type="text" inputmode="decimal" data-d="4" data-i="5" data-j="3" placeholder="كجم"></label></div></div>
+  <label class="dn"><input type="checkbox" data-dn="4:5"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article></div><div class="one"><article class="ex" data-name="Medicine Ball Slams">
+ <h3 class="ttl" dir="ltr"><span class="no">06</span>Medicine Ball Slams</h3>
+ <div class="ph"><img src="" data-i="48" alt="Medicine Ball Slams" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">15</b></span><span><small>Rest</small><b dir="ltr">45s</b></span></div>
+  <div class="ld"><small>Load</small><b dir="ltr">Ball <bdi dir="ltr">4–6</bdi> kg</b></div>
+  <p class="tx">ارفعي الكورة فوق راسك ودراعاتك مفرودين واخبطيها في الأرض بكل قوتك وانتي بتنزلي سكوات وشيليها وكرري.</p>
+  <p class="tp">💡 ده تمرين الحرق في اليوم. الخبطة من بطنك ودراعك مع بعض.</p>
+  <a class="vl" href="https://videos.ctfassets.net/0k812o62ndtw/4O39Eq1XQMxdOiqwNOnjzb/cb9d05f8fbaedd129c6ef73c3fb264da/Deadball_Slam_-_ALLee35f54c7c19ac5dc29911d90cf47559.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  
+  <label class="dn"><input type="checkbox" data-dn="4:6"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article></div></div>
+ <h5 class="sec">🎯 البطن <span dir="ltr">Core Finisher</span></h5>
+ <div class="exs"><article class="ex core" data-name="Hundreds">
+ <h3 class="ttl" dir="ltr"><span class="no">07</span>Hundreds</h3>
+ <div class="ph"><img src="" data-i="49" alt="Hundreds" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">50 pumps</b></span><span><small>Rest</small><b dir="ltr">45s</b></span></div>
+  <div class="ld"><small>Load</small><b dir="ltr">Bodyweight</b></div>
+  <p class="tx">نامي على ضهرك وارفعي راسك وكتافك ورجليكي مفرودين لفوق. حركي دراعاتك المفرودة جنبك لفوق وتحت حركات صغيرة وسريعة وده اللي اسمه pump. عدي خمسة مع الشهيق وخمسة مع الزفير لحد ما تكملي <bdi dir="ltr">50</bdi>.</p>
+  <p class="tp">💡 الحركة من دراعك بس وجسمك ثابت. لو رجليكي المفرودة صعبة اثني ركبك فوق وسطك.</p>
+  <a class="vl" href="https://videos.ctfassets.net/0k812o62ndtw/58AHyzR0RL3PA0x4uVv4gt/76993d7a870f75938fc251653fef2951/Hundreds_-_Intermediate2c2ce8f035935cd1d5f65e98f0541ee3.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  
+  <label class="dn"><input type="checkbox" data-dn="4:7"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article><article class="ex core" data-name="Bird Dog">
+ <h3 class="ttl" dir="ltr"><span class="no">08</span>Bird Dog</h3>
+ <div class="ph"><img src="" data-i="50" alt="Bird Dog" loading="lazy"></div>
+ <div class="bd">
+  <div class="chs"><span><small>Sets</small><b dir="ltr">3</b></span><span><small>Reps</small><b dir="ltr">12 (6 each side)</b></span><span><small>Rest</small><b dir="ltr">45s</b></span></div>
+  <div class="ld"><small>Load</small><b dir="ltr">Ankle Weight <bdi dir="ltr">2</bdi> kg</b></div>
+  <p class="tx">البسي الأنكل ويت في رجليكي. انزلي على إيديكي وركبك وإيديكي تحت كتافك وركبك تحت وسطك. شدي بطنك وافردي دراع لقدام والرجل العكس لورا لحد ما يبقوا على خط واحد مع ضهرك واثبتي ثانيتين وارجعي بالراحة وبدّلي.</p>
+  <p class="tp">💡 بيقوّي البطن والضهر من تحت مع بعض. وسطك ميلفّش وضهرك ميتقوسش.</p>
+  <a class="vl" href="https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-bird-dog-side.mp4" target="_blank" rel="noopener">▶ مش فاهمة الحركة؟ شوفي الفيديو</a>
+  
+  <label class="dn"><input type="checkbox" data-dn="4:8"><span>خلّصت التمرين ده ✓</span></label>
+ </div>
+</article></div>
+ <div class="blk cd"><h5>🏃‍♀️ وبعد البطن الكارديو <span dir="ltr">Elliptical</span></h5>
+  <div class="chs"><span><small>Time</small><b dir="ltr">25 min</b></span><span><small>Setting</small><b dir="ltr">Resistance 6–8</b></span><span><small>Pace</small><b dir="ltr">HR 125–140</b></span></div>
+  <label class="cdk"><input type="checkbox" data-cd="4"><span>عملت الكارديو ✓</span></label></div>
+ <div class="blk"><h5>🧘‍♀️ إطالات</h5><div class="sts"><div class="st"><img src="" data-i="51" alt="Chest Opening Stretch" loading="lazy"><div><h4 dir="ltr">Chest Opening Stretch</h4><em>30 ثانية</em><p>شبكي إيديكي ورا ضهرك وافردي دراعاتك وافتحي صدرك لقدام.</p><a class="vl sm" href="https://videos.ctfassets.net/0k812o62ndtw/5RvqblkHuYAebUSozbrdUZ/78eb798a71f49e52c572c53f5829c1d4/2307_chest_opening_phoneafbb56cbe366758da7199ecd58435c71.mp4" target="_blank" rel="noopener">▶ فيديو</a></div></div><div class="st"><img src="" data-i="52" alt="Supine Twist" loading="lazy"><div><h4 dir="ltr">Supine Twist</h4><em>30 ثانية كل ناحية</em><p>نامي على ضهرك ونزّلي ركبك لجنب ودراعاتك مفتوحة وبصي للناحية التانية.</p><a class="vl sm" href="https://videos.ctfassets.net/0k812o62ndtw/2Tz3x03QwxOKhFLVYsLUij/822d0f3dc3a942705fd1316b55db197f/2315_A_lowerback_supine_twist_phone401a1838046c6779fd6dfdebe4e3a6c8.mp4" target="_blank" rel="noopener">▶ فيديو</a></div></div></div></div>
+ <p class="coach"><b>كوتش هاجر 💬</b> اليوم ده للصدر والكتف والتراي. السوبرسيتات بتخلي نبضك عالي طول التمرين وده اللي بيحرق دهون أكتر.</p>
+ <div class="miss"></div>
+ <a class="wa" href="#" data-day="4" data-name="CHEST & SHOULDERS"><b>ابعتيلي أوزان يوم 4</b><span>👆 دوسي هنا وهيفتح الواتساب والأوزان مكتوبة وانتي دوسي إرسال</span></a>
+</section>
+ <div class="info"><h5>📌 بعد الأسبوع الرابع</h5><p style="margin:0;font-size:14px">هنعمل انبادي جديد ونشوف الدهون والبطن نزلوا قد إيه.</p></div>
+ <div class="foot"><b>كوتش هاجر</b><small>👇 دوسي على الزرار وتابعيني على إنستجرام</small><a class="ig" href="https://www.instagram.com/hagargamal_111/" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="#fff" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="#fff"/></svg><span dir="ltr">@hagargamal_111</span></a></div>
+</main>
+<script>(function(){
+var P='201158285321',W=1;
+function g(k){try{return localStorage.getItem(k)||''}catch(e){return ''}}
+function s(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function key(i){return 'kd2:'+W+':'+i.dataset.d+':'+i.dataset.i+':'+i.dataset.j}
+function load(){document.querySelectorAll('.sw input').forEach(function(i){i.value=g(key(i))});
+ document.querySelectorAll('input[data-cd]').forEach(function(c){c.checked=g('kd2:'+W+':cd:'+c.dataset.cd)==='1'});
+ document.querySelectorAll('input[data-dn]').forEach(function(c){c.checked=g('kd2:'+W+':dn:'+c.dataset.dn)==='1'});
+ document.querySelectorAll('.miss').forEach(function(m){m.style.display='none'});
+ document.querySelectorAll('.wkb button').forEach(function(b){b.classList.toggle('on',+b.dataset.w===W)})}
+W=+(g('kd2:week')||1);load();
+document.querySelectorAll('.wkb button').forEach(function(b){b.addEventListener('click',function(){W=+b.dataset.w;s('kd2:week',W);load()})});
+document.addEventListener('input',function(e){var i=e.target.closest&&e.target.closest('.sw input');if(i)s(key(i),i.value)});
+document.querySelectorAll('input[data-cd]').forEach(function(c){c.addEventListener('change',function(){s('kd2:'+W+':cd:'+c.dataset.cd,c.checked?'1':'0')})});
+document.querySelectorAll('input[data-dn]').forEach(function(c){c.addEventListener('change',function(){s('kd2:'+W+':dn:'+c.dataset.dn,c.checked?'1':'0')})});
+document.querySelectorAll('a.wa').forEach(function(a){a.addEventListener('click',function(){
+ var d=a.dataset.day,sec=document.getElementById('d'+d),L=['كيندا · يوم '+d+' ('+a.dataset.name+') · أسبوع '+W],got=0;
+ var miss=[].filter.call(sec.querySelectorAll('.ex'),function(c){var k=c.querySelector('input[data-dn]');return k&&!k.checked}).map(function(c){return c.dataset.name});
+ var ck0=sec.querySelector('input[data-cd]');if(ck0&&!ck0.checked)miss.push('الكارديو');
+ var box=sec.querySelector('.miss');
+ if(miss.length&&a.dataset.warned!=='1'){box.innerHTML='<b>⚠️ لسه معلّمتيش على:</b><br>'+miss.join('<br>')+'<br><small>لو عملتيهم علّمي عليهم ✓ ولو نسيتي حاجة اعمليها دلوقتي. ولو عايزة تبعتي كده دوسي الزرار تاني.</small>';box.style.display='block';box.scrollIntoView({block:'center'});a.dataset.warned='1';a.removeAttribute('href');return;}
+ a.dataset.warned='0';box.style.display='none';
+ L.push('تمارين خلّصتها: '+(sec.querySelectorAll('.ex').length-miss.filter(function(x){return x!=='الكارديو'}).length)+' من '+sec.querySelectorAll('.ex').length);
+ sec.querySelectorAll('.ex').forEach(function(c){var v=[].map.call(c.querySelectorAll('.sw input'),function(i){return i.value.trim()});
+  while(v.length&&!v[v.length-1])v.pop();if(!v.length)return;got++;L.push('- '+c.dataset.name+': '+v.map(function(x){return x||'–'}).join(' / '))});
+ if(!got)L.push('خلصت تمرين النهارده 💪');
+ var ck=sec.querySelector('input[data-cd]');L.push('- كارديو: '+(ck&&ck.checked?'✅ عملته':'❌ لسه'));
+ a.href='https://wa.me/'+P+'?text='+encodeURIComponent(L.join('\n'));
+})});
+})();</script>
+<script>fetch("kinda-dec-photos.html").then(function(r){return r.text()}).then(function(t){var I=JSON.parse(t);document.querySelectorAll("img[data-i]").forEach(function(e){e.src=I[+e.dataset.i]})});</script>
+</body></html>
